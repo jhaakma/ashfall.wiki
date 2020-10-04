@@ -1,0 +1,1 @@
+Get the latest build at https://github.com/jhaakma/ashfall-BETA/archive/master.zip
