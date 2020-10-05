@@ -1,0 +1,12 @@
+# Installation #
+
+## Requirements:
+- GOTY Morrowind or vanilla with Bloodmoon and Tribunal, fully patched
+- [MGE XE](https://www.nexusmods.com/morrowind/mods/41102)
+- [Skills Module](https://www.nexusmods.com/morrowind/mods/46034)
+
+## Instructions:
+
+Unzip into the Morrowind folder or use a mod installer (Wrye Mash or MO2 recommended).
+
+To check that it has installed correctly: start Morrowind, open the Mod Config Menu and check for an Ashfall in the MCM list. If there is no Ashfall entry or no Mod Config Menu button something has gone wrong. See [[Troubleshooting|Troubleshooting]] for how to resolve these issues. 
