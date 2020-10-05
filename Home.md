@@ -7,3 +7,4 @@ Stable releases will be available on Nexus Mods, and the latest development vers
 - [[Features|Features]]
 - [[Installation|Installation]]
 - [[Troubleshooting|Troubleshooting]]
+- [[Screenshots|Screenshots]]
