@@ -11,3 +11,5 @@
   - [[Tiredness]]
 
 [[Troubleshooting]]
+
+[[Gallery]]
