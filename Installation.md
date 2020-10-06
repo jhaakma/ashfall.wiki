@@ -1,5 +1,3 @@
-# Installation #
-
 ## Requirements:
 - GOTY Morrowind or vanilla with Bloodmoon and Tribunal, fully patched
 - [MGE XE](https://www.nexusmods.com/morrowind/mods/41102)
