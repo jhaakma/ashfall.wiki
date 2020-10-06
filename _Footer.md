@@ -1,1 +1,1 @@
-Get the latest build at https://github.com/jhaakma/ashfall-BETA/archive/master.zip
+Get the latest build at https://github.com/jhaakma/ashfall/raw/release/Ashfall.7z
