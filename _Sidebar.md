@@ -5,7 +5,7 @@
 [[Features]]
 
 - [[Temperature Mechanics]]
-- [[Needs|Needs]]
+- [[Needs]]
   - [[Hunger]]
   - [[Thirst]]
   - [[Tiredness]]
