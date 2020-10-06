@@ -1,7 +1,17 @@
+# Features
 
-## Features ##
+## [[ Temperature Mechanics ]]
 
-### Hunger, Thirst and Tiredness mechanics
+* Region, weather, time of day
+* Shelter system detects when you are exposed to sunlight
+* Nearby objects such as lava and flames radiate heat
+* Clothing and Armor provide warmth and coverage
+* Fire/Frost resistance/weakness affect temperature
+* Wetness increases rate of temp change
+
+## [[Needs]]
+
+### [[Hunger | needs#hunger]], [[Thirst | needs#thirst]] and [[Tiredness | needs#tiredness]] mechanics
 
 * Eat cooked food to recover hunger
     
@@ -10,21 +20,9 @@
 * Store water in any bottle, jug or flask to drink later
 
 * Sleep in beds and portable bedrolls to recover sleep
-a
 
-### Temperature Mechanics
 
-* Region, weather, time of day
 
-* Shelter system detects when you are exposed to sunlight
-
-* Nearby objects such as lava and flames radiate heat
-
-* Clothing and Armor provide warmth and coverage
-
-* Fire/Frost resistance/weakness affect temperature
-
-* Wetness increases rate of temp change
 
 
 ### New items
