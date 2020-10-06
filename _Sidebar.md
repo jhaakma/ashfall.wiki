@@ -2,6 +2,8 @@
 
 [[Installation]]
 
+[[Troubleshooting]]
+
 [[Features]]
 
 - [[Temperature Mechanics]]
