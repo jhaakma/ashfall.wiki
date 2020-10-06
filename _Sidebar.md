@@ -6,9 +6,9 @@
 
 - [[Temperature Mechanics]]
 - [[Needs]]
-  - [[Hunger]]
-  - [[Thirst]]
-  - [[Tiredness]]
+  - [[ Hunger | needs#hunger ]]
+  - [[ Thirst| needs#thirst ]]
+  - [[ Tiredness| needs#tiredness ]]
 
 [[Troubleshooting]]
 
