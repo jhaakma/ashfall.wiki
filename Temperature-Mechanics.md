@@ -16,20 +16,20 @@ Player Temperature is represented by the top fillbars in the Temperature HUD.
 The Temperature Limit represents what the Player Temperature will be if the current temperature conditions persist. Temperature Limit is determined by a wide range of factors, both external and internal to the player:
 ### Temperature Limit Factors:
 
-**Region:** Each region has a unique min/max temperature value based on its geography.
-**Weather:** Weather is warmer in clear skies, colder in the rain/snow, and hotter during ash/blight storms.
-**Time of Day:** The ambient temperature is highest at noon and coldest at midnight. 
-**Sunlight Exposure:** Standing in direct sunlight increases your warmth. This effect is reduced during cloudy weather.
-**Nearby Heat Sources:** Lava, fire, steam vents, torches etc emit varying degrees of heat. 
-**Racial Bonuses:** Khajiit and werewolves have an increased base warmth. Vampires are highly resistant to the cold, but vulnerable to heat.
-**Fire/Frost Weakness/Resistance:** Fire Resistance reduces the effect of warm temperatures, while frost resistance reduces the effect of cold temperatures. Visa versa for weakness effects
-**Wetness:** Being wet increases the rate of temperature change. It also reduces your overall warmth
-**Clothing/Armor Warmth:** Each item of clothing/armor provides a certain amount of warmth, determined by the following:
-- Body parts covered
-- Quality
-- Enchantment
-- Materials
-- Unique properties based on item name
+- **Region:** Each region has a unique min/max temperature value based on its geography.
+- **Weather:** Weather is warmer in clear skies, colder in the rain/snow, and hotter during ash/blight storms.
+- **Time of Day:** The ambient temperature is highest at noon and coldest at midnight. 
+- **Sunlight Exposure:** Standing in direct sunlight increases your warmth. This effect is reduced during cloudy weather.
+- **Nearby Heat Sources:** Lava, fire, steam vents, torches etc emit varying degrees of heat. 
+- **Racial Bonuses:** Khajiit and werewolves have an increased base warmth. Vampires are highly resistant to the cold, but vulnerable to heat.
+- **Fire/Frost Weakness/Resistance:** Fire Resistance reduces the effect of warm temperatures, while frost resistance reduces the effect of cold temperatures. Visa versa for weakness effects
+- **Wetness:** Being wet increases the rate of temperature change. It also reduces your overall warmth
+- **Clothing/Armor Warmth:** Each item of clothing/armor provides a certain amount of warmth, determined by the following:
+  - Body parts covered
+  - Quality
+  - Enchantment
+  - Materials
+  - Unique properties based on item name
 
 ## Coverage
 Coverage represents what percentage of your body is protected from the elements. It determines how quickly you get wet in the rain, as well as how quickly the Player Temperature moves towards the Temperature Limit. With full coverage, you can spend more time in extreme temperatures before suffering any detrimental effects. 
