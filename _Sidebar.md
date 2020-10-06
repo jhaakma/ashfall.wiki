@@ -2,8 +2,6 @@
 
 [[Installation]]
 
-[[Troubleshooting]]
-
 [[Features]]
 
 - [[Temperature Mechanics]]
@@ -11,3 +9,5 @@
   - [[Hunger]]
   - [[Thirst]]
   - [[Tiredness]]
+
+[[Troubleshooting]]
