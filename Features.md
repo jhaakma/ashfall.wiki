@@ -7,9 +7,7 @@
 * Fire/Frost resistance/weakness affect temperature
 * Wetness increases rate of temp change
 
-### [[Needs]]
-
-#### [[Hunger | needs#hunger]], [[Thirst | needs#thirst]] and [[Tiredness | needs#tiredness]] mechanics
+### [[Needs]]: [[Hunger | needs#hunger]], [[Thirst | needs#thirst]] and [[Tiredness | needs#tiredness]]
 
 * Eat cooked food to recover hunger
     
