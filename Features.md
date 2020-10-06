@@ -1,6 +1,4 @@
-# Features
-
-## [[ Temperature Mechanics ]]
+# [[ Temperature Mechanics ]]
 
 * Region, weather, time of day
 * Shelter system detects when you are exposed to sunlight
@@ -9,9 +7,9 @@
 * Fire/Frost resistance/weakness affect temperature
 * Wetness increases rate of temp change
 
-## [[Needs]]
+# [[Needs]]
 
-### [[Hunger | needs#hunger]], [[Thirst | needs#thirst]] and [[Tiredness | needs#tiredness]] mechanics
+## [[Hunger | needs#hunger]], [[Thirst | needs#thirst]] and [[Tiredness | needs#tiredness]] mechanics
 
 * Eat cooked food to recover hunger
     
