@@ -4,7 +4,16 @@ Ashfall is a survival, camping and needs mod for Morrowind. It uses the latest i
 
 Stable releases will be available on Nexus Mods, and the latest development version of Ashfall can be found [here](https://github.com/jhaakma/ashfall/tree/release). 
 
-- [[Installation]]
-- [[Features]]
-- [[Troubleshooting]]
-- [[Screenshots]]
+[[Home]]
+
+[[Installation]]
+
+[[Features]]
+
+- [[Temperature Mechanics]]
+- [[Needs|Needs]]
+  - [[Hunger]]
+  - [[Thirst]]
+  - [[Tiredness]]
+
+[[Troubleshooting]]
