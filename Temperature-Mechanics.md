@@ -1,5 +1,3 @@
-# Temperature Mechanics
-
 * Region, weather, time of day
 
 * Shelter system detects when you are exposed to sunlight
