@@ -3,6 +3,8 @@
 
 - [[Installation]]
 
+- [[How to Play]]
+
 - [[Features]]
   - [[Temperature Mechanics]]
   - [[Needs]]
