@@ -1,5 +1,5 @@
 # Campfire Scene
-![Credit: RFD](https://i.imgur.com/M82XvCA.png)
+![Credit: RFD](https://i.imgur.com/Nhe7j0k.png)
 
 # Camping Equipment
 <img src="https://i.imgur.com/wWZjg0V.png"/>
