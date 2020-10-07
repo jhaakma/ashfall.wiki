@@ -1,1 +1,1 @@
-Get the latest build at https://github.com/jhaakma/ashfall/raw/release/Ashfall.7z
+<img src="https://i.imgur.com/sEz5s0C.jpg" />
