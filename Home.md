@@ -1,6 +1,14 @@
 <img src="https://i.imgur.com/sEz5s0C.jpg" />
 <img src="https://i.imgur.com/Nhe7j0k.png" width="500" align="right"/>
 
+## Introduction
+
 **Ashfall** is a camping, survival and needs mod for Morrowind. It uses the latest in MWSE Lua scripting functionality to implement a wide range of mechanics that integrate seamlessly into the game and provide a truly immersive experience.
+
+## Not like Other Survival Mods
+
+When done poorly, survival mods can be tedious. Managing your needs feels like a chore that gets in the way of actually playing the game, and often requires trudging through menus and sifting through your inventory. 
+
+This is far from the case with Ashfall. Every mechanic, from cooking to camping, is designed to be **intuitive**, **immersive** and **fun**. Want to grill a steak of rat meat? No need to find the "grilled rat meat" recipe in some menu, just stick it on the grill and watch it cook. Hear it sizzle and watch the meat brown before your eyes. 
 
 The latest development version can be found [here](https://github.com/jhaakma/ashfall/tree/release). 
