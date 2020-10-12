@@ -14,4 +14,6 @@
 
 - [[Troubleshooting]]
 
+- [[Version History | https://github.com/jhaakma/ashfall/tree/release ]]
+
 - [[Gallery]]
