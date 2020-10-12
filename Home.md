@@ -9,12 +9,11 @@
 
 When done poorly, survival mods can be tedious. Managing your needs feels like a chore that gets in the way of actually playing the game, and often requires trudging through menus and sifting through your inventory. 
 
-This is far from the case with Ashfall. Every mechanic, from cooking to camping, is designed to be **intuitive**, **immersive** and **fun**. Want to cook some rat meat? No need to find the _"grilled rat meat"_ recipe in some menu, just stick it on the grill and watch it cook.
-
+This is far from the case with Ashfall. Every mechanic, from cooking to camping, is designed to be **intuitive**, **immersive** and **fun**. Want to cook some rat meat? No need to find the _"grilled rat meat"_ recipe in some menu, just stick it on the grill and watch it cook. Need to harvest firewood? Just grab an axe, swing it at a tree. Any axe, any tree. 
 
 ## A Feast for the Eyes
 
-Wherever possible Ashfall mechanics are communicated in an immersive, visual way. You know your meat has cooked on the grill when it turns brown. You can see exactly how much water is in your cooking pot. When it's freezing cold, you'll see frost on the breaths of yourself and other NPCs. When you place campfires and tents, they will align perfectly with the orientation of the ground, while the flames/supports etc remain vertical. 
+Wherever possible Ashfall mechanics are communicated in an immersive, visual way. You know your meat has cooked on the grill when it sizzles and turns brown. You can see exactly how much water is in your cooking pot, and watch the steam rise from it when it starts boiling. When the weather is freezing cold, you'll see frost on your breath, and that of other NPCs. When you place campfires and tents, they will align perfectly with the orientation of the ground, while the flames/supports etc remain vertical. 
 
 ## Highly Compatible
 
