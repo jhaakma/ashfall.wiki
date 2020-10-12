@@ -9,10 +9,15 @@
 
 When done poorly, survival mods can be tedious. Managing your needs feels like a chore that gets in the way of actually playing the game, and often requires trudging through menus and sifting through your inventory. 
 
-This is far from the case with Ashfall. Every mechanic, from cooking to camping, is designed to be **intuitive**, **immersive** and **fun**. Want to cook some rat meat? No need to find the _"grilled rat meat"_ recipe in some menu, just stick it on the grill and watch it cook. Hear it sizzle and watch the meat brown before your eyes. 
+This is far from the case with Ashfall. Every mechanic, from cooking to camping, is designed to be **intuitive**, **immersive** and **fun**. Want to cook some rat meat? No need to find the _"grilled rat meat"_ recipe in some menu, just stick it on the grill and watch it cook.
+
+
+## A Feast for the Eyes
+
+Wherever possible Ashfall mechanics are communicated in an immersive, visual way. You know your meat has cooked on the grill when it turns brown. You can see exactly how much water is in your cooking pot. When it's freezing cold, you'll see frost on the breaths of yourself and other NPCs. When you place campfires and tents, they will align perfectly with the orientation of the ground, while the flames/supports etc remain vertical. 
 
 ## Highly Compatible
 
-Despite adding functionality to bottles, wells, trees and bodies of water, Ashfall contains absolutely no cell edits. It is compatible with almost everything, including land expansion mods such as Tamriel Rebuilt, as well as Morrowind Rebirth, with no compatibility ESPs required. 
+Despite adding functionality to bottles, wells, trees and bodies of water all across Vvardenfell, Ashfall contains absolutely no cell edits. It is compatible with almost everything, including land expansion mods such as Tamriel Rebuilt, as well as Morrowind Rebirth, with no compatibility ESPs required.
 
 The latest development version can be found [here](https://github.com/jhaakma/ashfall/tree/release). To get started, see the [[Installation]] page. 
