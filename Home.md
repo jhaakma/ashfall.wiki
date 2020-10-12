@@ -9,6 +9,6 @@
 
 When done poorly, survival mods can be tedious. Managing your needs feels like a chore that gets in the way of actually playing the game, and often requires trudging through menus and sifting through your inventory. 
 
-This is far from the case with Ashfall. Every mechanic, from cooking to camping, is designed to be **intuitive**, **immersive** and **fun**. Want to grill a steak of rat meat? No need to find the "grilled rat meat" recipe in some menu, just stick it on the grill and watch it cook. Hear it sizzle and watch the meat brown before your eyes. 
+This is far from the case with Ashfall. Every mechanic, from cooking to camping, is designed to be **intuitive**, **immersive** and **fun**. Want to cook some rat meat? No need to find the _"grilled rat meat"_ recipe in some menu, just stick it on the grill and watch it cook. Hear it sizzle and watch the meat brown before your eyes. 
 
 The latest development version can be found [here](https://github.com/jhaakma/ashfall/tree/release). To get started, see the [[Installation]] page. 
