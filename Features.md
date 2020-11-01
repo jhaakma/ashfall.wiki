@@ -17,6 +17,12 @@ Camping in Ashfall is an interactive, immersive and visual experience. You harve
 
 Using a combination of Switch Nodes and Lua scripting, camping gear and campfires will align with the ground when placed, while certain parts of the mesh, such as campfire supports and tent chimes, will remain vertical.
 
+## Vanilla Campfire Replacement
+<img src="https://i.imgur.com/42i6KGc.png" height="200"/><img src="https://i.imgur.com/LJyFJeZ.png" height="200"/><img src="https://i.imgur.com/VvXFz9K.png" height="200"/><img src="https://i.imgur.com/sTpjbK7.png" height="200"/>
+
+Campfires that already exist in the game are dynamically replaced with Ashfall campfires. If the original campfire had supports, a cooking pot or a grill, then the new campfire will have that as well. The new campfires benefit from the ground orientation and verticalisation feature, making them blend into their surroundings perfectly, often even more than the original. 
+
+
 ## Sitting/Laying Down Animations
 <img src="https://i.imgur.com/azAVeUE.png" height="200" /><img src="https://i.imgur.com/6hLhGNd.png" height="200"/>
 
@@ -55,11 +61,6 @@ Backpacks provide additional carrying capacity. They also display your firewood,
 The Survival skill in Ashfall is made with the Skills Module MWSE Library, which integrates custom skills seamlessly into the game. The survival skill determines your ability to harvest firewood, cook food, and how well you can survive extreme weather conditions. 
 
 Your Survival skill levels up as you harvest wood, build campfires, cook food, and spend time in extreme weather. 
-
-## Vanilla Campfire Replacement
-<img src="https://i.imgur.com/42i6KGc.png" height="200"/><img src="https://i.imgur.com/LJyFJeZ.png" height="200"/><img src="https://i.imgur.com/VvXFz9K.png" height="200"/><img src="https://i.imgur.com/sTpjbK7.png" height="200"/>
-
-Campfires that already exist in the game are dynamically replaced with Ashfall campfires. If the original campfire had supports, a cooking pot or a grill, then the new campfire will have that as well. The new campfires benefit from the ground orientation and verticalisation feature, making them blend into their surroundings perfectly, often even more than the original. 
 
 ## Frost Breath
 <img src="https://media4.giphy.com/media/yIaNxye29F87vKkZrc/giphy.gif" height="200"/>
