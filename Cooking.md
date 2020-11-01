@@ -6,6 +6,13 @@ Attach a grill to a lit campfire, and directly place a piece of meat, vegetable 
 
 Your survival skill determines the time in between fully cooking and burning food.
 
+
+## Stewing
+<img src="https://media4.giphy.com/media/8wRyolqJFIV4yqT4Nl/giphy.gif" width="300" align="right"/>
+Attach a cooking pot (i.e. a metal bucket) and an iron ladle in order to make stew. Fill the cooking pot with water and add ingredients, then wait for the stew to cook. Stew can be eaten directly from the cooking pot, or transferred to a container to eat later. All misc pot items (clay pots, redware pots etc) can be used to store stew. 
+
+Each food type provides a different buff when added to a stew. These buffs can last for many hours, depending on how much stew you have eaten. 
+
 ## Food Types
 - **Food:** The Food type is for any ingredient which requires no preparation to count as a meal. This includes vanilla ingredients such as bread and scuttle. Food type ingredients provide a large amount of satiation without needing to cook them. 
 - **Meat:** Meat ingredients must be cooked in a grill or a stew before they are safe to eat. Eating raw meat has a high chance of giving the player food poisoning. Food poisoning decreases your stats until it is cured by drinking a specific kind of tea, or it goes away on its own after a few hours. Cooked meat provides a high amount of satiation. Adding meat to a stew adds the “Hearty” buff.
@@ -21,6 +28,6 @@ Your survival skill determines the time in between fully cooking and burning foo
 - **Seasoning:** Seasonings provide next to no nutrition, but they can be added to stews to add the “Tasty” buff.
 - **Other:** Any ingredient that doesn’t fall into the above food types is considered an Other food type, which provides no satiation when eaten.
 
-## Diseased Meat
+### Diseased Meat
 
 Eating meat gathered from a diseased or blighted creature can cause the player to be infected with the same disease the creature had. Curing the creature’s disease with a spell before killing them will make the meat safe to eat. 
