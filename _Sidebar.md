@@ -7,6 +7,7 @@
 
 - [[Features]]
   - [[Temperature Mechanics]]
+  - [[Cooking]]
   - [[Needs]]
     - [[ Hunger | needs#hunger ]]
     - [[ Thirst| needs#thirst ]]
