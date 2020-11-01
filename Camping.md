@@ -1,7 +1,14 @@
 ## Campfires
-Camping in Ashfall is an interactive, immersive and visual experience. You harvest firewood by chopping at trees with an axe. The flames of your campfire increase in size, brightness and heat as you add firewood. The water level rises as you fill up your cooking pot. Meat on the grill visibly browns as it cooks. Steam rises from your stew as it boils. 
+Campfires are the heart and soul of Ashfall. To build a campfire, chop at a tree with an axe to harvest firewood, then place the wood on the ground in the wilderness (anywhere that it is not illegal to rest) and activate. Use an additional 3 firewood to build suppports, which are used to attach cooking utensils. 
+
+A Campfire provides light and heat based on how much fuel is added to it. Fuel burns over time, faster in rain (unless the campfire is under shelter), and eventually goes out. See [[Cooking]] for how to cook food at your campfire. 
 
 <img src="https://i.imgur.com/TCDChpq.png" height="200"/><img src="https://i.imgur.com/0oT7ogy.jpg" height="200"/>
+
+## Sitting/Laying Down
+You can pass the time by sitting at a campfire or laying down on a bedroll. Time will speed up until you press any key to cancel. These count as "waiting" and "resting", respectively, and you will recover health/magicka/fatigue at the same rate. 
+
+<img src="https://i.imgur.com/azAVeUE.png" height="200" /><img src="https://i.imgur.com/6hLhGNd.png" height="200"/>
 
 ## Camping Gear
 <img src="https://i.imgur.com/Ff3V6tj.png" width="300" align="right"/>
@@ -29,7 +36,3 @@ Grills can be attached to campfires to allow you to cook meat, vegetables and mu
 You can use a metal bucket as a cooking pot to boil water. Adding an iron ladle allows you to cook stew. Both are vanilla items, but have also been added to the stock of merchants who sell camping gear. 
 
 
-## Sitting/Laying Down
-You can pass the time by sitting at a campfire or laying down on a bedroll. Time will speed up until you press any key to cancel. These count as "waiting" and "resting", respectively, and you will recover health/magicka/fatigue at the same rate. 
-
-<img src="https://i.imgur.com/azAVeUE.png" height="200" /><img src="https://i.imgur.com/6hLhGNd.png" height="200"/>
