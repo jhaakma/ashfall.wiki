@@ -1,18 +1,8 @@
-# Campfire Scene
-![Credit: RFD](https://i.imgur.com/Nhe7j0k.png)
+# Bitter Coast Camping - XeroFoxx
+<img src="https://i.imgur.com/0oT7ogy.jpg" height="500" />
 
-# Camping Equipment
-<img src="https://i.imgur.com/wWZjg0V.png"/>
+# Companions in the Sacred Lands - Qualia
+<img src="https://i.imgur.com/hFXkd0Z.png" height="500" />
 
-# Backpack
-<img src="https://i.imgur.com/axuLTzb.jpg"/>
-
-# Camping in Solstheim
-<img src="https://i.imgur.com/5qEMmqm.png"/>
-
-# MCM
-<img src="https://i.imgur.com/U0pznbm.png"/>
-
-
-# Temperature HUD
-<img src="https://i.imgur.com/RjHeX4L.png"/>
+# Sunset - JungleBrad
+<img src="https://i.imgur.com/NOUQ3Es.png" height="500" />
