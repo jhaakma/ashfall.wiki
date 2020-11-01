@@ -6,7 +6,7 @@
 - [[How to Play]]
 - [[Camping]]
   - [[Campfires | Camping#campfires ]]
-  - [[Sitting/Laying Down| Camping#passing-time]]
+  - [[Passing Time| Camping#passing-time]]
   - [[Camping Gear| Camping#camping-gear ]]
 - [[Survival Mechanics]]
   - [[Temperature | Temperature Mechanics]]
