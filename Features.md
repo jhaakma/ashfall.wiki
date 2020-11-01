@@ -52,6 +52,11 @@ Backpacks provide additional carrying capacity. They also display your firewood,
 
 * Levels up by cooking, harvesting firewood, and withstanding extreme temperatures
 
+## Vanilla Campfire Replacement
+<img src="https://i.imgur.com/42i6KGc.png" height="200"/><img src="https://i.imgur.com/LJyFJeZ.png" height="200"/><img src="https://i.imgur.com/VvXFz9K.png" height="200"/><img src="https://i.imgur.com/sTpjbK7.png" height="200"/>
+
+Campfires that already exist in the game are dynamically replaced with Ashfall campfires. If the original campfire had supports, a cooking pot or a grill, then the new campfire will have that as well. The new campfires benefit from the ground orientation and verticalisation feature, making them blend into their surroundings perfectly, often even more than the original. 
+
 
 ## Campfire Mechanics: 
 <img src="https://i.imgur.com/TCDChpq.png" height="400"/>
