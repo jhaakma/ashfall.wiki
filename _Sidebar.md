@@ -1,10 +1,7 @@
 # Menu
 - [[Home]]
-
 - [[Installation]]
-
 - [[How to Play]]
-
 - [[Survival Mechanics]]
   - [[Temperature | Temperature Mechanics]]
   - [[Cooking]]
@@ -19,9 +16,6 @@
   - [[ Survival Skill | Other Features#survival-skill ]]
   - [[ Frost Breath | Other Features#frost-breath ]]
   - [[ Disease Mechanics | Other Features#disease-mechanics ]]
-
 - [[Troubleshooting]]
-
 - [[Version History | https://github.com/jhaakma/ashfall/tree/release ]]
-
 - [[Gallery]]
