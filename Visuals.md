@@ -12,7 +12,7 @@ Using a combination of Switch Nodes and Lua scripting, objects in Ashfall such a
 
 ## Animations
 
-<img src="https://i.imgur.com/azAVeUE.png" height="200" /><img src="https://i.imgur.com/6hLhGNd.png" height="200/>
+<img src="https://i.imgur.com/azAVeUE.png" height="200" /><img src="https://i.imgur.com/6hLhGNd.png" height="200"/>
 
 You can pass the time by sitting at a campfire or laying down on a bedroll. Time will speed up until you press any key to cancel. These count as "waiting" and "resting", respectively, and you will recover health/magicka/fatigue at the same rate. 
 
