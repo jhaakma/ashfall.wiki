@@ -1,4 +1,5 @@
-<img src="https://i.imgur.com/dtVJ7Bm.png"/>
+<img src="https://i.imgur.com/dtVJ7Bm.png" height="50"/>
+
 
 - [[Home]]
 - [[Installation]]
