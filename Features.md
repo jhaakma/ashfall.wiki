@@ -7,10 +7,10 @@
 * [[Thirst | needs#thirst]]
 * [[Tiredness | needs#tiredness]]
 
-## Frost Breath
-<img src="https://media4.giphy.com/media/yIaNxye29F87vKkZrc/giphy.gif" height="200"/>
+## Camping 
+<img src="https://i.imgur.com/TCDChpq.png" height="200"/>
 
-In very cold weather, you can see the breath of the player and NPCs.
+Use an axe to harvest firewood, build a campfire out in the wilderness, and set up camp with a tent and bedroll. Use your campfire to cook meals, boil water and stay warm.
 
 ## Ground Orientation and Verticalisation
 <img src="https://i.imgur.com/5zHMwY6.png" height="200"/><img src="https://i.imgur.com/zoLVBLa.png" height="200" />
@@ -57,19 +57,10 @@ Backpacks provide additional carrying capacity. They also display your firewood,
 
 Campfires that already exist in the game are dynamically replaced with Ashfall campfires. If the original campfire had supports, a cooking pot or a grill, then the new campfire will have that as well. The new campfires benefit from the ground orientation and verticalisation feature, making them blend into their surroundings perfectly, often even more than the original. 
 
+## Frost Breath
+<img src="https://media4.giphy.com/media/yIaNxye29F87vKkZrc/giphy.gif" height="200"/>
 
-## Campfire Mechanics: 
-<img src="https://i.imgur.com/TCDChpq.png" height="400"/>
-
-* Use axes to harvest firewood from trees
-
-* Build campfires
-    
-* Use cooking pots to boil water, make stews
-    
-* Use kettles to brew tea, over 20 different kinds of tea with unique buffs/effects
-
-* Use a grill to cook meat. Watch meat visible turn brown as it cooks
+In very cold weather, you can see the breath of the player and NPCs.
 
 ## Disease mechanics: 
 
