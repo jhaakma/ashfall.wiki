@@ -10,7 +10,7 @@ Using a combination of Switch Nodes and Lua scripting, objects in Ashfall such a
 
 <img src="https://i.imgur.com/5zHMwY6.png" height="200"/><img src="https://i.imgur.com/zoLVBLa.png" height="200" />
 
-## Animations
+## Sitting/Laying Down Animations
 
 You can pass the time by sitting at a campfire or laying down on a bedroll. Time will speed up until you press any key to cancel. These count as "waiting" and "resting", respectively, and you will recover health/magicka/fatigue at the same rate. 
 
