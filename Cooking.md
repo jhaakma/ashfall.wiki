@@ -1,3 +1,5 @@
+## Boiling Water
+
 ## Tea Brewing
 
 ## Grilling
@@ -30,6 +32,3 @@ Each food type provides a different buff when added to a stew. These buffs can l
 - **Seasoning:** Seasonings provide next to no nutrition, but they can be added to stews to add the “Tasty” buff.
 - **Other:** Any ingredient that doesn’t fall into the above food types is considered an Other food type, which provides no satiation when eaten.
 
-### Diseased Meat
-
-Eating meat gathered from a diseased or blighted creature can cause the player to be infected with the same disease the creature had. Curing the creature’s disease with a spell before killing them will make the meat safe to eat. 
