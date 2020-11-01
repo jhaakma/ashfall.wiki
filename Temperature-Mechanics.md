@@ -1,7 +1,7 @@
 Temperature regulation is the primary mechanic of Ashfall. Both hot and cold temperatures can be hazardous, and each requires different strategies to mitigate. 
 
-## The Temperature UI
-The Temperature UI can be found in the bottom left-hand corner, next to the spell/sneak indicators. It displays information about your current wetness levels, whether you are under shelter, your current condition, and your temperature. 
+## The Temperature HUD
+The Temperature HUD can be found in the bottom left-hand corner, next to the spell/sneak indicators. It displays information about your current wetness levels, whether you are under shelter, your current condition, and your temperature. 
 
 <img src="https://i.imgur.com/GDSDuow.png" height="200"/>
 
