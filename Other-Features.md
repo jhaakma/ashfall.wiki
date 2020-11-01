@@ -1,9 +1,3 @@
-### [[ Temperature Mechanics ]]
-
-### [[Cooking]]
-
-### [[Needs]]
-
 ### Camping 
 <img src="https://i.imgur.com/TCDChpq.png" height="200"/><img src="https://i.imgur.com/0oT7ogy.jpg" height="200"/>
 
