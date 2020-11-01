@@ -1,4 +1,4 @@
-## [[Temperature Mechanics]]
+## [[Temperature | Temperature Mechanics]]
 
 ## [[Cooking]]
 
