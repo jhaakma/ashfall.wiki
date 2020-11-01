@@ -1,4 +1,3 @@
-# Menu
 - [[Home]]
 - [[Installation]]
 - [[How to Play]]
