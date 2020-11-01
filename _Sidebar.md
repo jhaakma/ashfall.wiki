@@ -5,18 +5,19 @@
 
 - [[How to Play]]
 
-- [[Features]]
-  - [[Temperature Mechanics]]
+- Survival Mechanics
+  - [[Temperature | Temperature Mechanics]]
   - [[Cooking]]
   - [[Needs]]
-  - [[ Ground Orientation | Features#ground-orientation-and-verticalisation ]]
-  - [[ Vanilla Campfire Replacement | Features#vanilla-campfire-replacement ]]
-  - [[ Sitting/Laying Down Animations | Features#sittinglaying-down-animations ]]
-  - [[ See-Through Tents | Features#see-through-tents ]]
-  - [[ New Items | Features#new-items ]]
-  - [[ Survival Skill | Features#survival-skill ]]
-  - [[ Frost Breath | Features#frost-breath ]]
-  - [[ Disease Mechanics | Features#disease-mechanics ]]
+- [[Other Features]]
+  - [[ Ground Orientation | Other Features#ground-orientation-and-verticalisation ]]
+  - [[ Vanilla Campfire Replacement | Other Features#vanilla-campfire-replacement ]]
+  - [[ Sitting/Laying Down Animations | Other Features#sittinglaying-down-animations ]]
+  - [[ See-Through Tents | Other Features#see-through-tents ]]
+  - [[ New Items | Other Features#new-items ]]
+  - [[ Survival Skill | Other Features#survival-skill ]]
+  - [[ Frost Breath | Other Features#frost-breath ]]
+  - [[ Disease Mechanics | Other Features#disease-mechanics ]]
 
 - [[Troubleshooting]]
 
