@@ -1,8 +1,9 @@
 Temperature regulation is the primary mechanic of Ashfall. Both hot and cold temperatures can be hazardous, and each requires different strategies to mitigate. 
 
 ## The Temperature UI
-<img src="https://i.imgur.com/GDSDuow.png" height="200" />
+<img src="https://i.imgur.com/GDSDuow.png" height="200"/>
 
+The Temperature UI can be found in the bottom left-hand corner, next to the spell/sneak indicators. It displays information about your current wetness levels, whether you are under shelter, your current condition, and your temperature. 
 
 ## Heat
 As you become too hot, your endurance and eventually your strength begin to decrease. Being too hot also rapidly drains your thirst. The best way to mitigate heat is to stay hydrated and avoid wearing multiple layers of clothing/armor. Wearing robes is an excellent way to maximise your coverage, which will slow the rate at which you heat up, without adding too much overall warmth.
