@@ -55,15 +55,3 @@ Your Survival skill levels up as you harvest wood, build campfires, cook food, a
 In very cold weather, you can see the breath of the player and NPCs.
 
 <img src="https://media4.giphy.com/media/yIaNxye29F87vKkZrc/giphy.gif" height="200"/>
-
-## Disease mechanics: 
-
-* Catch blight from blight storms, wear clothing and face covers to minimise the risk
-    
-* Catch the flu when stuck in cold weather
-    
-* Get food poisoning from raw meat, cook on a grill to make meat safe to eat
-    
-* Get dysentery from dirty water, boil in a cooking pot to make it safe to drink
-    
-* Catch diseases from eating meat harvested from diseased/blighted animals
