@@ -7,7 +7,7 @@ See [[Cooking]] for how to cook food at your campfire.
 
 <img src="https://i.imgur.com/TCDChpq.png" height="200"/><img src="https://i.imgur.com/0oT7ogy.jpg" height="200"/>
 
-## Sitting/Laying Down
+## Passing Time
 You can pass the time by sitting at a campfire or laying down on a bedroll. Time will speed up until you press any key to cancel. These count as "waiting" and "resting", respectively, and you will recover health/magicka/fatigue at the same rate. 
 
 <img src="https://i.imgur.com/azAVeUE.png" height="200" /><img src="https://i.imgur.com/6hLhGNd.png" height="200"/>
