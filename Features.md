@@ -54,7 +54,7 @@ Backpacks provide additional carrying capacity. They also display your firewood,
 
 
 ## Campfire Mechanics: 
-<img src="https://i.imgur.com/TCDChpq.png" height="200" align="right"/>
+<img src="https://i.imgur.com/TCDChpq.png" height="400"/>
 
 * Use axes to harvest firewood from trees
 
