@@ -1,7 +1,9 @@
 ## Campfires
 Campfires are the heart and soul of Ashfall. To build a campfire, chop at a tree with an axe to harvest firewood, then place the wood on the ground in the wilderness (anywhere that it is not illegal to rest) and activate. Use an additional 3 firewood to build suppports, which are used to attach cooking utensils. 
 
-A Campfire provides light and heat based on how much fuel is added to it. Fuel burns over time, faster in rain (unless the campfire is under shelter), and eventually goes out. See [[Cooking]] for how to cook food at your campfire. 
+A Campfire provides light and heat based on how much fuel is added to it. Fuel burns over time, faster in rain (unless the campfire is under shelter), and eventually goes out.
+
+See [[Cooking]] for how to cook food at your campfire. 
 
 <img src="https://i.imgur.com/TCDChpq.png" height="200"/><img src="https://i.imgur.com/0oT7ogy.jpg" height="200"/>
 
