@@ -50,6 +50,9 @@ When standing inside a tent, the outside will become transparent, so you can see
 * Cooking equipment
 
 
+<img src="https://i.imgur.com/nBT6Vdq.png" height="200"/>
+
+
 ## New Survival Skill
 
 * Fully integrated using the Skills Module
