@@ -7,17 +7,15 @@
 * Fire/Frost resistance/weakness affect temperature
 * Wetness increases rate of temp change
 
-## [[Needs]]: [[Hunger | needs#hunger]], [[Thirst | needs#thirst]] and [[Tiredness | needs#tiredness]]
+## [[Cooking]]
 
-* Eat cooked food to recover hunger
-    
-* Water can be obtained from lakes, streams, waterfalls, rain, wells, or purchased from innkeepers
+Grill food on a grill, or make a stew with a variety of ingredients. 
 
-* Store water in any bottle, jug or flask to drink later
-
-* Sleep in beds and portable bedrolls to recover sleep
-
-
+## [[Needs]]:
+* [[Hunger | needs#hunger]]
+  
+* [[Thirst | needs#thirst]]
+* [[Tiredness | needs#tiredness]]
 
 ### New items
 
