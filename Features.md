@@ -1,45 +1,32 @@
 ## [[ Temperature Mechanics ]]
 
-* Region, weather, time of day
-* Shelter system detects when you are exposed to sunlight
-* Nearby objects such as lava and flames radiate heat
-* Clothing and Armor provide warmth and coverage
-* Fire/Frost resistance/weakness affect temperature
-* Wetness increases rate of temp change
-
 ## [[Cooking]]
 
-Grill food on a grill, or make a stew with a variety of ingredients. 
-
 ## [[Needs]]:
-* [[Hunger | needs#hunger]]
-  
+* [[Hunger | needs#hunger]]  
 * [[Thirst | needs#thirst]]
 * [[Tiredness | needs#tiredness]]
 
 ## Frost Breath
+<img src="https://media4.giphy.com/media/yIaNxye29F87vKkZrc/giphy.gif" height="200"/>
 
 In very cold weather, you can see the breath of the player and NPCs.
 
-<img src="https://media4.giphy.com/media/yIaNxye29F87vKkZrc/giphy.gif" height="200"/>
-
 ## Ground Orientation and Verticalisation
+<img src="https://i.imgur.com/5zHMwY6.png" height="200"/><img src="https://i.imgur.com/zoLVBLa.png" height="200" />
 
 Using a combination of Switch Nodes and Lua scripting, objects in Ashfall such as tents and campfires will align with the ground when placed, while certain parts of the mesh will remain vertical. 
 
-<img src="https://i.imgur.com/5zHMwY6.png" height="200"/><img src="https://i.imgur.com/zoLVBLa.png" height="200" />
-
 ## Sitting/Laying Down Animations
+<img src="https://i.imgur.com/azAVeUE.png" height="200" /><img src="https://i.imgur.com/6hLhGNd.png" height="200"/>
 
 You can pass the time by sitting at a campfire or laying down on a bedroll. Time will speed up until you press any key to cancel. These count as "waiting" and "resting", respectively, and you will recover health/magicka/fatigue at the same rate. 
 
-<img src="https://i.imgur.com/azAVeUE.png" height="200" /><img src="https://i.imgur.com/6hLhGNd.png" height="200"/>
-
 ## See-Through Tents
 
-When standing inside a tent, the outside will become transparent, so you can see inside of it.
-
 <img src="https://media2.giphy.com/media/onzMw7PGEuM4Nob3Mo/giphy.gif" height="200"/>
+
+When standing inside a tent, the outside will become transparent, so you can see inside of it.
 
 ## New items
 <img src="https://i.imgur.com/Ff3V6tj.png" width="300" align="right"/>
@@ -59,7 +46,6 @@ Grills can be attached to campfires to allow you to cook meat, vegetables and mu
 ### Backpacks
 Backpacks provide additional carrying capacity. They also display your firewood, wood axe and tent on your back. 
 
-
 ## New Survival Skill
 
 * Fully integrated using the Skills Module
@@ -67,10 +53,11 @@ Backpacks provide additional carrying capacity. They also display your firewood,
 * Levels up by cooking, harvesting firewood, and withstanding extreme temperatures
 
 
-## Campfire and Cooking Mechanics: 
+## Campfire Mechanics: 
+<img src="https://i.imgur.com/TCDChpq.png" height="200" align="right"/>
 
 * Use axes to harvest firewood from trees
-    
+
 * Build campfires
     
 * Use cooking pots to boil water, make stews
