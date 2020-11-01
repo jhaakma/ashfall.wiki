@@ -15,7 +15,7 @@ Use an axe to harvest firewood, build a campfire out in the wilderness, and set 
 ## Ground Orientation and Verticalisation
 <img src="https://i.imgur.com/5zHMwY6.png" height="200"/><img src="https://i.imgur.com/zoLVBLa.png" height="200" />
 
-Using a combination of Switch Nodes and Lua scripting, objects in Ashfall such as tents and campfires will align with the ground when placed, while certain parts of the mesh will remain vertical. 
+Using a combination of Switch Nodes and Lua scripting, camping gear and campfires will align with the ground when placed, while certain parts of the mesh, such as campfire supports and tent chimes, will remain vertical.
 
 ## Sitting/Laying Down Animations
 <img src="https://i.imgur.com/azAVeUE.png" height="200" /><img src="https://i.imgur.com/6hLhGNd.png" height="200"/>
