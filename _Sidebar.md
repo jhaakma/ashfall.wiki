@@ -5,6 +5,7 @@
 - [[Installation]]
 - [[How to Play]]
 - [[Survival Mechanics]]
+  - [[Camping]]
   - [[Temperature | Temperature Mechanics]]
   - [[Cooking]]
   - [[Needs]]
