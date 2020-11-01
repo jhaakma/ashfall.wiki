@@ -1,3 +1,5 @@
+## Tea Brewing
+
 ## Grilling
 <img src="https://media1.giphy.com/media/7OOepQ3guEwFnXkLlM/giphy.gif" width="300" align="right"/>
 Grilling food increases its nutritional value. It also makes meat safe to eat, as eating it raw can give you food poisoning.
