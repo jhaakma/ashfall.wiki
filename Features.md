@@ -37,6 +37,9 @@ Tents provide shelter from the rain and protection from cold and hot weather.
 ### Bedrolls
 Bedrolls allow you to fully recover from tiredness in the wilderness. They also provide mild protection from the elements. 
 
+### Covered Bedrolls
+Covered Bedrolls are heavier and more expensive than regular bedrolls, but they provide additional protection from the rain without the need for a tent. 
+
 ### Wood Axe
 While you can harvest firewood with any axe, the wood axe is far more efficient and will degrade slower when chopping wood.
 
