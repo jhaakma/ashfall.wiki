@@ -4,8 +4,9 @@
 [[Survival Mechanics]]
 - [[Temperature | Temperature Mechanics]]
 - [[Cooking]]
-- [[Needs]]
-[[Other Features]]<br>
+- [[Needs]]<br>
+
+[[Other Features]]
 - [[ Camping | Other Features#camping ]]
 - [[ New Items | Other Features#new-items ]]
 - [[ Ground Orientation | Other Features#ground-orientation-and-verticalisation ]]
