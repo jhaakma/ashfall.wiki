@@ -27,3 +27,9 @@ Grills can be attached to campfires to allow you to cook meat, vegetables and mu
 ### Cooking Pots
 
 You can use a metal bucket as a cooking pot to boil water. Adding an iron ladle allows you to cook stew. Both are vanilla items, but have also been added to the stock of merchants who sell camping gear. 
+
+
+## Sitting/Laying Down
+You can pass the time by sitting at a campfire or laying down on a bedroll. Time will speed up until you press any key to cancel. These count as "waiting" and "resting", respectively, and you will recover health/magicka/fatigue at the same rate. 
+
+<img src="https://i.imgur.com/azAVeUE.png" height="200" /><img src="https://i.imgur.com/6hLhGNd.png" height="200"/>
