@@ -1,4 +1,4 @@
-### [[ Temperature Mechanics ]]
+## [[ Temperature Mechanics ]]
 
 * Region, weather, time of day
 * Shelter system detects when you are exposed to sunlight
@@ -7,7 +7,7 @@
 * Fire/Frost resistance/weakness affect temperature
 * Wetness increases rate of temp change
 
-### [[Needs]]: [[Hunger | needs#hunger]], [[Thirst | needs#thirst]] and [[Tiredness | needs#tiredness]]
+## [[Needs]]: [[Hunger | needs#hunger]], [[Thirst | needs#thirst]] and [[Tiredness | needs#tiredness]]
 
 * Eat cooked food to recover hunger
     
@@ -16,8 +16,6 @@
 * Store water in any bottle, jug or flask to drink later
 
 * Sleep in beds and portable bedrolls to recover sleep
-
-
 
 
 
@@ -30,14 +28,14 @@
 * Cooking equipment
 
 
-### New Survival Skill
+## New Survival Skill
 
 * Fully integrated using the Skills Module
 
 * Levels up by cooking, harvesting firewood, and withstanding extreme temperatures
 
 
-### Campfire and Cooking Mechanics: 
+## Campfire and Cooking Mechanics: 
 
 * Use axes to harvest firewood from trees
     
@@ -49,7 +47,7 @@
 
 * Use a grill to cook meat. Watch meat visible turn brown as it cooks
 
-### Disease mechanics: 
+## Disease mechanics: 
 
 * Catch blight from blight storms, wear clothing and face covers to minimise the risk
     
