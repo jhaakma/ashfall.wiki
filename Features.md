@@ -2,10 +2,7 @@
 
 ## [[Cooking]]
 
-## [[Needs]]:
-* [[Hunger | needs#hunger]]  
-* [[Thirst | needs#thirst]]
-* [[Tiredness | needs#tiredness]]
+## [[Needs]]
 
 ## Camping 
 <img src="https://i.imgur.com/TCDChpq.png" height="200"/>
