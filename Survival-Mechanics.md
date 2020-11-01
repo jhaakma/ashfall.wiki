@@ -1,5 +1,3 @@
-## [[Camping]]
-
 ## [[Temperature | Temperature Mechanics]]
 
 ## [[Cooking]]
