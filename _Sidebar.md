@@ -8,7 +8,7 @@
   - [[Temperature | Temperature Mechanics]]
   - [[Cooking]]
   - [[Needs]]
-  - [[Disease Mechanics]]
+  - [[Disease | Disease Mechanics]]
 - [[Other Features]]
   - [[ Camping | Other Features#camping ]]
   - [[ New Items | Other Features#new-items ]]
