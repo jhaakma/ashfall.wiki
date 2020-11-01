@@ -49,11 +49,11 @@ Grills can be attached to campfires to allow you to cook meat, vegetables and mu
 ### Backpacks
 Backpacks provide additional carrying capacity. They also display your firewood, wood axe and tent on your back. 
 
-## New Survival Skill
+## Survival Skill
 
-* Fully integrated using the Skills Module
+The Survival skill in Ashfall is made with the Skills Module MWSE Library, which integrates custom skills seamlessly into the game. The survival skill determines your ability to harvest firewood, cook food, and how well you can survive extreme weather conditions. 
 
-* Levels up by cooking, harvesting firewood, and withstanding extreme temperatures
+Your Survival skill levels up as you harvest wood, build campfires, cook food, and spend time in extreme weather. 
 
 ## Vanilla Campfire Replacement
 <img src="https://i.imgur.com/42i6KGc.png" height="200"/><img src="https://i.imgur.com/LJyFJeZ.png" height="200"/><img src="https://i.imgur.com/VvXFz9K.png" height="200"/><img src="https://i.imgur.com/sTpjbK7.png" height="200"/>
