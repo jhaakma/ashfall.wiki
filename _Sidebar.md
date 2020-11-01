@@ -1,5 +1,5 @@
-[[Home]]
-[[Installation]]
+- [[Home]]
+- [[Installation]]
 - [[How to Play]]
 - [[Survival Mechanics]]
   - [[Temperature | Temperature Mechanics]]
