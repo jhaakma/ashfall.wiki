@@ -5,7 +5,7 @@
 
 - [[How to Play]]
 
-- Survival Mechanics
+- [[Survival Mechanics]]
   - [[Temperature | Temperature Mechanics]]
   - [[Cooking]]
   - [[Needs]]
