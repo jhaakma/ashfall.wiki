@@ -12,6 +12,7 @@
     - [[ Hunger | needs#hunger ]]
     - [[ Thirst| needs#thirst ]]
     - [[ Tiredness| needs#tiredness ]]
+  - [[Visuals]]
 
 - [[Troubleshooting]]
 
