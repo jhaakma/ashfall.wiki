@@ -1,5 +1,5 @@
 ## Requirements:
-- GOTY Morrowind or vanilla with Bloodmoon and Tribunal, fully patched
+- GOTY Morrowind or vanilla with Bloodmoon and Tribunal
 - Morrowind Code Patch, with Animation Support setting enabled
 - [MGE XE](https://www.nexusmods.com/morrowind/mods/41102)
 - [Skills Module](https://www.nexusmods.com/morrowind/mods/46034)
