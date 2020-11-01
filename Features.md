@@ -5,7 +5,7 @@
 ### [[Needs]]
 
 ### Camping 
-<img src="https://i.imgur.com/TCDChpq.png" height="200"/>
+<img src="https://i.imgur.com/TCDChpq.png" height="200"/><img src="https://i.imgur.com/0oT7ogy.jpg" height="200"/>
 
 Camping in Ashfall is an interactive, immersive and visual experience. You harvest firewood by chopping at trees with an axe. The flames of your campfire increase in size, brightness and heat as you add firewood. The water level rises as you fill up your cooking pot. Meat on the grill visibly browns as it cooks. Steam rises from your stew as it boils. 
 
