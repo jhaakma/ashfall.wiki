@@ -42,15 +42,22 @@ When standing inside a tent, the outside will become transparent, so you can see
 <img src="https://media2.giphy.com/media/onzMw7PGEuM4Nob3Mo/giphy.gif" height="200"/>
 
 ## New items
+<img src="https://i.imgur.com/Ff3V6tj.png" width="300" align="right"/>
 
-* Tents
+### Tents
+Tents provide shelter from the rain and protection from cold and hot weather.
 
-* Bedrolls
+### Bedrolls
+Bedrolls allow you to fully recover from tiredness in the wilderness. They also provide mild protection from the elements. 
 
-* Cooking equipment
+### Wood Axe
+While you can harvest firewood with any axe, the wood axe is far more efficient and will degrade slower when chopping wood.
 
+### Grill
+Grills can be attached to campfires to allow you to cook meat, vegetables and mushrooms.
 
-<img src="https://i.imgur.com/nBT6Vdq.png" height="200"/>
+### Backpacks
+Backpacks provide additional carrying capacity. They also display your firewood, wood axe and tent on your back. 
 
 
 ## New Survival Skill
