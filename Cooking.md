@@ -1,6 +1,10 @@
 ## Boiling Water
+Boil dirty water in a kettle or cooking pot to make it safe to drink. Build a campfire, use 3 firewood to build supports, then attach the kettle or metal bucket. Add the dirty water and wait for it to boil (campfire must be lit). Once the water is clean, you can drink it directly, add it back to a container, or use it to make a stew. 
 
 ## Tea Brewing
+Using a kettle, you can brew many different kinds of tea, each with its own unique effects. Boil water in a kettle at a campfire and then select the "Brew Tea" option to add an ingredient. 
+
+Some teas will help cure various illnesses such as the flu, dysentery or food poisoning. Others provide mild but long lasting buffs, and yet others help protect you from the elements or help you sleep. 
 
 ## Grilling
 <img src="https://media1.giphy.com/media/7OOepQ3guEwFnXkLlM/giphy.gif" width="300" align="right"/>
