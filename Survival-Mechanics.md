@@ -1,7 +1,7 @@
-## [[Temperature | Temperature Mechanics]]
+- ### [[Temperature | Temperature Mechanics]]
 
-## [[Cooking]]
+- ### [[Cooking]]
 
-## [[Needs]]
+- ### [[Needs]]
 
-## [[Disease Mechanics]]
+- ### [[Disease Mechanics]]
