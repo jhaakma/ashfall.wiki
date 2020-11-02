@@ -23,6 +23,6 @@ If you drink dirty water, there is a chance you will get dysentery. Your chance 
 
 You will recover from dysentery over time. you can also cure dysentery by drinking Roobrush Tea (see [[Tea Brewing | Cooking#tea-brewing]]).
 
-### Diseased Meat
+## Diseased Meat
 
 Eating meat gathered from a diseased or blighted creature can cause the player to be infected with the same disease the creature had. Curing the creature’s disease with a spell before killing them will make the meat safe to eat. You can also reduce the chance of getting sick from eating diseased meat by increasing your Resist Common Disease or Resist Blight Disease effect. 
