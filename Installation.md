@@ -1,7 +1,7 @@
 ## Requirements:
 - GOTY Morrowind or vanilla with Bloodmoon and Tribunal
 - Morrowind Code Patch, with Animation Support setting enabled
-- Real-time shadows disabled
+- Vanilla real-time shadows disabled
 - [MGE XE](https://www.nexusmods.com/morrowind/mods/41102)
 - [Skills Module](https://www.nexusmods.com/morrowind/mods/46034)
 
