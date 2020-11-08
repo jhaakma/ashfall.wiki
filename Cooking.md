@@ -6,6 +6,31 @@ Using a kettle, you can brew many different kinds of tea, each with its own uniq
 
 Some teas will help cure various illnesses such as the flu, dysentery or food poisoning. Others provide mild but long lasting buffs, and yet others help protect you from the elements or help you sleep. 
 
+|  Tea Name | Effect |
+|---|---|
+| Bittergreen Tea | Fortify Magicka 15 Points |
+| Black Anther Tea | Light 5 Points on Self |
+| Chokeweed Tea | Resist Common Disease 30 Points |
+| Gold Kanet Tea | Fortify Strength 5 Points |
+| Heather Tea | Feather 20 Points |
+| Stoneflower Tea | Fortify Speechcraft 10 Points |
+| Belladonna Tea | Resist Magicka 15 Points |
+| Belladonna Tea | Resist Magicka 10 Points |
+| Coda Flower Tea | Detect Animal 50 Points |
+| Kreshweed Tea | Cures Food Poisoning |
+| Roobrush Tea | Cures Dysentery |
+| Comberry Tea | Cures the Flu |
+| Scathecraw Tea | Resist Blight 40 Points |
+| Fire Petal Tea | Reduce Cold Weather Effects by 20% |
+| Holly Tea | Reduce Cold Weather Effects by 10% |
+| Hackle-lo Tea | Tiredness Gain Reduced by 25% |
+| Trama Root Tea | 1.5x Sleep Recovery |
+| Moon Sugar Coffee | Well Rested Effect |
+| Golden Sedge Tea | Fortify Attack Power 10 Points |
+| Meadow Rye Tea | Fortify Speed 5 Points |
+| Noble Sedge Tea | Fortify Agility 10 Points |
+| Timsa-come-by Tea | Resist Paralysis 40 Points |
+
 ## Grilling
 <img src="https://media1.giphy.com/media/7OOepQ3guEwFnXkLlM/giphy.gif" width="300" align="right"/>
 Grilling food increases its nutritional value. It also makes meat safe to eat, as eating it raw can give you food poisoning.
@@ -22,17 +47,14 @@ Attach a cooking pot (i.e. a metal bucket) and an iron ladle in order to make st
 Each food type provides a different buff when added to a stew. These buffs can last for many hours, depending on how much stew you have eaten. 
 
 ## Food Types
-- **Food:** The Food type is for any ingredient which requires no preparation to count as a meal. This includes vanilla ingredients such as bread and scuttle. Food type ingredients provide a large amount of nutrition without needing to cook them. 
-- **Meat:** Meat ingredients must be cooked in a grill or a stew before they are safe to eat. Eating raw meat has a high chance of giving the player food poisoning. Cooked meat provides a high amount of nutrition. Adding meat to a stew adds the “Hearty” buff.
-
-- **Egg:** Eggs can be eaten raw and provide a moderate amount of nutrition.
-
-- **Vegetable:** Vegetables can be safely eaten raw for a medium amount of nutrition, or they can be grilled to improve their nutrition value even further. Adding vegetables to a stew adds the “Nutritious” buff. 
-
-- **Mushroom:** Mushrooms don’t provide much nutrition when eaten raw, but they can be grilled to increase the nutrition they provide. Adding mushrooms to a stew adds the “Chunky” buff. 
-
-- **Herb:** Herbs do not provide much nutrition at all, however they can be added to stews to add the “Aromatic” buff. Many herbs can also be used to brew tea.
-
-- **Seasoning:** Seasonings provide next to no nutrition, but they can be added to stews to add the “Tasty” buff.
-- **Other:** Any ingredient that doesn’t fall into the above food types is considered an Other food type, which provides no satiation when eaten.
+| Food Type | Description |
+| --------- | ----------- |
+| Food | - Pre-made food such as bread and scuttle. <br>- Provides a large amount of nutrition without needing to cook. |
+| Meat | - Eating raw meat can cause food poisoning.<br>- Must be cooked in a grill or a stew before it is safe to eat. <br>- Provides a high amount of nutrition. <br>- Adding meat to a stew adds the “Hearty” buff. |
+| Egg | - Eggs can be eaten raw and provide a moderate amount of nutrition. |
+| Vegetable | - Can be eaten raw for a medium amount of nutrition, or grilled to improve nutrition value even further. <br>- Adding to a stew adds the “Nutritious” buff.  |
+| Mushroom | - Doesn't provide much nutrition when eaten raw, but can be grilled to increase nutrition. <br>- Adding to a stew adds the “Chunky” buff. |
+| Herb | - Does not provide much nutrition at all. <br>Can be added to stew to add the “Aromatic” buff. <br>- Many herbs can also be used to brew tea. |
+| Seasoning | - Provides next to no nutrition. <br>- Can be added to stew to add the “Tasty” buff. |
+| Other | - Provides no satiation when eaten. |
 
