@@ -6,30 +6,41 @@ Using a kettle, you can brew many different kinds of tea, each with its own uniq
 
 Some teas will help cure various illnesses such as the flu, dysentery or food poisoning. Others provide mild but long lasting buffs, and yet others help protect you from the elements or help you sleep. 
 
-|  Tea Name | Effect |
-|---|---|
-| Bittergreen Tea | Fortify Magicka 15 Points |
-| Black Anther Tea | Light 5 Points on Self |
-| Chokeweed Tea | Resist Common Disease 30 Points |
-| Gold Kanet Tea | Fortify Strength 5 Points |
-| Heather Tea | Feather 20 Points |
-| Stoneflower Tea | Fortify Speechcraft 10 Points |
-| Belladonna Tea | Resist Magicka 15 Points |
-| Belladonna Tea | Resist Magicka 10 Points |
-| Coda Flower Tea | Detect Animal 50 Points |
-| Kreshweed Tea | Cures Food Poisoning |
-| Roobrush Tea | Cures Dysentery |
-| Comberry Tea | Cures the Flu |
-| Scathecraw Tea | Resist Blight 40 Points |
-| Fire Petal Tea | Reduce Cold Weather Effects by 20% |
-| Holly Tea | Reduce Cold Weather Effects by 10% |
-| Hackle-lo Tea | Tiredness Gain Reduced by 25% |
-| Trama Root Tea | 1.5x Sleep Recovery |
-| Moon Sugar Coffee | Well Rested Effect |
-| Golden Sedge Tea | Fortify Attack Power 10 Points |
-| Meadow Rye Tea | Fortify Speed 5 Points |
-| Noble Sedge Tea | Fortify Agility 10 Points |
-| Timsa-come-by Tea | Resist Paralysis 40 Points |
+<table>
+<tr><th>Tea Types</th><th>Tea Types</th></tr>
+<tr><td>
+
+| Ingredient | Effect Description |
+|---|---:|
+| Bittergreen | Fortify Magicka 15 Points |
+| Black Anther | Light 5 Points on Self |
+| Chokeweed | Resist Common Disease 30 Points |
+| Gold Kanet | Fortify Strength 5 Points |
+| Heather | Feather 20 Points |
+| Stoneflower | Fortify Speechcraft 10 Points |
+| Belladonna | Resist Magicka 15 Points |
+| Belladonna (Unripened) | Resist Magicka 10 Points |
+| Coda Flower | Detect Animal 50 Points |
+| Kreshweed | Cures Food Poisoning |
+| Roobrush | Cures Dysentery |
+
+</td><td>
+
+| Ingredient | Effect |
+|---|---:|
+| Comberry | Cures the Flu |
+| Scathecraw | Resist Blight 40 Points |
+| Fire Petal | Reduce Cold Weather Effects by 20% |
+| Holly | Reduce Cold Weather Effects by 10% |
+| Hackle-lo | Tiredness Gain Reduced by 25% |
+| Trama Root | 1.5x Sleep Recovery |
+| Moon Sugar | Well Rested Effect |
+| Golden Sedge | Fortify Attack Power 10 Points |
+| Meadow Rye | Fortify Speed 5 Points |
+| Noble Sedge | Fortify Agility 10 Points |
+| Timsa-come-by | Resist Paralysis 40 Points |
+
+</td></tr></table>
 
 ## Grilling
 <img src="https://media1.giphy.com/media/7OOepQ3guEwFnXkLlM/giphy.gif" width="300" align="right"/>
@@ -46,7 +57,6 @@ Attach a cooking pot (i.e. a metal bucket) and an iron ladle in order to make st
 
 Each food type provides a different buff when added to a stew. These buffs can last for many hours, depending on how much stew you have eaten. 
 
-## Food Types
 | Food Type | Description |
 | --------- | ----------- |
 | Food | - Pre-made food such as bread and scuttle. <br>- Provides a large amount of nutrition without needing to cook. |
@@ -57,4 +67,3 @@ Each food type provides a different buff when added to a stew. These buffs can l
 | Herb | - Does not provide much nutrition at all. <br>Can be added to stew to add the “Aromatic” buff. <br>- Many herbs can also be used to brew tea. |
 | Seasoning | - Provides next to no nutrition. <br>- Can be added to stew to add the “Tasty” buff. |
 | Other | - Provides no satiation when eaten. |
-
