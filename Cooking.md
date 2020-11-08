@@ -6,10 +6,7 @@ Using a kettle, you can brew many different kinds of tea, each with its own uniq
 
 Some teas will help cure various illnesses such as the flu, dysentery or food poisoning. Others provide mild but long lasting buffs, and yet others help protect you from the elements or help you sleep. 
 
-<table>
-<tr><th>Tea Types</th><th>Tea Types</th></tr>
-<tr><td>
-
+### Tea Types
 | Ingredient | Effect Description |
 |---|---:|
 | Bittergreen | Fortify Magicka 15 Points |
@@ -23,11 +20,6 @@ Some teas will help cure various illnesses such as the flu, dysentery or food po
 | Coda Flower | Detect Animal 50 Points |
 | Kreshweed | Cures Food Poisoning |
 | Roobrush | Cures Dysentery |
-
-</td><td>
-
-| Ingredient | Effect |
-|---|---:|
 | Comberry | Cures the Flu |
 | Scathecraw | Resist Blight 40 Points |
 | Fire Petal | Reduce Cold Weather Effects by 20% |
@@ -39,8 +31,6 @@ Some teas will help cure various illnesses such as the flu, dysentery or food po
 | Meadow Rye | Fortify Speed 5 Points |
 | Noble Sedge | Fortify Agility 10 Points |
 | Timsa-come-by | Resist Paralysis 40 Points |
-
-</td></tr></table>
 
 ## Grilling
 <img src="https://media1.giphy.com/media/7OOepQ3guEwFnXkLlM/giphy.gif" width="300" align="right"/>
