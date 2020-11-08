@@ -38,7 +38,7 @@ Each food type provides a different buff when added to a stew. These buffs can l
 ## Tea Types
 
 |Tea Name|Description|Effect|
-|:---|---|---:|
+|---|---|---|
 |Bittergreen Tea|The overbearing aroma of Bittergreen tea helps cleanse the mind of distracting thoughts.|Fortify Magicka 15 Points|
 |Black Anther Tea|A popular drink among socialites and those who wish to stand out, Black Anther tea gives the skin a healthy, radiant glow.|Light 5 Points on Self|
 |Chokeweed Tea|Drinking Chokeweed tea helps to boost your immune system. Like any good medicine, it taste absolutely terrible.|Resist Common Disease 30 Points|
