@@ -37,8 +37,6 @@ Each food type provides a different buff when added to a stew. These buffs can l
 
 ## Tea Types
 
-<table><tr><td>
-
 | Ingredient | Effect Description |
 |---|---:|
 | Bittergreen | Fortify Magicka 15 Points |
@@ -52,11 +50,6 @@ Each food type provides a different buff when added to a stew. These buffs can l
 | Coda Flower | Detect Animal 50 Points |
 | Kreshweed | Cures Food Poisoning |
 | Roobrush | Cures Dysentery |
-
-</td><td>
-
-| Ingredient | Effect Description |
-|---|---:|
 | Comberry | Cures the Flu |
 | Scathecraw | Resist Blight 40 Points |
 | Fire Petal | Reduce Cold Weather Effects by 20% |
@@ -68,5 +61,3 @@ Each food type provides a different buff when added to a stew. These buffs can l
 | Meadow Rye | Fortify Speed 5 Points |
 | Noble Sedge | Fortify Agility 10 Points |
 | Timsa-come-by | Resist Paralysis 40 Points |
-
-</td></tr><table>
