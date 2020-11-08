@@ -4,7 +4,7 @@ Boil dirty water in a kettle or cooking pot to make it safe to drink. Build a ca
 ## Tea Brewing
 Using a kettle, you can brew many different kinds of tea, each with its own unique effects. Boil water in a kettle at a campfire and then select the "Brew Tea" option to add an ingredient. 
 
-Some teas will help cure various illnesses such as the flu, dysentery or food poisoning. Others provide mild but long lasting buffs, and yet others help protect you from the elements or help you sleep. See [[ Tea Types | Cooking#tea-types ]] for a full list of tea effects.
+Some teas will help cure various illnesses such as the flu, dysentery or food poisoning. Others provide mild but long lasting buffs, and yet others help protect you from the elements or help you sleep. See [[ here | Cooking#tea-types ]] for a full list of tea effects.
 
 ## Grilling
 <img src="https://media1.giphy.com/media/7OOepQ3guEwFnXkLlM/giphy.gif" width="300" align="right"/>
@@ -36,6 +36,9 @@ Each food type provides a different buff when added to a stew. These buffs can l
 
 
 ## Tea Types
+
+<table><tr><td>
+
 | Ingredient | Effect Description |
 |---|---:|
 | Bittergreen | Fortify Magicka 15 Points |
@@ -49,6 +52,11 @@ Each food type provides a different buff when added to a stew. These buffs can l
 | Coda Flower | Detect Animal 50 Points |
 | Kreshweed | Cures Food Poisoning |
 | Roobrush | Cures Dysentery |
+
+</td><td>
+
+| Ingredient | Effect Description |
+|---|---:|
 | Comberry | Cures the Flu |
 | Scathecraw | Resist Blight 40 Points |
 | Fire Petal | Reduce Cold Weather Effects by 20% |
@@ -60,3 +68,5 @@ Each food type provides a different buff when added to a stew. These buffs can l
 | Meadow Rye | Fortify Speed 5 Points |
 | Noble Sedge | Fortify Agility 10 Points |
 | Timsa-come-by | Resist Paralysis 40 Points |
+
+</td></tr><table>
