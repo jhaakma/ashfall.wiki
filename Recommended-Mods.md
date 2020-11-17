@@ -27,22 +27,34 @@ With Ashfall, you'll need to find a bed if you want a good night's rest. Bed Bud
 
 It goes without saying that seasonal weather goes well with a survival mod like Ashfall. You might want to wait until Summertime before starting that Bloodmoon questline.
 
-### [[ The Publicans | https://www.nexusmods.com/morrowind/mods/45410 ]]
+### [[ The Publicans by Half11 | https://www.nexusmods.com/morrowind/mods/45410 ]]
 
 ***"The Publicans fixes several places in the vanilla game that are set up like inns, but in which Bethesda for some reason has forgotten to add the option to rent a room to."***
 
 Makes finding a place to rest a bit easier by adding Publicans in places where they should have been all along. 
 
-## Compatible
+### [[ Clock Block by Mort | https://www.nexusmods.com/morrowind/mods/46292 ]]
 
-## Kind of Compatible
+***"Adds clock to UI that displays either game world time or real time (depending on settings)."***
 
-- Necessities of Morrowind
+Lets you see the time without having to press the Rest button, an absolute must have. The default setting is real time, so make sure to change it to in-game time in the MCM.
 
-## Not Compatible
+### [[ Quick Loadouts by Merlord | https://www.nexusmods.com/morrowind/mods/46708 ]]
 
-- OpenMW
+***"Quick Loadouts adds hotkeys for equipping entire sets of gear. You can customise whether a loadout includes weapons, armor, clothing and accessories in the MCM menu."***
 
-- Frostwind (Ashfall is the successor to Frostwind)
+Like many of my mods, this was designed specifically with Ashfall in mind. Being able to switch between sets of clothing and armor makes temperature management a breeze. 
 
-- Necessities of Morrowind
+### [[ Go Fletch by Merlord | https://www.nexusmods.com/morrowind/mods/46752 ]]
+
+***"Go Fletch adds a brand new Fletching skill to the game."***
+
+Using Racer Plumes to craft arrows provides a great reason to go hunting, and adds to the self-reliant nature of being a survivalist. 
+
+### [[ The Guar Whisperer by Merlord | https://www.nexusmods.com/morrowind/mods/48247 ]]
+
+***"Allows your to tame and breed guars, and keep them as companions. Intelligent command menu gives unprecedented control over your guar. Attack enemies, fetch items, harvest plants etc. Build trust over time by keeping them happy and healthy to unlock more commands. Fight and play games to level up your guar."***
+
+Surviving the wilderness is just so much more fun with a guar companion. Especially one you can play fetch with. 
+
+The Guar Whisperer is designed to integrate with Ashfall. Survival gear carried by your guar appears on its pack, just like it would on your own backpack. 
