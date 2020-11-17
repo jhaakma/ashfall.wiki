@@ -20,6 +20,8 @@
   - [[ Survival Skill | Other Features#survival-skill ]]
   - [[ Frost Breath | Other Features#frost-breath ]]
 - [[Troubleshooting]]
+- [[ Recommended Mods ]]
+- [[ Compatibility ]]
 - [[Version History | https://github.com/jhaakma/ashfall/tree/release ]]
 - [[Gallery]]
 - [[Credits]]
