@@ -1,5 +1,3 @@
-# Recommended Mods
-
 These are mods which compliment Ashfall mechanics in some way. All of these mods are ones which I personally use and can vouch for. Many of them also happen to be made by me.
 
 ### [[Nighttime Door Locks by LDones | https://www.nexusmods.com/morrowind/mods/45526]]
