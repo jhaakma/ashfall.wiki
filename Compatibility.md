@@ -1,5 +1,9 @@
 This section goes over specific mods which are specifically compatible or incompatible with Ashfall.
 
+## Land Expansion and Overhaul Mods ( Morrowind Rebirth / Tamriel Rebuilt / SHotN etc)
+
+Ashfall is compatible with all major land expansion mods. All campfires are replaced dynamically, all regions are assigned correct climates, all new food items can be cooked/eaten etc. You may find fewer places to purchase survival gear outside of Vvardenfell, but more merchants from these expansions will start selling survival gear over time. 
+
 ## Necessities of Morrowind
 
 Ingredients and food added by NoM works in Ashfall, however none of the needs mechanics or survival gear are compatible. A stripped down, Ashfall compatible version is in the works. 
@@ -12,6 +16,10 @@ Ashfall is the direct successor to Frostwind, and has almost all of the mechanic
 
 In case you haven't noticed, Ashfall is pretty comprehensive. As such, other survival mods tend to be incompatible, and unnecessary. 
 
-## Land Expansion Mods (Tamriel Rebuilt / SHotN etc)
+## Morrowind Crafting
 
-Ashfall is compatible with all land expansion mods. All campfires are replaced dynamically, all regions are assigned correct climates, all new food items can be cooked/eaten etc. You may find fewer places to purchase survival gear outside of Vvardenfell, but more merchants from these expansions will start selling survival gear over time. 
+Ashfall is not fully compatible with Morrowind Crafting yet, as MC adds a whole bunch of items and mechanics that are similar to those added by Ashfall, such as tents and campfires etc. However, MC food and ingredients are compatible, and there are plans to make our mods work together in the future. 
+
+## OpenMW
+
+Ashfall is **not**, I repeat, **not** compatible with OpenMW, nor will it be for the foreseeable future. Ashfall is a heavily scripted mod, using just about every trick in the MWSE/Lua book. OpenMW will have to fully implement lua scripting before Ashfall even has a chance at being ported over. 
