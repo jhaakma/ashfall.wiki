@@ -1,3 +1,5 @@
+This section goes over specific mods which are specifically compatible or incompatible with Ashfall.
+
 ## Necessities of Morrowind
 
 Ingredients and food added by NoM works in Ashfall, however none of the needs mechanics or survival gear are compatible. A stripped down, Ashfall compatible version is in the works. 
