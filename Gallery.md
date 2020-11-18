@@ -12,3 +12,6 @@
 
 # Balmora Rooftop - Merlord
 <img src="https://i.imgur.com/PcJmFNn.png" />
+
+# Camping Mage by VvardenfellStormSage
+<img src="https://cdn.discordapp.com/attachments/563569893404835881/778392525916209163/Morrowind_2020-11-17_16.22.51.901.png" />
