@@ -22,4 +22,4 @@ Despite adding functionality to bottles, wells, trees and bodies of water all ac
 
 Find the latest stable release on the [Nexus](https://www.nexusmods.com/morrowind/mods/49057). The latest development version can be found [here](https://github.com/jhaakma/ashfall/tree/release). To get started, see the [[Installation]] page. 
 
-[Click here to buy me a coffee.](https://ko-fi.com/merlord)
+[☕ Buy me a coffee ☕](https://ko-fi.com/merlord)
