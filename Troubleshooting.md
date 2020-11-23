@@ -15,4 +15,4 @@ If you encounter any issues with Ashfall, you can usually find me on the [Morrow
     * Find the **MWSE.log** file.
     * Send the MWSE.log to me in the #ashfall channel in the Modding Discord, along with a description of the bug and how to replicate it.
 
-Bug reports can also be created here https://github.com/jhaakma/ashfall/issues/new
+Bug reports can also be created [here](https://github.com/jhaakma/ashfall/issues/new).
