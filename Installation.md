@@ -3,6 +3,7 @@
 - Morrowind Code Patch, with Animation Support setting enabled
 - Vanilla real-time shadows disabled
 - [MGE XE](https://www.nexusmods.com/morrowind/mods/41102)
+- The latest MWSE (comes with MGE XE, run the MWSE-update.exe to update it)
 - [Skills Module](https://www.nexusmods.com/morrowind/mods/46034)
 
 ## Instructions:
