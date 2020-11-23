@@ -1,5 +1,5 @@
 ## Requirements:
-- GOTY Morrowind or vanilla with Bloodmoon and Tribunal
+- GOTY Morrowind, or vanilla with Bloodmoon and Tribunal
 - Morrowind Code Patch, with Animation Support setting enabled
 - Vanilla real-time shadows disabled
 - [MGE XE](https://www.nexusmods.com/morrowind/mods/41102)
