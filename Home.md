@@ -1,5 +1,13 @@
 <img src="https://i.imgur.com/sEz5s0C.jpg" />
 
+# Features
+### [[Camping]]
+### [[Temperature | Temperature Mechanics]]
+### [[Cooking]]
+### [[Needs]]
+### [[Disease | Disease Mechanics]]
+### [[ Other Features ]]
+
 # Introduction
 
 <img src="https://i.imgur.com/Nhe7j0k.png" width="500" align="right"/>
