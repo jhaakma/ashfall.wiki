@@ -1,4 +1,6 @@
-<img src="https://i.imgur.com/sEz5s0C.jpg" />
+
+<img src="https://i.imgur.com/Iq0GikN.png" /> 
+
 
 Available now on [Nexus Mods](https://www.nexusmods.com/morrowind/mods/49057).
 
