@@ -1,5 +1,6 @@
 If you encounter any issues with Ashfall, you can usually find me on the [Morrowind Modding Community Discord](https://discord.gg/S5ZT3P8) in the `#ashfall` channel. **Before reporting a bug, please complete the following steps:**
 
+1. Did you install all of the [[ Requirements | Installation ]]?
 1. Make sure the latest version of Ashfall and MWSE are installed:
     * Run `MWSE-Update.exe` in the Morrowind installation folder to make sure MWSE is at the latest version.
     * Check to see if updating the versions resolved your issue. If not, continue to step 2.
