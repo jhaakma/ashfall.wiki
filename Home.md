@@ -1,8 +1,7 @@
 
 <img src="https://i.imgur.com/Iq0GikN.png" /> 
 
-
-Available now on [Nexus Mods](https://www.nexusmods.com/morrowind/mods/49057).
+# <div align="center"><a href="https://www.nexusmods.com/morrowind/mods/49057">Available now on Nexus Mods</a></div>
 
 # Features
 #### [[Camping]]
