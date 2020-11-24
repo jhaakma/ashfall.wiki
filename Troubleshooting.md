@@ -9,8 +9,7 @@ If you encounter any issues with Ashfall, you can usually find me on the [Morrow
     * Go back to `Development Options` tab in the MCM and click "Print data to log".
     * Exit the game
 3. Create a bug report:
-    * Open your Morrowind installation folder.
-    * Find the `MWSE.log` file.
+    * Find the `MWSE.log` file (located in the `Morrowind/` installation folder).
     * Send the MWSE.log to me in the #ashfall channel in the [Modding Discord](https://discord.gg/76jCRGN), along with a description of the bug and how to replicate it.
 
 Bug reports can also be created [here](https://github.com/jhaakma/ashfall/issues/new).
