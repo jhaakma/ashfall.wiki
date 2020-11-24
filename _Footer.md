@@ -1,1 +1,1 @@
-### [Buy me a coffee ☕](https://ko-fi.com/merlord)
+### [CLick here to buy me a coffee ☕](https://ko-fi.com/merlord)
