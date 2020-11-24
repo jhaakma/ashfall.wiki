@@ -1,12 +1,14 @@
 <img src="https://i.imgur.com/sEz5s0C.jpg" />
 
+Available now on [Nexus Mods](https://www.nexusmods.com/morrowind/mods/49057).
+
 # Features
-### [[Camping]]
-### [[ Temperature Mechanics]]
-### [[Cooking]]
-### [[Needs]]
-### [[Disease | Disease Mechanics]]
-### [[ Other Features ]]
+#### [[Camping]]
+#### [[ Temperature Mechanics]]
+#### [[Cooking]]
+#### [[Needs]]
+#### [[Disease | Disease Mechanics]]
+#### [[ Other Features ]]
 
 # Introduction
 
