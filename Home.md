@@ -2,7 +2,7 @@
 
 # Features
 ### [[Camping]]
-### [[Temperature | Temperature Mechanics]]
+### [[ Temperature Mechanics]]
 ### [[Cooking]]
 ### [[Needs]]
 ### [[Disease | Disease Mechanics]]
