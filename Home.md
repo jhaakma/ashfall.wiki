@@ -29,6 +29,3 @@ Wherever possible, Ashfall mechanics are communicated in an immersive and visual
 Despite adding functionality to bottles, wells, trees and bodies of water all across Vvardenfell, Ashfall contains absolutely no cell edits. It is compatible with almost everything, including land expansion mods such as Tamriel Rebuilt, as well as Morrowind Rebirth, with no compatibility ESPs required.
 
 Find the latest stable release on the [Nexus](https://www.nexusmods.com/morrowind/mods/49057). The latest development version can be found [here](https://github.com/jhaakma/ashfall/tree/release). To get started, see the [[Installation]] page. 
-   
-<br>
-<div align="center"><a href="https://ko-fi.com/merlord">☕ Buy me a coffee ☕</a></div>
