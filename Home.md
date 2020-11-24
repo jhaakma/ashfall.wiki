@@ -7,12 +7,12 @@
 
 
 
-#### [[Camping]]
-#### [[ Temperature Mechanics]]
-#### [[Cooking]]
-#### [[Needs]]
-#### [[Disease | Disease Mechanics]]
-#### [[ Other Features ]]
+- #### [[Camping]]
+- #### [[ Temperature Mechanics]]
+- #### [[Cooking]]
+- #### [[Needs]]
+- #### [[Disease | Disease Mechanics]]
+- #### [[ Other Features ]]
 
 # Introduction
 <img src="https://i.imgur.com/Nhe7j0k.png" width="500" align="right"/>
