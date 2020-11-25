@@ -30,4 +30,27 @@ Trinkets hang above the entryway and provide various benefits, usually while the
 - Skull Ward: Prevents you from being attacked while sleeping.
 - Lantern: Not technically a trinket, but attaches in the same place. Provides light, obviously.  
 
+### Banners
 
+Purely cosmetic (unless I can think of a use for them), attach a banner to the back of your tent. 
+
+
+## Non-Campfire Cooking Stations
+
+Still needs a bit of refactoring to get this working. Need to pester Null about the extraStringData bug. 
+
+The aim is for cooking stations added by other mods to require no scripts. All configuration will be stored as string data on the mesh itself, and Ashfall will do all the work detecting the station and implementing the menu.
+
+### Configs:
+#### Grill
+- HasGrill - mesh comes with permanently attached grill
+- NeedsGrill - mesh has SwitchNode for adding and removing grill
+- GrillHeight - The height of the grill on the mesh, used for detecting when ingredients are sitting on the grill.
+
+#### Cooking Pot
+- HasCookingPot
+- NeedsCookingPot
+
+#### Fuel
+- NeedsFuel - If true, requires adding firewood and lighting to work, otherwise is considered always lit
+- ProvidesHeat - If true, heat is determined by fuel level (or standard value if doesn't need fuel), otherwise doesn't provide heat at all
