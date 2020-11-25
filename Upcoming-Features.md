@@ -11,15 +11,15 @@ While holding shift and activating (or dropping water on the paper doll), activa
 
 ## Modular Tents
 
-Tents now come as just the canvas base, with no tarp. Purchase addons that can be attached for added bonuses:
+Tents now come as just the base, with no tarp. Purchase add-ons that can be attached for added bonuses:
 
 ### Tarpolines
 
-Made from different materials to provide varying levels of warmth, wetness protection etc (Wetness protection doesn't slow the rate of wetness, rather it caps the maximum level of wetness you get while inside the tent).
+Made from different materials to provide varying levels of temperature and wetness protection etc. Wetness protection doesn't slow the rate of wetness, rather it caps the maximum level of wetness you get while inside the tent. Rather than a raw temperature value, "warm" tarps reduce cold temperatures while "breathable" tarps reduce hot temperatures.
 
-- Fur Tarp: Provides lots of warmth, minimal wetness protection
-
-- Canvas Tarp: Minimal warmth (good for hot areas, prevents overheating), high wetness protection
+- Fur Tarp: Protect from cold, low wetness protection.
+- Leather Tarp: No temperature protection, high wetness protection.
+- Canvas Tarp: Protects from heat, low wetness protection
 
 ### Trinkets
 
