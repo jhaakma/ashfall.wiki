@@ -1,8 +1,8 @@
 Welcome to my secret page where I keep track of new features I want to add!
 
-## Water Container Menu - Shift Click
+## Water Container Menu
 
-While holding shift and activating (or dropping water on the paper doll), activate the water container menu (currently the water menu activates automatically when your hydration is full or the water is dirty).
+Holding shift and activating a water container (or dropping it onto the paper doll) activates the water container menu (currently the water menu activates automatically when your hydration is full or the water is dirty).
 
 - Drink
 - Empty
