@@ -9,6 +9,10 @@ Holding shift and activating a water container (or dropping it onto the paper do
 - **Douse** (new): pour water on yourself to cool off (or if you need that fire resistance)
 - **Add Ingredient** (new): Like brewing tea but for cold drinks
 
+### Cold Drinks
+
+
+
 ## Modular Tents
 
 Tents now come as just the base, with no tarp. Purchase add-ons that can be attached for added bonuses:
