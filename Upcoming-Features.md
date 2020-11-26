@@ -1,12 +1,12 @@
-Welcome to my secret page where I keep track of new features I want to add!
+Welcome to my secret page where I keep track of new features I'm planning to add. 
 
-## Water Container Menu
+## New Water Container Menu Options
 
 Holding shift and activating a water container (or dropping it onto the paper doll) activates the water container menu (currently the water menu activates automatically when your hydration is full or the water is dirty).
 
 - Drink
 - Empty
-- **Douse** (new): pour water on yourself to cool off
+- **Douse** (new): pour water on yourself to cool off (or if you need that fire resistance)
 - **Add Ingredient** (new): Like brewing tea but for cold drinks
 
 ## Modular Tents
@@ -54,3 +54,4 @@ The aim is for cooking stations added by other mods to require no scripts. All c
 #### Fuel
 - NeedsFuel - If true, requires adding firewood and lighting to work, otherwise is considered always lit
 - ProvidesHeat - If true, heat is determined by fuel level (or standard value if doesn't need fuel), otherwise doesn't provide heat at all
+
