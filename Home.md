@@ -5,7 +5,7 @@
 
 # Features
 
-
+See the [gameplay trailer](https://youtu.be/jC9DNAety1Y) for a quick intro to Ashfall mechanics.
 
 - #### [[Camping]]
 - #### [[ Temperature Mechanics]]
