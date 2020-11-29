@@ -22,6 +22,6 @@
 - [[Troubleshooting]]
 - [[ Recommended Mods ]]
 - [[ Compatibility ]]
-- [[Version History | https://github.com/jhaakma/ashfall/tree/release ]]
+- [[ Change Log ]]
 - [[Gallery]]
 - [[Credits]]
