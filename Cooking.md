@@ -39,25 +39,24 @@ Each food type provides a different buff when added to a stew. These buffs can l
 
 |Tea Name|Description|Effect|
 |---|---|---|
+|Belladonna Tea|Belladonna berries make for a slighty bitter tea that provides a mild resistance against magicka. Unripened berries have a slightly weaker effect.|Resist Magicka 10 Points|
 |Bittergreen Tea|The overbearing aroma of Bittergreen tea helps cleanse the mind of distracting thoughts.|Fortify Magicka 15 Points|
 |Black Anther Tea|A popular drink among socialites and those who wish to stand out, Black Anther tea gives the skin a healthy, radiant glow.|Light 5 Points on Self|
 |Chokeweed Tea|Drinking Chokeweed tea helps to boost your immune system. Like any good medicine, it taste absolutely terrible.|Resist Common Disease 30 Points|
-|Gold Kanet Tea|Tea brewed from the Gold Kanet flower is known to enhance one's strength.|Fortify Strength 5 Points|
-|Heather Tea|Heather tea is a relaxing beverage that makes you light on your feet.|Sanctuary 5 Points|
-|Stoneflower Tea|The pleasant, floral aroma of Stoneflower tea lingers on the breath longer after it is consumed.|Fortify Speechcraft 10 Points|
-|Belladonna Tea|Belladonna berries make for a slighty bitter tea that provides a mild resistance against magicka.|Resist Magicka 15 Points|
-|Belladonna Tea|Belladonna berries make for a slighty bitter tea that provides a mild resistance against magicka. Unripened berries have a slightly weaker effect.|Resist Magicka 10 Points|
 |Coda Flower Tea|Tea made from the coda flower has a mild psychotropic effect that allows one to sense nearby lifeforms.|Detect Animal 50 Points|
-|Kreshweed Tea|Kreshweed tea is a powerful laxative, making it an effective cure for food poisoning.|Cures Food Poisoning|
-|Roobrush Tea|Roobrush tea has a smooth, slightly nutty flavor, and is used as a cure for dysentery.|Cures Dysentery|
 |Comberry Tea|A tea brewed from comberries is a well known home remedy for the flu.|Cures the Flu|
-|Scathecraw Tea|Scathecraw Tea provides a modest resistance against blight disease.|Resist Blight 40 Points|
 |Fire Petal Tea|Fire Petal tea is a spicy beverage that helps keep one warm on cold nights.|Reduce Cold Weather Effects by 20%|
-|Holly Tea|A sweet, fragrant tea often served in Solstheim for its ability to stave off the cold.|Reduce Cold Weather Effects by 10%|
-|Hackle-lo Tea|Hackle-lo tea increases energy and alertness, allowing one to stay awake for longer.|Tiredness Gain Reduced by 25%|
-|Trama Root Tea|Trama Root tea is dark and bitter. The Ashlanders drink this tea for its calming effects.|1.5x Sleep Recovery|
-|Moon Sugar Coffee|While not as potent as Skooma, a coffee made with Moon Sugar will make one feel awake and alert. Be warned however, you may find yourself exhausted once the effect wears off.|Well Rested Effect|
+|Gold Kanet Tea|Tea brewed from the Gold Kanet flower is known to enhance one's strength.|Fortify Strength 5 Points|
 |Golden Sedge Tea|A favourite among fighters, Golden Sedge tea increases attack power.|Fortify Attack Power 10 Points|
+|Hackle-lo Tea|Hackle-lo tea increases energy and alertness, allowing one to stay awake for longer.|Tiredness Gain Reduced by 25%|
+|Heather Tea|Heather tea is a relaxing beverage that makes you light on your feet.|Sanctuary 5 Points|
+|Holly Tea|A sweet, fragrant tea often served in Solstheim for its ability to stave off the cold.|Reduce Cold Weather Effects by 10%|
+|Kreshweed Tea|Kreshweed tea is a powerful laxative, making it an effective cure for food poisoning.|Cures Food Poisoning|
 |Meadow Rye Tea|Tea brewed from Meadow Rye acts as a powerful stimulant, increasing one's speed.|Fortify Speed 5 Points|
+|Moon Sugar Coffee|While not as potent as Skooma, a coffee made with Moon Sugar will make one feel awake and alert. Be warned however, you may find yourself exhausted once the effect wears off.|Well Rested Effect|
 |Noble Sedge Tea|A rare beverage, prized among Acrobats, the Noble Sedge tea improves one's Agility.|Fortify Agility 10 Points|
+|Roobrush Tea|Roobrush tea has a smooth, slightly nutty flavor, and is used as a cure for dysentery.|Cures Dysentery|
 |Timsa-come-by Tea|Tea brewed from this rare plant makes one highly resistant to paralysis.|Resist Paralysis 40 Points|
+|Trama Root Tea|Trama Root tea is dark and bitter. The Ashlanders drink this tea for its calming effects.|1.5x Sleep Recovery|
+|Scathecraw Tea|Scathecraw Tea provides a modest resistance against blight disease.|Resist Blight 40 Points|
+|Stoneflower Tea|The pleasant, floral aroma of Stoneflower tea lingers on the breath longer after it is consumed.|Fortify Speechcraft 10 Points|
