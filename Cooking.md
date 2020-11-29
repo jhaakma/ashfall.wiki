@@ -43,7 +43,7 @@ Each food type provides a different buff when added to a stew. These buffs can l
 |Black Anther Tea|A popular drink among socialites and those who wish to stand out, Black Anther tea gives the skin a healthy, radiant glow.|Light 5 Points on Self|
 |Chokeweed Tea|Drinking Chokeweed tea helps to boost your immune system. Like any good medicine, it taste absolutely terrible.|Resist Common Disease 30 Points|
 |Gold Kanet Tea|Tea brewed from the Gold Kanet flower is known to enhance one's strength.|Fortify Strength 5 Points|
-|Heather Tea|Heather tea is a relaxing beverage that helps take the weight off your shoulders.|Feather 20 Points|
+|Heather Tea|Heather tea is a relaxing beverage that makes you light on your feet.|Sanctuary 5 Points|
 |Stoneflower Tea|The pleasant, floral aroma of Stoneflower tea lingers on the breath longer after it is consumed.|Fortify Speechcraft 10 Points|
 |Belladonna Tea|Belladonna berries make for a slighty bitter tea that provides a mild resistance against magicka.|Resist Magicka 15 Points|
 |Belladonna Tea|Belladonna berries make for a slighty bitter tea that provides a mild resistance against magicka. Unripened berries have a slightly weaker effect.|Resist Magicka 10 Points|
