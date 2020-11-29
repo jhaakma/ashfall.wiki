@@ -3,7 +3,6 @@
 
 ### v1.0.1
  - Added MCM option for whether Atronachs regain magicka lost from thirst
- - Added MCM option for toggling backpacks
  - Added compatibility with Yurt Crafting and On the Move
  - Adjusted Survival skill increase rate
  - Scripted potions no longer hydrate
