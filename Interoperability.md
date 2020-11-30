@@ -17,7 +17,15 @@ event.register("Ashfall:Interop", function()
 
 end)
 ```
-In the space between `function()` and `end` is where you put the functions that call the Ashfall APIs. 
+In the space between `function()` and `end` is where you put the functions that call the Ashfall APIs. For example:
+```lua
+event.register("Ashfall:Interop", function()
+    event.trigger("Ashfall:RegisterActivators", {data = {
+        mymod_water_01 = "water",
+        mymod_ex_log_01 = "wood"
+    }})
+end)
+```
 
 # Object Registration APIs
 Use the following APIs to add Ashfall compatibility to your modded items. 
