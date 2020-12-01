@@ -60,13 +60,14 @@ Use this API to register new sources of firewood and water.
 Pass the function a table of key/value pairs. Keys must be ids of **activator** or **static** objects. Values must be strings matching the [[ Activator Types | Interoperability#activator-types]] listed below.
 
 ### Activator Types
-| Activator Type | Description |
-| --- | --- | 
-| `water` | Bodies of water such as lakes and streams. Provides dirty water when activated. |
-| `well` | Provides clean water when activated. | 
-| `basin` | Provides clean water when activated. | 
-| `tree`| Harvest wood by chopping with an axe. | 
-| `wood` | Harvest wood by chopping with an axe. | 
+| Activator Type | Description | Tooltip |
+| --- | --- | --- |
+| `water` | Bodies of water such as lakes and streams. Provides dirty water when activated. | Water (Dirty) |
+| `waterClean` | Provides clean water when activated. | Water (Clean) |
+| `well` | Provides clean water when activated. | Well (Clean)|
+| `basin` | Provides clean water when activated. | Basin (Clean)|
+| `tree`| Harvest wood by chopping with an axe. | Tree |
+| `wood` | Harvest wood by chopping with an axe. | Wood |
 
 ### Usage
 ```lua
