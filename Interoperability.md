@@ -77,6 +77,7 @@ ashfall.registerActivators{
 }
 ```
 
+
 ## Register Water Containers
 Use this event to register containers to hold water/tea/stew.
 
@@ -104,7 +105,7 @@ ashfall.registerWaterContainers{
 }
 ```
 
-## Register Food
+## Register Foods
 Use this event to register new foods. 
 
 Pass the function a table of key/value pairs. Keys must be ids of alchemy or ingredient objects. Values must be strings matching the [[ Food Types | Interoperability#food-types]] listed below.
@@ -126,7 +127,28 @@ See the [[Cooking | Cooking#food-types]] page for more info on the different foo
 ### Usage
 ```lua
 ashfall.registerFoods{
-    ingred_mushroom_01 = "mushroom",
-    ingred_meat_cooked_01 = "cookedMeat"
+    myMod_ingred_mushroom_01 = "mushroom",
+    myMod_ingred_meat_cooked_01 = "cookedMeat"
+}
+```
+
+
+## Register Heat Sources
+Use this event to register new heat sources. 
+
+Pass the function a table of key/value pairs. Keys must be ids of objects. Values must be numbers ranging from 0 to 500, indicating the heat emitted by the object.
+
+### Example Heat Values
+| Source | Heat Value |
+| --- | --- |
+| Fire | 100 |
+| Steam Vent | 80 |
+| Lava Pool | 250 |
+
+### Usage
+```lua
+ashfall.registerHeatSources{
+    myMod_ex_flame_01 = 100,
+    myMod_ex_lavapool_01 = 250
 }
 ```
