@@ -57,7 +57,7 @@ Use the following APIs to add Ashfall compatibility to your modded items.
 ## Ashfall:RegisterActivators
 Use this API to register new sources of firewood and water.
 
-Pass the function a table of key/value pairs. Keys must be ids of **activator** or **static** objects. Values must be strings matching the [[Activator Types]] listed below.
+Pass the function a table of key/value pairs. Keys must be ids of **activator** or **static** objects. Values must be strings matching the [[ Activator Types | Interoperability#activator-types]] listed below.
 
 ### Activator Types
 | Activator Type | Description |
@@ -80,7 +80,7 @@ ashfall.registerActivators{
 
 Use this event to register containers to hold water/tea/stew.
 
-Pass the function a table of key/value pairs. Keys must be ids of Miscellaneous objects. Values must be strings matching the [[Water Container Types]] listed below.
+Pass the function a table of key/value pairs. Keys must be ids of Miscellaneous objects. Values must be strings matching the [[Water Container Types | Interoperability#water-container-types]] listed below.
 
 ### Water Container Types
 |Water Container Type| Capacity | Holds Stew |
