@@ -2,6 +2,30 @@ Ashfall has a number of simple APIs for interfacing with the mod. You can regist
 
 It is recommended you set Ashfall's log level to `DEBUG` in the MCM (under Development Options->Log Level) while creating your API functions. Check `mwse.log` to see if your functions were successful. 
 
+## Quick Reference:
+```lua
+event.register("Ashfall:Interop", function(ashfall)
+    ashfall.registerActivators{
+        Furn_DE_Lecturn = "waterClean",
+        Furn_Com_Planter = "well"
+    }
+
+    ashfall.registerWaterContainers{
+        misc_de_drum_01 = "jug",
+        misc_de_drum_02 = 50
+    }
+
+    ashfall.registerFoods{
+        ingred_pearl_01 = "mushroom",
+        p_feather_b = "cookedMeat"
+    }
+
+    ashfall.registerHeatSources{
+        furn_anvil00 = 100
+    }
+end)
+```
+
 # Creating an Interop File
 
 Create a folder named after your mod in `Data Files/MWSE/mods`, then inside that, create a file called `main.lua`. So if our mod name was called "Test Mod", it might look something like this:
@@ -12,20 +36,18 @@ Data Files/MWSE/mods/TestMod/main.lua
 Open `main.lua` with an IDE or text editor, such as notepad++. Add the following text:
 
 ```lua
-event.register("Ashfall:Interop", function()
+event.register("Ashfall:Interop", function(ashfall)
 
 
 end)
 ```
-In the space between `function()` and `end` is where you put the functions that call the Ashfall APIs. For example:
+In the space between `function(ashfall)` and `end` is where you put the functions that call the Ashfall APIs. For example:
 ```lua
-event.register("Ashfall:Interop", function()
-    event.trigger("Ashfall:RegisterActivators", {
-        data = {
-            mymod_water_01 = "water",
-            mymod_ex_log_01 = "wood"
-        }
-    })
+event.register("Ashfall:Interop", function(ashfall)
+    ashfall.registerActivators{
+        mymod_water_01 = "water",
+        mymod_ex_log_01 = "wood"
+    }
 end)
 ```
 
@@ -33,7 +55,10 @@ end)
 Use the following APIs to add Ashfall compatibility to your modded items. 
 
 ## Ashfall:RegisterActivators
-Use this event to register new sources of firewood and water.
+Use this API to register new sources of firewood and water.
+
+Pass the function a table of key/value pairs. Keys must be ids of **activator** or **static** objects. Values must be strings matching the [[Activator Types]] listed below.
+
 ### Activator Types
 | Activator Type | Description |
 | --- | --- | 
@@ -43,33 +68,39 @@ Use this event to register new sources of firewood and water.
 | `tree`| Harvest wood by chopping with an axe. | 
 | `wood` | Harvest wood by chopping with an axe. | 
 
-### Event Parameters
-| Parameter | Description |
-| --- | --- | 
-| `data` | A table of id, activator type pairs. For example: `data = { myMod_water_01 = "water", myMod_tree_01 = "tree" }` |
-| `usePatterns` | Optional value, allows for partial patches on the ids provided in the `data` table. Default value: false |
-
-Make sure the activator type is valid. It must be lowercase, and match the ids int 
-
-### Examples
-Example using exact object ids:
+### Usage
 ```lua
-event.trigger("Ashfall:RegisterActivators", {
-    data = {
-        mymod_water_01 = "water",
-        mymod_ex_log_01 = "wood"
-    }
-})
+ashfall.registerActivators{
+    mymod_water_01 = "water",
+    mymod_ex_log_01 = "wood"
+}
 ```
 
-Example using patterns:
+## Ashfall:registerWaterContainers
+
+Use this event to register containers to hold water/tea/stew.
+
+Pass the function a table of key/value pairs. Keys must be ids of Miscellaneous objects. Values must be strings matching the [[Water Container Types]] listed below.
+
+### Water Container Types
+|Water Container Type| Capacity | Holds Stew |
+|---|---|---|
+| `cup` | 20 | false |
+| `glass` | 20 | false |
+| `goblet` | 20 | false |
+| `mug` | 30 | false |
+| `tankard` | 30 | false |
+| `flask` | 80 | false |
+| `bottle` | 90 | false |
+| `pot` | 100 | **true** |
+| `jug` | 200 | false |
+| `pitcher` | 19 | false |
+
+### Usage
 ```lua
-event.trigger("Ashfall:RegisterActivators", {
-    data = {
-        mymod_water_ = "water",
-        mymod_ex_log_ = "wood"
-    },
-    usePatterns = true
-})
+ashfall.registerActivators{
+    mymod_water_01 = "water",
+    mymod_ex_log_01 = "wood"
+}
 ```
 
