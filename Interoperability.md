@@ -8,17 +8,30 @@ It is recommended you set Ashfall's log level to `DEBUG` in the MCM (under Devel
 event.register("Ashfall:Interop", function(ashfall)
     ashfall.registerActivators{
         mymod_water_01 = "water",
-        mymod_ex_log_01 = "wood"
+        mymod_fountain_01 = "waterClean",
+        mymod_well_01 = "well",
+        mymod_ex_tree_01 = "tree",
+        mymod_ex_log_01 = "wood",
     }
 
     ashfall.registerWaterContainers{
+        myMod_misc_cup_01 = "cup",
         myMod_misc_bottle_01 = "bottle",
         myMod_misc_jug_01 = "jug",
+        myMod_misc_flask_01 = "flask",
+        myMod_misc_pitcher_01 = "pitcher",
+        myMod_misc_pot_01 = "pot",
     }
 
     ashfall.registerFoods{
+        myMod_ingred_pork_01 = "meat",
+        myMod_ingred_pork_cooked_01 = "cookedMeat"
         myMod_ingred_mushroom_01 = "mushroom",
-        myMod_ingred_meat_cooked_01 = "cookedMeat"
+        myMod_ingred_vegetable_01 = "vegetable",
+        myMod_ingred_egg_01 = "egg",
+        myMod_ingred_herb_01 = "herb",
+        myMod_ingred_salt_01 = "seasoning",
+        myMod_ingred_big_mac_01 = "food",
     }
 
     ashfall.registerHeatSources{
