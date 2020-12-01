@@ -4,7 +4,7 @@ It is recommended you set Ashfall's log level to `DEBUG` in the MCM (under Devel
 
 ## Quick Reference:
 ```lua
---Data Files/MWSE/mods/MyMod/main.lua
+--Data Files/MWSE/mods/[ModName]/main.lua
 event.register("Ashfall:Interop", function(ashfall)
     ashfall.registerActivators{
         mymod_water_01 = "water",
