@@ -96,7 +96,7 @@ ashfall.registerActivators{
 ## Register Water Containers
 Use this event to register containers to hold water/tea/stew.
 
-Pass the function a table of key/value pairs. Keys must be ids of Miscellaneous objects. Values must be strings matching the [[Water Container Types | Interoperability#water-container-types]] listed below.
+Pass the function a table of key/value pairs. Keys must be ids of **misc** objects. Values must be strings matching the [[Water Container Types | Interoperability#water-container-types]] listed below.
 
 ### Water Container Types
 |Water Container Type| Capacity | Holds Stew |
@@ -123,7 +123,7 @@ ashfall.registerWaterContainers{
 ## Register Foods
 Use this event to register new foods. 
 
-Pass the function a table of key/value pairs. Keys must be ids of alchemy or ingredient objects. Values must be strings matching the [[ Food Types | Interoperability#food-types]] listed below.
+Pass the function a table of key/value pairs. Keys must be ids of **alchemy** or **ingredient** objects. Values must be strings matching the [[ Food Types | Interoperability#food-types]] listed below.
 
 ### Food Types
 | Food Type | Description |
