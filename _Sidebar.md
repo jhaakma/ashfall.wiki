@@ -20,6 +20,7 @@
   - [[ Survival Skill | Other Features#survival-skill ]]
   - [[ Frost Breath | Other Features#frost-breath ]]
 - [[Troubleshooting]]
+- [[ Interoperability ]]
 - [[ Recommended Mods ]]
 - [[ Compatibility ]]
 - [[ Change Log ]]
