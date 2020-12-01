@@ -63,9 +63,9 @@ Pass the function a table of key/value pairs. Keys must be ids of **activator** 
 | Activator Type | Description | Tooltip |
 | --- | --- | --- |
 | `water` | Bodies of water such as lakes and streams. Provides dirty water when activated. | Water (Dirty) |
-| `waterClean` | Provides clean water when activated. | Water (Clean) |
-| `well` | Provides clean water when activated. | Well (Clean)|
-| `basin` | Provides clean water when activated. | Basin (Clean)|
+| `waterClean` | Provides clean water when activated. | Water |
+| `well` | Provides clean water when activated. | Well |
+| `basin` | Provides clean water when activated. | Basin |
 | `tree`| Harvest wood by chopping with an axe. | Tree |
 | `wood` | Harvest wood by chopping with an axe. | Wood |
 
