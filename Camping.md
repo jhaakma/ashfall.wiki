@@ -7,6 +7,11 @@ See [[Cooking]] for how to cook food at your campfire.
 
 <img src="https://i.imgur.com/TCDChpq.png" height="200"/><img src="https://i.imgur.com/0oT7ogy.jpg" height="200"/>
 
+## Campfire Menu
+The options available in the menu when you activate your campfire depend on what part of the campfire you are looking at. For example, look at the base of the campfire to enable the sitting option, look at the cooking to add ingredients etc.
+
+<img src="https://i.imgur.com/ZAGSV6J.png" height="200"/>
+
 ## Passing Time
 You can pass the time by sitting at a campfire or laying down on a bedroll. Time will speed up until you press any key to cancel. These count as "waiting" and "resting", respectively, and you will recover health/magicka/fatigue at the same rate. 
 
