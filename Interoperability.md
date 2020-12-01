@@ -6,22 +6,23 @@ It is recommended you set Ashfall's log level to `DEBUG` in the MCM (under Devel
 ```lua
 event.register("Ashfall:Interop", function(ashfall)
     ashfall.registerActivators{
-        Furn_DE_Lecturn = "waterClean",
-        Furn_Com_Planter = "well"
+        mymod_water_01 = "water",
+        mymod_ex_log_01 = "wood"
     }
 
     ashfall.registerWaterContainers{
-        misc_de_drum_01 = "jug",
-        misc_de_drum_02 = 50
+        myMod_misc_bottle_01 = "bottle",
+        myMod_misc_jug_01 = "jug",
     }
 
     ashfall.registerFoods{
-        ingred_pearl_01 = "mushroom",
-        p_feather_b = "cookedMeat"
+        myMod_ingred_mushroom_01 = "mushroom",
+        myMod_ingred_meat_cooked_01 = "cookedMeat"
     }
 
     ashfall.registerHeatSources{
-        furn_anvil00 = 100
+        myMod_ex_flame_01 = 100,
+        myMod_ex_lavapool_01 = 250
     }
 end)
 ```
@@ -100,8 +101,8 @@ Pass the function a table of key/value pairs. Keys must be ids of Miscellaneous 
 ### Usage
 ```lua
 ashfall.registerWaterContainers{
-    mymod_water_01 = "water",
-    mymod_ex_log_01 = "wood"
+    myMod_misc_bottle_01 = "bottle",
+    myMod_misc_jug_01 = "jug",
 }
 ```
 
