@@ -5,17 +5,17 @@ A Campfire provides light and heat based on how much fuel is added to it. Fuel b
 
 See [[Cooking]] for how to cook food at your campfire. 
 
-<img src="https://i.imgur.com/TCDChpq.png" height="300"/><img src="https://i.imgur.com/0oT7ogy.jpg" height="300"/>
+<img src="https://i.imgur.com/TCDChpq.png" height="250"/><img src="https://i.imgur.com/0oT7ogy.jpg" height="250"/>
 
 ## Campfire Menu
 The options available in the menu when you activate your campfire depend on what part of the campfire you are looking at. For example, look at the base of the campfire to enable the sitting option, look at the cooking to add ingredients etc.
 
-<img src="https://i.imgur.com/ZAGSV6J.png" height="400"/>
+<img src="https://i.imgur.com/ZAGSV6J.png" height="350"/>
 
 ## Passing Time
 You can pass the time by sitting at a campfire or laying down on a bedroll. Time will speed up until you press any key to cancel. These count as "waiting" and "resting", respectively, and you will recover health/magicka/fatigue at the same rate. 
 
-<img src="https://i.imgur.com/azAVeUE.png" height="300/><img src="https://i.imgur.com/6hLhGNd.png" height="300
+<img src="https://i.imgur.com/azAVeUE.png" height="250"/><img src="https://i.imgur.com/6hLhGNd.png" height="250"/>
 
 ## Camping Gear
 <img src="https://i.imgur.com/Ff3V6tj.png" width="300" align="right"/>
