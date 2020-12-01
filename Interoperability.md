@@ -54,7 +54,7 @@ end)
 # Object Registration APIs
 Use the following APIs to add Ashfall compatibility to your modded items. 
 
-## Ashfall:RegisterActivators
+## Register Activators
 Use this API to register new sources of firewood and water.
 
 Pass the function a table of key/value pairs. Keys must be ids of **activator** or **static** objects. Values must be strings matching the [[ Activator Types | Interoperability#activator-types]] listed below.
@@ -77,8 +77,7 @@ ashfall.registerActivators{
 }
 ```
 
-## Ashfall:registerWaterContainers
-
+## Register Water Containers
 Use this event to register containers to hold water/tea/stew.
 
 Pass the function a table of key/value pairs. Keys must be ids of Miscellaneous objects. Values must be strings matching the [[Water Container Types | Interoperability#water-container-types]] listed below.
@@ -99,9 +98,35 @@ Pass the function a table of key/value pairs. Keys must be ids of Miscellaneous 
 
 ### Usage
 ```lua
-ashfall.registerActivators{
+ashfall.registerWaterContainers{
     mymod_water_01 = "water",
     mymod_ex_log_01 = "wood"
 }
 ```
 
+## Register Food
+Use this event to register new foods. 
+
+Pass the function a table of key/value pairs. Keys must be ids of alchemy or ingredient objects. Values must be strings matching the [[ Food Types | Interoperability#food-types]] listed below.
+
+### Food Types
+| Food Type | Description |
+| --------- | ----------- |
+| `food` | Pre-made food such as bread and scuttle. |
+| `meat` | Must be cooked in a grill or a stew before it is safe to eat. |
+| `cookedMeat` | Pre-cooked meat, as if it had been cooked on a grill. |
+| `egg` | Provides moderate amount of nutrition. |
+| `vegetable` | Can be eaten raw for a medium amount of nutrition, or grilled to improve nutrition value even further.  |
+| `mushroom` | Can be grilled to increase nutrition. |
+| `herb` | Provides little nutrition, used in stews. |
+| `seasoning` | Provides next to no nutrition, used in stews. |
+
+See the [[Cooking | Cooking#food-types]] page for more info on the different food types. 
+
+### Usage
+```lua
+ashfall.registerFoods{
+    ingred_mushroom_01 = "mushroom",
+    ingred_meat_cooked_01 = "cookedMeat"
+}
+```
