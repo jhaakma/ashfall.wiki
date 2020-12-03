@@ -1,5 +1,14 @@
 Welcome to my secret page where I keep track of new features I'm planning to add. 
 
+## Bellows
+
+- Bellows now sold by camping merchants.
+- Add them to campfires like any other attachment.
+- When you activate the bellows (no menu necessary), fuel consumption and heat production increases for a short time.
+- You can use bellows multiple times, with diminishing returns. 
+- Fuel level effect of heat production decreased to balance it out
+- Becomes useful if you want a lot of heat (for cooking or drying off) for a short amount of time without using too much fuel.
+
 ## New Water Container Menu Options
 
 Holding shift and activating a water container (or dropping it onto the paper doll) activates the water container menu (currently the water menu activates automatically when your hydration is full or the water is dirty).
