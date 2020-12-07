@@ -19,6 +19,8 @@ To begin, start with [[ creating an interop file | Interoperability#creating-an-
 local ashfall = include("mer.ashfall.interop")
 if ashfall then
 
+    --Object Registration
+
     ashfall.registerActivators{
         ex_water_01 = "water",
         in_fountain_01 = "waterClean",
@@ -58,6 +60,12 @@ if ashfall then
         ["Frigid Wastes"] = 'polar'
         ["My Custom Region"] = { min = -50, max = 50 },
     }
+
+    --Skills
+
+    local skillLevel = ashfall.getSurvivalSkill()
+
+    ashfall.progressSurvivalSkill(20)
 
 end
 ```
