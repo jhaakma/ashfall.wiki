@@ -2,6 +2,11 @@ Ashfall has a number of simple APIs for interfacing with the mod. You can regist
 
 It is recommended you set Ashfall's log level to `DEBUG` in the MCM (under Development Options->Log Level) while creating your API functions. Check `mwse.log` to see if your functions were successful. 
 
+## APIs
+
+- [[ Activators || Interoperability#register-activators ]]
+- [[ Water Containers || Interoperability#register-water-containers ]]
+
 ## Quick Reference:
 ```lua
 --Data Files/MWSE/mods/[ModName]/main.lua
@@ -39,6 +44,12 @@ if ashfall then
         myMod_ex_flame_01 = 100,
         myMod_ex_lavapool_01 = 250,
         id_ice_cube_01 = -50
+    }
+
+    ashfall.registerClimates{
+        ["The Hot Lands"] = 'volcanic',
+        ["Frigid Wastes"] = 'polar'
+        ["My Custom Region"] = { min = -50, max = 50 },
     }
 end
 ```
@@ -169,5 +180,32 @@ ashfall.registerHeatSources{
     myMod_ex_flame_01 = 100,
     myMod_ex_lavapool_01 = 250,
     id_ice_cube_01 = -50
+}
+```
+
+
+## Register Region Climates
+Use this event to register climates for new regions. Min and max values correspond to the temperature at midnight and midday, respectively.
+
+Pass the function a table of key/value pairs. Keys must be ids of regions. Values must either be a table with min and max temperature values, or a string matching the following climate types:
+
+### Climate Types
+| Climate Type | Min Temp | Max Temp |
+| --- | --- | --- |
+| `polar` | -80 | -50 |
+| `cold` | -65 | -40 |
+| `mild` | -40 | -20 |
+| `temperate` | -30 | -10 |
+| `tropical` | -20 |  5 |
+| `dry` | -35 |  10 |
+| `volcanic` |   0 |  15 |
+
+
+### Usage
+```lua
+ashfall.registerClimates{
+    ["The Hot Lands"] = 'volcanic',
+    ["Frigid Wastes"] = 'polar'
+    ["My Custom Region"] = { min = -50, max = 50 },
 }
 ```
