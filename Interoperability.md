@@ -87,7 +87,7 @@ end)
 ```
 
 ## Object Registration APIs
-Use the following APIs to add Ashfall compatibility to your modded items. 
+Use the following APIs to add Ashfall compatibility to your modded objects. 
 
 ### Register Activators
 Use this API to register new sources of firewood and water.
@@ -215,4 +215,37 @@ ashfall.registerClimates{
     ["Frigid Wastes"] = 'polar'
     ["My Custom Region"] = { min = -50, max = 50 },
 }
+```
+
+## Skill APIs
+Use these to interact with the Ashfall Survival Skill.
+
+### Get Survival Skill
+
+```lua
+ashfall.getSurvivalSkill()
+```
+
+### Progress Survival Skill
+
+```lua
+ashfall.progressSurvivalSkill(50)
+```
+
+### Example
+
+In this example, we have some action whose chance of success depends on the Survival skill, and when performed successfully, progresses the skill by 10 points:
+
+```lua
+local ashfall = require("mer.ashfall.interop")
+if ashfall then
+    --calculate chance of success
+    local survivalSkill = ashfall.getSurvivalSkill()
+    local minChance, maxChance = 0.25, 1.0
+    local successChance = math.remap(survivalSkill, 0, 100, minChance, maxChance)
+    if math.rand() < successChance then
+        performAction()
+        ashfall.progressSurvivalSkill(10)
+    end
+end
 ```
