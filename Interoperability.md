@@ -11,6 +11,7 @@ To begin, start with [[ creating an interop file | Interoperability#creating-an-
 - [[ Food | Interoperability#register-foods ]]
 - [[ Heat Sources | Interoperability#register-heat-sources ]]
 - [[ Climates | Interoperability#register-region-climates ]]
+- [[ Skill APIs | Interoperability#skill-apis ]]
 
 ## Quick Reference:
 ```lua
