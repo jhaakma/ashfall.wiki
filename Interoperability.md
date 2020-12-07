@@ -2,7 +2,7 @@ Ashfall has a number of APIs that allow you to easily add compatibility with you
 
 It is recommended you set Ashfall's log level to `DEBUG` in the MCM (under Development Options->Log Level) while creating your API functions. Check `mwse.log` to see if your functions were successful. 
 
-To begin, start with [[ creating an interop file | Interoperability#creating-an-interop-file ]].
+To begin, start with [[ Creating an Interop File | Interoperability#creating-an-interop-file ]].
 
 ## APIs
 
