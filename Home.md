@@ -33,4 +33,4 @@ Wherever possible, Ashfall mechanics are communicated in an immersive and visual
 
 Despite adding functionality to bottles, wells, trees and bodies of water all across Vvardenfell, Ashfall contains absolutely no cell edits. It is compatible with almost everything, including land expansion mods such as Tamriel Rebuilt, as well as Morrowind Rebirth, with no compatibility ESPs required. 
 
-Ashfall also allows mods to register new regions, clothing, heat sources, food, water sources and more, by defining a simple lua script that calls the Ashfall [[Interop|Interoperability]] APIs. 
+Ashfall also allows mods to register new regions, clothing, heat sources, food, water sources and more, by defining a simple lua script that calls the [[Ashfall Interop APIs|Interoperability]]. 
