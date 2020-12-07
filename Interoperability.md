@@ -80,19 +80,23 @@ Data Files/MWSE/mods/TestMod/main.lua
 Open `main.lua` with an IDE or text editor, such as notepad++. Add the following text:
 
 ```lua
-event.register("Ashfall:Interop", function(ashfall)
+local ashfall = include("mer.ashfall.interop")
+if ashfall then
 
 
-end)
+end
 ```
-In the space between `function(ashfall)` and `end` is where you put the functions that call the Ashfall APIs. For example:
+In the space between `if ashfall then` and `end` is where you put the functions that call the Ashfall APIs. For example:
 ```lua
-event.register("Ashfall:Interop", function(ashfall)
+local ashfall = include("mer.ashfall.interop")
+if ashfall then
+
     ashfall.registerActivators{
         mymod_water_01 = "water",
         mymod_ex_log_01 = "wood"
     }
-end)
+
+end
 ```
 
 ## Object Registration APIs
@@ -248,7 +252,7 @@ ashfall.progressSurvivalSkill(50)
 In this example, we have some action whose chance of success depends on the Survival skill, and when performed successfully, progresses the skill by 10 points:
 
 ```lua
-local ashfall = require("mer.ashfall.interop")
+local ashfall = include("mer.ashfall.interop")
 if ashfall then
     --calculate chance of success
     local survivalSkill = ashfall.getSurvivalSkill()
