@@ -223,12 +223,14 @@ Use these to interact with the Ashfall Survival Skill.
 
 ### Get Survival Skill
 
+Returns the player's current Survival skill level
 ```lua
 ashfall.getSurvivalSkill()
 ```
 
 ### Progress Survival Skill
 
+Progresses the player's Survival skill, causing a level up if progress reaches 100.
 ```lua
 ashfall.progressSurvivalSkill(50)
 ```
