@@ -27,7 +27,7 @@ This is far from the case with Ashfall. Every mechanic, from cooking to camping,
 
 ## A Feast for the Eyes
 
-Wherever possible, Ashfall mechanics are communicated in an immersive and visual way. You know your meat has cooked on the grill when it sizzles and turns brown. You can see exactly how much water is in your cooking pot, and watch the steam rise from it when it starts boiling. When the weather is freezing cold, you'll see frost on your breath, and that of other NPCs. When you place campfires and tents, they will align perfectly with the orientation of the ground, while the flames/supports etc remain vertical. Menus are kept to a minimum, and where they are used they are dynamic and intuitive.
+Wherever possible, Ashfall mechanics are communicated in an immersive and visual way. You know your meat has cooked on the grill when it [[sizzles and turns brown|Cooking#grilling]]. You can see exactly how much water is in your cooking pot, and watch the steam rise from it when it starts [[boiling|Cooking#boiling]]. When the weather is freezing cold, you'll see [[frost on your breath|Other-Features#frost-breath]], and that of other NPCs. When you place campfires and tents, they will [[align perfectly with the orientation of the ground|Other-Features#ground-orientation-and-verticalisation]], while the flames/supports etc remain vertical. Menus are kept to a minimum, and where they are used they are dynamic and intuitive.
 
 ## Highly Compatible
 
