@@ -61,7 +61,7 @@ if ashfall then
 end
 ```
 
-# Creating an Interop File
+## Creating an Interop File
 
 Create a folder named after your mod in `Data Files/MWSE/mods`, then inside that, create a file called `main.lua`. So if our mod name was called "Test Mod", it might look something like this:
 ```
@@ -86,15 +86,15 @@ event.register("Ashfall:Interop", function(ashfall)
 end)
 ```
 
-# Object Registration APIs
+## Object Registration APIs
 Use the following APIs to add Ashfall compatibility to your modded items. 
 
-## Register Activators
+### Register Activators
 Use this API to register new sources of firewood and water.
 
 Pass the function a table of key/value pairs. Keys must be ids of **activator** or **static** objects. Values must be strings matching the [[ Activator Types | Interoperability#activator-types]] listed below.
 
-### Activator Types
+#### Activator Types
 | Activator Type | Description | Tooltip |
 | --- | --- | --- |
 | `waterClean` | Provides clean water when activated. | Water |
@@ -105,7 +105,7 @@ Pass the function a table of key/value pairs. Keys must be ids of **activator** 
 | `tree`| Harvest wood by chopping with an axe. | Tree |
 | `wood` | Harvest wood by chopping with an axe. | Wood |
 
-### Usage
+#### Usage
 ```lua
 ashfall.registerActivators{
     mymod_water_01 = "water",
@@ -114,12 +114,12 @@ ashfall.registerActivators{
 ```
 
 
-## Register Water Containers
+### Register Water Containers
 Use this event to register containers to hold water/tea/stew.
 
 Pass the function a table of key/value pairs. Keys must be ids of **misc** objects. Values must be strings matching the [[Water Container Types | Interoperability#water-container-types]] listed below.
 
-### Water Container Types
+#### Water Container Types
 |Water Container Type| Capacity | Holds Stew |
 |---|---|---|
 | `cup` | 20 | false |
@@ -133,7 +133,7 @@ Pass the function a table of key/value pairs. Keys must be ids of **misc** objec
 | `jug` | 200 | false |
 | `pitcher` | 19 | false |
 
-### Usage
+#### Usage
 ```lua
 ashfall.registerWaterContainers{
     myMod_misc_bottle_01 = "bottle",
@@ -141,12 +141,12 @@ ashfall.registerWaterContainers{
 }
 ```
 
-## Register Foods
+### Register Foods
 Use this event to register new foods. 
 
 Pass the function a table of key/value pairs. Keys must be ids of **alchemy** or **ingredient** objects. Values must be strings matching the [[ Food Types | Interoperability#food-types]] listed below.
 
-### Food Types
+#### Food Types
 | Food Type | Description |
 | --------- | ----------- |
 | `food` | Pre-made food such as bread and scuttle. |
@@ -160,7 +160,7 @@ Pass the function a table of key/value pairs. Keys must be ids of **alchemy** or
 
 See the [[Cooking | Cooking#food-types]] page for more info on the different food types. 
 
-### Usage
+#### Usage
 ```lua
 ashfall.registerFoods{
     myMod_ingred_mushroom_01 = "mushroom",
@@ -169,19 +169,19 @@ ashfall.registerFoods{
 ```
 
 
-## Register Heat Sources
+### Register Heat Sources
 Use this event to register new heat sources. You can also register "cold" sources by providing a negative value.
 
 Pass the function a table of key/value pairs. Keys must be ids of objects. Values must be numbers ranging from 0 to 500, indicating the heat emitted by the object.
 
-### Example Heat Values
+#### Example Heat Values
 | Source | Heat Value |
 | --- | --- |
 | Fire | 100 |
 | Steam Vent | 80 |
 | Lava Pool | 250 |
 
-### Usage
+#### Usage
 ```lua
 ashfall.registerHeatSources{
     myMod_ex_flame_01 = 100,
@@ -191,12 +191,12 @@ ashfall.registerHeatSources{
 ```
 
 
-## Register Region Climates
+### Register Region Climates
 Use this event to register climates for new regions. Min and max values correspond to the temperature at midnight and midday, respectively.
 
 Pass the function a table of key/value pairs. Keys must be ids of regions. Values must either be a table with min and max temperature values, or a string matching the following climate types:
 
-### Climate Types
+#### Climate Types
 | Climate Type | Min Temp | Max Temp |
 | --- | --- | --- |
 | `polar` | -80 | -50 |
@@ -208,7 +208,7 @@ Pass the function a table of key/value pairs. Keys must be ids of regions. Value
 | `volcanic` |   0 |  15 |
 
 
-### Usage
+#### Usage
 ```lua
 ashfall.registerClimates{
     ["The Hot Lands"] = 'volcanic',
