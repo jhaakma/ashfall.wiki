@@ -15,6 +15,7 @@ It is recommended you set Ashfall's log level to `DEBUG` in the MCM (under Devel
 --Data Files/MWSE/mods/[ModName]/main.lua
 local ashfall = include("mer.ashfall.interop")
 if ashfall then
+
     ashfall.registerActivators{
         ex_water_01 = "water",
         in_fountain_01 = "waterClean",
@@ -54,6 +55,7 @@ if ashfall then
         ["Frigid Wastes"] = 'polar'
         ["My Custom Region"] = { min = -50, max = 50 },
     }
+
 end
 ```
 
