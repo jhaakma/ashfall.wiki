@@ -5,28 +5,29 @@ It is recommended you set Ashfall's log level to `DEBUG` in the MCM (under Devel
 ## Quick Reference:
 ```lua
 --Data Files/MWSE/mods/[ModName]/main.lua
-event.register("Ashfall:Interop", function(ashfall)
+local ashfall = include("mer.ashfall.interop")
+if ashfall then
     ashfall.registerActivators{
-        mymod_water_01 = "water",
-        mymod_fountain_01 = "waterClean",
+        ex_water_01 = "water",
+        in_fountain_01 = "waterClean",
         mymod_well_01 = "well",
-        mymod_ex_tree_01 = "tree",
-        mymod_ex_log_01 = "wood",
+        id_ex_tree_01 = "tree",
+        ex_log_01 = "wood",
     }
 
     ashfall.registerWaterContainers{
-        myMod_misc_cup_01 = "cup",
+        misc_cup_01 = "cup",
         myMod_misc_bottle_01 = "bottle",
-        myMod_misc_jug_01 = "jug",
-        myMod_misc_flask_01 = "flask",
-        myMod_misc_pitcher_01 = "pitcher",
-        myMod_misc_pot_01 = "pot",
+        t_misc_jug_01 = "jug",
+        t_misc_flask_01 = "flask",
+        misc_pitcher_01 = "pitcher",
+        misc_pot_01 = "pot",
     }
 
     ashfall.registerFoods{
-        myMod_ingred_pork_01 = "meat",
-        myMod_ingred_pork_cooked_01 = "cookedMeat"
-        myMod_ingred_mushroom_01 = "mushroom",
+        a_ingred_pork_01 = "meat",
+        a_ingred_pork_cooked_01 = "cookedMeat"
+        ingred_mushroom_01 = "mushroom",
         myMod_ingred_vegetable_01 = "vegetable",
         myMod_ingred_egg_01 = "egg",
         myMod_ingred_herb_01 = "herb",
@@ -36,9 +37,10 @@ event.register("Ashfall:Interop", function(ashfall)
 
     ashfall.registerHeatSources{
         myMod_ex_flame_01 = 100,
-        myMod_ex_lavapool_01 = 250
+        myMod_ex_lavapool_01 = 250,
+        id_ice_cube_01 = -50
     }
-end)
+end
 ```
 
 # Creating an Interop File
@@ -150,7 +152,7 @@ ashfall.registerFoods{
 
 
 ## Register Heat Sources
-Use this event to register new heat sources. 
+Use this event to register new heat sources. You can also register "cold" sources by providing a negative value.
 
 Pass the function a table of key/value pairs. Keys must be ids of objects. Values must be numbers ranging from 0 to 500, indicating the heat emitted by the object.
 
@@ -165,6 +167,7 @@ Pass the function a table of key/value pairs. Keys must be ids of objects. Value
 ```lua
 ashfall.registerHeatSources{
     myMod_ex_flame_01 = 100,
-    myMod_ex_lavapool_01 = 250
+    myMod_ex_lavapool_01 = 250,
+    id_ice_cube_01 = -50
 }
 ```
