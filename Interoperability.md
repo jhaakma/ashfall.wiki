@@ -4,8 +4,11 @@ It is recommended you set Ashfall's log level to `DEBUG` in the MCM (under Devel
 
 ## APIs
 
-- [[ Activators || Interoperability#register-activators ]]
-- [[ Water Containers || Interoperability#register-water-containers ]]
+- [[ Activators | Interoperability#register-activators ]]
+- [[ Water Containers | Interoperability#register-water-containers ]]
+- [[ Food | Interoperability#register-foods ]]
+- [[ Heat Sources | Interoperability#register-heat-sources ]]
+- [[ Climates | Interoperability#register-region-climates ]]
 
 ## Quick Reference:
 ```lua
