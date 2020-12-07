@@ -1,6 +1,8 @@
-Ashfall has a number of simple APIs for interfacing with the mod. You can register object ids as heat sources, water sources, water containers, etc. To interact with Ashfall, we create a simple script which calls the APIS. If MWSE or Ashfall is not installed, this file will do nothing.
+Ashfall has a number of APIs that allow you to easily add compatibility with your mod. If your mod adds new items, regions, or heat sources, you can register their ids in a simple script that sits in the `Data Files/MWSE/[modName]` folder. This script only does something if MWSE and Ashfall are installed, otherwise it is safely ignored. 
 
 It is recommended you set Ashfall's log level to `DEBUG` in the MCM (under Development Options->Log Level) while creating your API functions. Check `mwse.log` to see if your functions were successful. 
+
+To begin, start with [[ creating an interop file | Interoperability#creating-an-interop-file ]].
 
 ## APIs
 
