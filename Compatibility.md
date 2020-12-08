@@ -23,3 +23,7 @@ Ashfall is not fully compatible with Morrowind Crafting yet, as MC adds a whole 
 ## OpenMW
 
 Ashfall is **not**, I repeat, **not** compatible with OpenMW, nor will it be for the foreseeable future. Ashfall is a heavily scripted mod, using just about every trick in the MWSE/Lua book. OpenMW will have to fully implement lua scripting before Ashfall even has a chance at being ported over. 
+
+## Class-Conscious Character Progression
+
+There is a known issue with CCCP and Ashfall, due to conflicting attribute and stat changes. 
