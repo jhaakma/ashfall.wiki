@@ -1,5 +1,11 @@
 These are mods which compliment Ashfall mechanics in some way. All of these mods are ones which I personally use and can vouch for. Many of them also happen to be made by me.
 
+### [[More Wells - An Add-on for Ashfall || https://www.nexusmods.com/morrowind/mods/49088 ]]
+
+****"Simply adds more wells around Vvardenfell for a better Ashfall experience"****
+
+Random Pal has done a great job picking out some of the best Well meshes out there, placing them in logical locations around the world, and making them compatible with Ashfall using the Interop APIs. 
+
 ### [[Nighttime Door Locks by LDones | https://www.nexusmods.com/morrowind/mods/45526]]
 ***"From 9pm to 8am, houses and shops in every city on the island are closed.  (Inns, Guild Halls, certain Tradehouses, and other appropriate buildings will  remain unlocked through nighttime hours)"***
 
