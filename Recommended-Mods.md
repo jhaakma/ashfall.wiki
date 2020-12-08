@@ -1,6 +1,6 @@
 These are mods which compliment Ashfall mechanics in some way. All of these mods are ones which I personally use and can vouch for. Many of them also happen to be made by me.
 
-### [[More Wells - An Add-on for Ashfall || https://www.nexusmods.com/morrowind/mods/49088 ]]
+### [[More Wells - An Add-on for Ashfall | https://www.nexusmods.com/morrowind/mods/49088 ]]
 
 ****"Simply adds more wells around Vvardenfell for a better Ashfall experience"****
 
