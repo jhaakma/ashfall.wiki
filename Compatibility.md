@@ -26,4 +26,4 @@ Ashfall is **not**, I repeat, **not** compatible with OpenMW, nor will it be for
 
 ## Class-Conscious Character Progression
 
-There is a known issue with CCCP and Ashfall, due to conflicting attribute and stat changes. 
+There is a known issue with CCCP and Ashfall, due to conflicting attribute and stat changes. For a compatible leveling overhaul, I recommend [[MULE | https://www.nexusmods.com/morrowind/mods/47452 ]].
