@@ -2,7 +2,7 @@
 - GOTY Morrowind, or vanilla with Bloodmoon and Tribunal
 - Morrowind Code Patch, with Animation Support setting enabled
 - Vanilla real-time shadows disabled
-- [MGE XE](https://www.nexusmods.com/morrowind/mods/41102)
+- [MGE XE](https://www.nexusmods.com/morrowind/mods/41102) version 0.11.6 or greater
 - The latest MWSE (comes with MGE XE, run the MWSE-update.exe to update it)
 - [Skills Module](https://www.nexusmods.com/morrowind/mods/46034)
 
