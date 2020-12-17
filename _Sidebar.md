@@ -23,6 +23,5 @@
 - [[ Interoperability ]]
 - [[ Recommended Mods ]]
 - [[ Compatibility ]]
-- [[ Change Log ]]
 - [[Gallery]]
 - [[Credits]]
