@@ -31,7 +31,7 @@ if ashfall then
 
     ashfall.registerWaterContainers{
         misc_cup_01 = "cup",
-        myMod_misc_bottle_01 = "bottle",
+        mymod_misc_bottle_01 = "bottle",
         t_misc_jug_01 = "jug",
         t_misc_flask_01 = "flask",
         misc_pitcher_01 = "pitcher",
@@ -42,16 +42,16 @@ if ashfall then
         a_ingred_pork_01 = "meat",
         a_ingred_pork_cooked_01 = "cookedMeat"
         ingred_mushroom_01 = "mushroom",
-        myMod_ingred_vegetable_01 = "vegetable",
-        myMod_ingred_egg_01 = "egg",
-        myMod_ingred_herb_01 = "herb",
-        myMod_ingred_salt_01 = "seasoning",
-        myMod_ingred_big_mac_01 = "food",
+        mymod_ingred_vegetable_01 = "vegetable",
+        mymod_ingred_egg_01 = "egg",
+        mymod_ingred_herb_01 = "herb",
+        mymod_ingred_salt_01 = "seasoning",
+        mymod_ingred_big_mac_01 = "food",
     }
 
     ashfall.registerHeatSources{
-        myMod_ex_flame_01 = 100,
-        myMod_ex_lavapool_01 = 250,
+        mymod_ex_flame_01 = 100,
+        mymod_ex_lavapool_01 = 250,
         id_ice_cube_01 = -50
     }
 
@@ -158,7 +158,7 @@ ashfall.registerWaterContainers{
 ### Register Foods
 Use this event to register new foods. 
 
-Pass the function a table of key/value pairs. Keys must be ids of **alchemy** or **ingredient** objects. Values must be strings matching the [[ Food Types | Interoperability#food-types]] listed below.
+Pass the function a table of key/value pairs. Keys must be **lowercase** ids of **alchemy** or **ingredient** objects. Values must be strings matching the [[ Food Types | Interoperability#food-types]] listed below.
 
 #### Food Types
 | Food Type | Description |
@@ -177,8 +177,8 @@ See the [[Cooking | Cooking#food-types]] page for more info on the different foo
 #### Usage
 ```lua
 ashfall.registerFoods{
-    myMod_ingred_mushroom_01 = "mushroom",
-    myMod_ingred_meat_cooked_01 = "cookedMeat"
+    mymod_ingred_mushroom_01 = "mushroom",
+    mymod_ingred_meat_cooked_01 = "cookedMeat"
 }
 ```
 
