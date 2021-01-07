@@ -1,5 +1,7 @@
 Welcome to my secret page where I keep track of new features I'm planning to add. 
 
+# Major Features
+
 ## Bellows
 
 - Bellows now sold by camping merchants.
@@ -64,3 +66,16 @@ The aim is for cooking stations added by other mods to require no scripts. All c
 - NeedsFuel - If true, requires adding firewood and lighting to work, otherwise is considered always lit
 - ProvidesHeat - If true, heat is determined by fuel level (or standard value if doesn't need fuel), otherwise doesn't provide heat at all
 
+# Minor Features
+
+This section is for smaller features/improvements
+
+## Mouse Button Activate
+Allow activators to work when the activate key is set to a mouse button. Requires a new MCM option.
+
+# Bug Fixes
+
+This section is for known bugs that still need fixing
+
+## Condition Effect Bug
+When two spells are added/removed in the same frame, the previous spell can fail to be removed. Despite the many failsafes already coded into Ashfall, this can still happen on occasion. 
