@@ -12,3 +12,6 @@
 
 # Balmora Rooftop - Merlord
 <img src="https://i.imgur.com/PcJmFNn.png" />
+
+# A Pleasant Morning in the Wilderness - /u/El_Oppro
+<img src="https://i.redd.it/xmkt7a3ike961.png"/>
