@@ -65,11 +65,11 @@ Allow activators to work when the activate key is set to a mouse button. Require
 # Bug Fixes
 This section is for known bugs that still need fixing.
 
-## Condition Effect Bug
+- ## Condition Effect Bug
 When two spells are added/removed in the same frame, the previous spell can fail to be removed. Despite the many failsafes already coded into Ashfall, this can still happen on occasion. 
 
-## TeaInventorySelectMenu bug
+- ## TeaInventorySelectMenu bug
 Add menuMode check for teaInventorySelectMenu variable to stop tooltips from spazzing out
 
-## Acoustic Overhaul Scripts Bug
+- ## Acoustic Overhaul Scripts Bug
 Ignore scripts on Acoustic Overhaul objects when replacing campfires, e.g AO_3d_act_Fireplace
