@@ -11,6 +11,15 @@ This section is for larger new features planned for Ashfall.
 - Reduce the degree to which overall fuel level affects heat.
 - Becomes useful if you want a lot of heat (for cooking or drying off) for a short amount of time without using too much fuel.
 
+## Frying Pan
+- Used for cooking eggs
+- Comes with its own metal stand
+- Place egg on pan, egg shell disappears and a raw cracked egg appears in the pan
+  - This egg is a switch node with three states: raw, cooked, burnt
+  - You can only pick it up when cooked, named after the item that was cooked.
+    - Make it a generic item, add the name as itemData and use code to overwrite the tooltip name, cooked state etc
+ 
+
 ## New Water Container Menu Options
 Holding shift and activating a water container (or dropping it onto the paper doll) activates the water container menu (currently the water menu activates automatically when your hydration is full or the water is dirty).
 - Drink
