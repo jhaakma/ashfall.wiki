@@ -3,6 +3,15 @@ Welcome to my secret page where I keep track of new features I'm planning to add
 # Major Features
 This section is for larger new features planned for Ashfall.
 
+## Bush Crafting
+
+"Makeshift" versions of camping gear can be crafted out of gathered ingredients
+
+- Waterskin (1x hide)
+- Backpack (5x hide)
+- Stone Axe (1x firewood, 1x flint)
+- Makeshift bedding (
+
 ## Bellows
 - Bellows now sold by camping merchants.
 - Add them to campfires like any other attachment.
