@@ -8,9 +8,11 @@ This section is for larger new features planned for Ashfall.
 "Makeshift" versions of camping gear can be crafted out of gathered ingredients
 
 - Waterskin (1x hide)
-- Backpack (5x hide)
+- Backpack (4x hide)
 - Stone Axe (1x firewood, 1x flint)
-- Makeshift bedding (
+- Makeshift Bedding
+- Makeshift Tent
+
 
 ## Bellows
 - Bellows now sold by camping merchants.
