@@ -85,5 +85,8 @@ Allow activators to work when the activate key is set to a mouse button. Require
 # Bug Fixes
 This section is for known bugs that still need fixing.
 
+- ## SHOTN region config
+Check whether SHOTN regions are configured correctly. 
+
 - ## Condition Effect Bug
 When two spells are added/removed in the same frame, the previous spell can fail to be removed. Despite the many failsafes already coded into Ashfall, this can still happen on occasion. 
