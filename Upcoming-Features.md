@@ -13,7 +13,6 @@ Shift-click while the item is placed in the world to open bushcrafting menu.
 Crafting ingredients have "craftable" tooltip, so player knows what items can initiate a crafting menu.
 
 ### Crafting Ingredients (and how to obtain them)
-- Flint - Spawns along the shoreline
 - Straw - Harvest with an axe from vegetation, same as firewood with trees
 - Hide - Loot from creatures (vanilla), or skin corpses with a knife
 - Resin - Obtainable from vendors (vanilla), or from tapping a tree
@@ -27,13 +26,13 @@ This adds a visible "tap", which slowly builds up with resin that can then be ha
 ### Craftable Items
 - Waterskin - 1x hide, 1x resin
 - Knapsack - 3x hide
-- Flint Woodaxe - 1x firewood, 2x flint
 - Chitin Woodaxe - 2x chitin, 1x resin, 1x firewood
-- Flint Knife - 1x firewood, 1xflint
 - Chitin Knife - 1x firewood, 1x chitin
 - Makeshift Bedding - 4x straw, 
 - Makeshift Tent - 3x firewood, 4x hide
 - Single-Use Grill - 4x firewood
+
+(Alternative to chitin: flint spawns on shoreline, used for knives/axes etc. Chitin is better though, suits MW better)
 
 ## Bellows
 - Bellows now sold by camping merchants.
