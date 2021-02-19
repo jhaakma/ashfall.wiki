@@ -14,7 +14,7 @@ Crafting ingredients have "craftable" tooltip, so player knows what items can in
 
 ### Crafting Ingredients (and how to obtain them)
 - Flint - Spawns along the shoreline
-- Straw - Swing your axe at certain types of vegetation
+- Straw - Harvest with an axe from vegetation, same as firewood with trees
 - Hide - Loot from creatures (vanilla), or skin corpses with a knife
 - Resin - Obtainable from vendors (vanilla), or from tapping a tree
 - Chitin - Obtainable by harvesting a scrib/beetle corpse with a skinning knife
