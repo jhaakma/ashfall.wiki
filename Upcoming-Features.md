@@ -7,12 +7,20 @@ This section is for larger new features planned for Ashfall.
 
 "Makeshift" versions of camping gear can be crafted out of gathered ingredients
 
-- Waterskin (1x hide)
-- Backpack (4x hide)
-- Stone Axe (1x firewood, 1x flint)
-- Makeshift Bedding
-- Makeshift Tent
+Shift-click while the item is placed in the world to open bushcrafting menu.
+Add tooltip "craftable", so player knows what items can initiate a crafting menu.
 
+### Crafting Ingredients (and how to obtain them)
+- Flint - spawns along the shoreline
+- Straw - Swing your axe at certain types of vegetation
+- Hide - Loot from creatures, can also skin corpses with a knife
+
+### Craftable Items
+- Waterskin - 1x hide
+- Knapsack - 3x hide
+- Flint Axe - 1x firewood, 1x flint
+- Makeshift Bedding - 4x straw, 
+- Makeshift Tent - 3x firewood, 4x hide
 
 ## Bellows
 - Bellows now sold by camping merchants.
