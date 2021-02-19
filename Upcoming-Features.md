@@ -8,15 +8,18 @@ This section is for larger new features planned for Ashfall.
 "Makeshift" versions of camping gear can be crafted out of gathered ingredients
 
 Shift-click while the item is placed in the world to open bushcrafting menu.
-Add tooltip "craftable", so player knows what items can initiate a crafting menu.
+- optional feature: if you place the correct combination of items near each other and shift-click, you automatically craft that item.
+
+Crafting ingredients have "craftable" tooltip, so player knows what items can initiate a crafting menu.
 
 ### Crafting Ingredients (and how to obtain them)
 - Flint - spawns along the shoreline
 - Straw - Swing your axe at certain types of vegetation
-- Hide - Loot from creatures, can also skin corpses with a knife
+- Hide - Loot from creatures (vanilla), or skin corpses with a knife
+- Resin - Obtainable from vendors (vanilla), or 
 
 ### Craftable Items
-- Waterskin - 1x hide
+- Waterskin - 1x hide, 1x resin
 - Knapsack - 3x hide
 - Flint Axe - 1x firewood, 1x flint
 - Makeshift Bedding - 4x straw, 
