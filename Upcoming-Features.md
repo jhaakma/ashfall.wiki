@@ -99,6 +99,10 @@ The aim is for cooking stations added by other mods to require no scripts. All c
 # Minor Features
 This section is for smaller features/improvements.
 
+## More Survival Based Diseases
+
+- Insomnia - caused by spending long periods without sleeping
+
 ## Mouse Button Activate
 Allow activators to work when the activate key is set to a mouse button. Requires a new MCM option.
 
