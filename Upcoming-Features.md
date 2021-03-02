@@ -58,6 +58,27 @@ Holding shift and activating a water container (or dropping it onto the paper do
 - **Douse** (new): pour water on yourself to cool off (or if you need that fire resistance)
 - **Add Ingredient** (new): Like brewing tea but for cold drinks
 
+## Restfulness System
+Blatantly ripped from Valheim. When you sleep to the point of being fully rested, you get a "Well Rested" bonus, which boosts stamina regeneration.
+- The duration is based on how long you slept
+- Buff strength based on the quality of the bed you slept in, as well as nearby "comforts"
+
+### Bed Types
+Beds are now categorised based on how comfortable they are:
+- Tier 1: makeshift straw beds
+- Tier 2: Bedrolls
+- Tier 3: Single beds
+- Tier 4: Double beds
+
+### Comforts
+Purchasable and craftable items that can be placed nearby, which boost your restfulness effect. 
+Like Valheim, comforts are organised into categories, and only one item from each category is in effect at a time.
+
+#### Comfort Categories:
+- Pillows: Vanilla pillows, as well as craftable ones
+- Rugs: Can be purchased, or made with animal hides
+
+
 ## Modular Tents
 Tents now come as just the base, with no tarp. Purchase add-ons that can be attached for added bonuses:
 
@@ -98,10 +119,6 @@ The aim is for cooking stations added by other mods to require no scripts. All c
 
 # Minor Features
 This section is for smaller features/improvements.
-
-## More Survival Based Diseases
-
-- Insomnia - caused by spending long periods without sleeping
 
 ## Mouse Button Activate
 Allow activators to work when the activate key is set to a mouse button. Requires a new MCM option.
