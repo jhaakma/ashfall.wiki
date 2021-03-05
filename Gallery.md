@@ -1,7 +1,7 @@
 # Bitter Coast Camping - XeroFoxx
 <img src="https://i.imgur.com/0oT7ogy.jpg" />
 
-# Companions in the Sacred Lands - Qualia
+# Companions in the Sacred Lands - Glisp
 <img src="https://i.imgur.com/hFXkd0Z.png"/>
 
 # Ciel Wyvernmoon and Celia the Guar - Luxray
