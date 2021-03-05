@@ -4,7 +4,7 @@
 # Companions in the Sacred Lands - Qualia
 <img src="https://i.imgur.com/hFXkd0Z.png"/>
 
-# Ciel Wyvernmoon and and Celia the Guar - Luxray
+# Ciel Wyvernmoon and Celia the Guar - Luxray
 <img src="https://cdn.discordapp.com/attachments/563569893404835881/817204744505917440/unknown.png"/>
 
 # Sunset - JungleBrad
