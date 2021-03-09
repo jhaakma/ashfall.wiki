@@ -1,6 +1,6 @@
 These are mods which compliment Ashfall mechanics in some way. All of these mods are ones which I personally use and can vouch for. Many of them also happen to be made by me.
 
-### [[Taddeus' Foods of Tamriel by Danae123 | https://www.nexusmods.com/morrowind/mods/49388/ ]]
+### [[Taddeus' Foods of Tamriel by Danae | https://www.nexusmods.com/morrowind/mods/49388/ ]]
 
 ***"This mod adds Ashfall compatible Foods from all over Tamriel as well as a few shops and Food Outposts.
 It also adds ovens that can be used to bake bread and pies. More baking recipes are available if you have a rolling pin."***
