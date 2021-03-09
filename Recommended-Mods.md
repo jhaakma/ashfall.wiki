@@ -1,5 +1,12 @@
 These are mods which compliment Ashfall mechanics in some way. All of these mods are ones which I personally use and can vouch for. Many of them also happen to be made by me.
 
+### [[Taddeus' Foods of Tamriel by Danae123 | https://www.nexusmods.com/morrowind/mods/49388/ ]]
+
+***"This mod adds Ashfall compatible Foods from all over Tamriel as well as a few shops and Food Outposts.
+It also adds ovens that can be used to bake bread and pies. More baking recipes are available if you have a rolling pin."***
+
+This is essentially a stripped down version of Necessities of Morrowind, made to be fully compatible with Ashfall. 
+
 ### [[More Wells - an Add-on for Ashfall by RandomPal | https://www.nexusmods.com/morrowind/mods/49088 ]]
 
 ****"Simply adds more wells around Vvardenfell for a better Ashfall experience"****
