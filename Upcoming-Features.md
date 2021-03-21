@@ -120,14 +120,14 @@ The aim is for cooking stations added by other mods to require no scripts. All c
 # Minor Features
 This section is for smaller features/improvements.
 
-## Mouse Button Activate
-Allow activators to work when the activate key is set to a mouse button. Requires a new MCM option.
+##### Stew ingredient stacks
+Allow players to add multiple ingredients to a stew at once.
 
 # Bug Fixes
 This section is for known bugs that still need fixing.
 
-- ## SHOTN region config
+##### SHOTN region config
 Check whether SHOTN regions are configured correctly. 
 
-- ## Condition Effect Bug
+##### Condition Effect Bug
 When two spells are added/removed in the same frame, the previous spell can fail to be removed. Despite the many failsafes already coded into Ashfall, this can still happen on occasion. 
