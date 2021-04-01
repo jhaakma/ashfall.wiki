@@ -98,24 +98,21 @@ Trinkets hang above the entryway and provide various benefits, usually while the
 ### Banners
 Purely cosmetic (unless I can think of a use for them), attach a banner to the back of your tent. 
 
-## Non-Campfire Cooking Stations
-Still needs a bit of refactoring to get this working. Need to pester Null about the extraStringData bug. 
+## Station Module Framework
 
-The aim is for cooking stations added by other mods to require no scripts. All configuration will be stored as string data on the mesh itself, and Ashfall will do all the work detecting the station and implementing the menu.
+Split campfire mechanics into compositional modules that are automatically applied to meshes based on the existence of switch nodes and extraStringData
 
-### Configs:
-#### Grill
-- HasGrill - mesh comes with permanently attached grill
-- NeedsGrill - mesh has SwitchNode for adding and removing grill
-- GrillHeight - The height of the grill on the mesh, used for detecting when ingredients are sitting on the grill.
+### Current Modules:
+#### Griller
+The Griller Module allows a station to grill food. A griller can come with a grill already attached, or require an `ashfall_grill` be attached to it through the menu.
 
-#### Cooking Pot
-- HasCookingPot
-- NeedsCookingPot
+When food is placed near a griller, the bounding box of the ingredient is 
 
-#### Fuel
-- NeedsFuel - If true, requires adding firewood and lighting to work, otherwise is considered always lit
-- ProvidesHeat - If true, heat is determined by fuel level (or standard value if doesn't need fuel), otherwise doesn't provide heat at all
+Required Nodes: 
+- `SWITCH_GRILL` switch node, used to place the grill
+Extra String Data:
+- `includesGrill`/`requiresGrill` - determines whether a grill needs to be separately attached.
+
 
 # Minor Features
 This section is for smaller features/improvements.
