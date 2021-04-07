@@ -2,7 +2,7 @@ These are mods which compliment Ashfall mechanics in some way. All of these mods
 
 ### [[Watch the Skies by Tewlwolow | https://www.nexusmods.com/morrowind/mods/48636]]
 
-***A weather overhaul with randomised cloud textures, more dynamic weathers, weather changes in interiors, seasonal weather chances, daytime hours changing with latitude and season, varied rain/snow density, dynamic cloud speeds etc.***
+***"A weather overhaul with randomised cloud textures, more dynamic weathers, weather changes in interiors, seasonal weather chances, daytime hours changing with latitude and season, varied rain/snow density, dynamic cloud speeds etc."***
 
 I recommend disabling the weather chance changes and use Seasonal Weather of Vvardenfell instead (listed below). Watch the Skies makes Blight Storms a bit too frequent for my liking. Everything else in this mod is amazing. 
 
