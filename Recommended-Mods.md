@@ -1,5 +1,11 @@
 These are mods which compliment Ashfall mechanics in some way. All of these mods are ones which I personally use and can vouch for. Many of them also happen to be made by me.
 
+### [[Watch the Skies by Tewlwolow | https://www.nexusmods.com/morrowind/mods/48636]]
+
+***A weather overhaul with randomised cloud textures, more dynamic weathers, weather changes in interiors, seasonal weather chances, daytime hours changing with latitude and season, varied rain/snow density, dynamic cloud speeds etc.***
+
+I recommend disabling the weather chance changes and use Seasonal Weather of Vvardenfell instead (listed below). Watch the Skies makes Blight Storms a bit too frequent for my liking. Everything else in this mod is amazing. 
+
 ### [[Taddeus' Foods of Tamriel by Danae | https://www.nexusmods.com/morrowind/mods/49388/ ]]
 
 ***"This mod adds Ashfall compatible Foods from all over Tamriel as well as a few shops and Food Outposts.
