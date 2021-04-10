@@ -19,6 +19,7 @@
   - [[ See-Through Tents | Other Features#see-through-tents ]]
   - [[ Survival Skill | Other Features#survival-skill ]]
   - [[ Frost Breath | Other Features#frost-breath ]]
+  - [[ Dynamic Branches | Other Features#dynamic-branches ]]
 - [[Troubleshooting]]
 - [[ Interoperability ]]
 - [[ Recommended Mods ]]
