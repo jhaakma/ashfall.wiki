@@ -16,23 +16,24 @@ Crafting materials have "craftable" tooltip, so player knows what items can init
 - Plant Fibre - Harvest with an axe from vegetation, same as firewood with trees
 - Animal Hide - Leather/Hides looted from creatures (vanilla), or skin corpses with a knife
 - Resin - Obtainable from vendors (vanilla), or from tapping a tree
-- Chitin - Obtainable by harvesting a scrib/beetle corpse with a skinning knife
+- Chitin - Obtainable by harvesting a scrib/beetle corpse with a skinning knife. 
+  - Add shells that spawn along the shoreline?
 - Wood - Firewood, or wood added by other crafting mods
+
+### Crafted Materials
+These are materials used in recipes, but are themselves crafted from base materials.
+- Rope - 2x Plant Fibre
 
 ### Craftable Items
 - Resin Torch - 1x Wood, 1x Resin
 - Waterskin - 1x Animal Hide, 1x Resin
-- Rope - 2x Plant Fibre
 - Sack - 3x Animal Hide. (This is a container that can be placed down for external storage)
 - Rucksack - 4x Animal Hide, 4x Rope (This is a backpack with rope straps)
 - Chitin Woodaxe - 2x Chitin, 1x Resin, 1x Wood
 - Chitin Knife - 1x Wood, 1x Chitin
 - Straw Hat - 4x Plant Fibre
 - Straw Bedding - 10x Plant Fibre, 
-- Makeshift Tent - 3x Wood, 4x Animal Hide
-
-(Alternative to chitin: flint spawns on shoreline, used for knives/axes etc. Chitin is better though, suits MW better)
-
+- Makeshift Tent - 3x Wood, 4x Animal Hide, 2x Rope
 
 ### Resin Tapping
 By shift+activating a tree while holding an axe, you are given the option to "tap" the tree for resin. 
