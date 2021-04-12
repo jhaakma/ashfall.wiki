@@ -23,6 +23,8 @@ By shift+activating a tree while holding an axe, you are given the option to "ta
 
 This adds a visible "tap", which slowly builds up with resin that can then be harvested.
 
+![](https://img3.stockfresh.com/files/l/lianem/m/55/4027605_stock-photo-pine-forest-resin-extraction.jpg)
+
 ### Craftable Items
 - Waterskin - 1x hide, 1x resin
 - Knapsack - 3x hide
