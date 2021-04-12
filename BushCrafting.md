@@ -17,9 +17,9 @@ Each material type can have multiple ingredients that count towards that materia
 ### Craftable Items
 - Resin Torch - 1x Wood, 1x Resin
 - Waterskin - 1x Animal Hide, 1x Resin
-- Sack - 4x Animal Hide. (This is a container that can be placed down for external storage)
+- Sack - 4x Animal Hide
 - Rope - 2x Plant Fibre
-- Rucksack - 1x Sack, 4x Rope (This is a backpack with rope straps)
+- Rucksack - 1x Sack, 4x Rope
 - Chitin Woodaxe - 2x Chitin, 1x Resin, 1x Wood
 - Chitin Knife - 1x Wood, 1x Chitin
 - Straw Hat - 4x Plant Fibre
