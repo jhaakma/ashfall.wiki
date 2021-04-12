@@ -22,12 +22,13 @@ Crafting materials have "craftable" tooltip, so player knows what items can init
 ### Craftable Items
 - Resin Torch - 1x Wood, 1x Resin
 - Waterskin - 1x Animal Hide, 1x Resin
+- Rope - 2x Plant Fibre
 - Sack - 3x Animal Hide. (This is a container that can be placed down for external storage)
-- Rucksack - 4x Animal Hide, 4x something else (for straps, this is a backpack)
+- Rucksack - 4x Animal Hide, 4x Rope (This is a backpack with rope straps)
 - Chitin Woodaxe - 2x Chitin, 1x Resin, 1x Wood
 - Chitin Knife - 1x Wood, 1x Chitin
-- Straw Hat - 4x Straw
-- Straw Bedding - 10x Straw, 
+- Straw Hat - 4x Plant Fibre
+- Straw Bedding - 10x Plant Fibre, 
 - Makeshift Tent - 3x Wood, 4x Animal Hide
 
 (Alternative to chitin: flint spawns on shoreline, used for knives/axes etc. Chitin is better though, suits MW better)
