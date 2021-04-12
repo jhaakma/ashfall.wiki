@@ -105,13 +105,6 @@ Required Nodes:
 Extra String Data:
 - `includesGrill`/`requiresGrill` - determines whether a grill needs to be separately attached.
 
-
-# Minor Features
-This section is for smaller features/improvements.
-
-##### Stew ingredient stacks
-Allow players to add multiple ingredients to a stew at once.
-
 # Bug Fixes
 This section is for known bugs that still need fixing.
 
