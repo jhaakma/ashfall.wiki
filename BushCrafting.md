@@ -8,7 +8,7 @@ Crafting materials have "craftable" tooltip, so player knows what items can init
 Each material type can have multiple ingredients that count towards that material. This allows for more generic recipes, as well as improving compatibility with other crafting mods. For example, a mod that adds a new kind of wood item could add it to the Wood materials list, so you could use firewood or other wood to craft torches etc.
 
 ### Crafting Materials (and how to obtain them)
-- Plant Fibre - Harvest with an axe from vegetation (static, not container), same as firewood with trees
+- Fibre - Harvest Plant Fibre with an axe from vegetation (static, not container), same as firewood with trees
 - Animal Hide - Leather/Hides looted from creatures (vanilla), or skin corpses with a knife
 - Resin - Obtainable from vendors (vanilla), or from tapping a tree (see [[Resin Tapping | Upcoming Features#resin-tapping]] )
 - Chitin - Obtainable by harvesting a scrib/shalk/bug corpse with a skinning knife. 
