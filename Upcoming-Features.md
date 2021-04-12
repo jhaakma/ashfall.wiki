@@ -50,14 +50,6 @@ This adds a visible "tap", which slowly builds up with resin that can then be ha
   - You can only pick it up when cooked, named after the item that was cooked.
     - Make it a generic item, add the name as itemData and use code to overwrite the tooltip name, cooked state etc
  
-
-## New Water Container Menu Options
-Holding shift and activating a water container (or dropping it onto the paper doll) activates the water container menu (currently the water menu activates automatically when your hydration is full or the water is dirty).
-- Drink
-- Empty
-- **Douse** (new): pour water on yourself to cool off (or if you need that fire resistance)
-- **Add Ingredient** (new): Like brewing tea but for cold drinks
-
 ## Restfulness System
 Blatantly ripped from Valheim. When you sleep to the point of being fully rested, you get a "Well Rested" bonus, which boosts stamina regeneration.
 - The duration is based on how long you slept
