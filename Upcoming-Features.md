@@ -16,7 +16,7 @@ Each material type can have multiple ingredients that count towards that materia
 ### Crafting Materials (and how to obtain them)
 - Plant Fibre - Harvest with an axe from vegetation (static, not container), same as firewood with trees
 - Animal Hide - Leather/Hides looted from creatures (vanilla), or skin corpses with a knife
-- Resin - Obtainable from vendors (vanilla), or from tapping a tree
+- Resin - Obtainable from vendors (vanilla), or from tapping a tree (see [[Resin Tapping | Upcoming Features#resin-tapping]] )
 - Chitin - Obtainable by harvesting a scrib/beetle corpse with a skinning knife. 
   - Add shells that spawn along the shoreline?
 - Wood - Firewood, or wood added by other crafting mods
