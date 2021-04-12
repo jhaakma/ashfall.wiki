@@ -11,7 +11,7 @@ To open bushcrafting menu: Equip a valid material (drag to the paper doll).
 
 Crafting materials have "craftable" tooltip, so player knows what items can initiate a crafting menu. 
 
-Each material type can have multiple ingredients that counts towards that material. This allows for more generic recipes, as well as improving compatibility with other crafting mods. For example, a mod that adds a new kind of wood item could add it to the Wood materials list, so you could use firewood or other wood to craft torches etc.
+Each material type can have multiple ingredients that count towards that material. This allows for more generic recipes, as well as improving compatibility with other crafting mods. For example, a mod that adds a new kind of wood item could add it to the Wood materials list, so you could use firewood or other wood to craft torches etc.
 
 ### Crafting Materials (and how to obtain them)
 - Plant Fibre - Harvest with an axe from vegetation (static, not container), same as firewood with trees
