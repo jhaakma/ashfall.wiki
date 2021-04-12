@@ -1,5 +1,5 @@
 
-BushCrafting allow you to craft makeshift versions of camping gear using materials gathered from the wilderness.
+Bushcrafting allows you to craft makeshift versions of camping gear using materials gathered from the wilderness.
 
 To open bushcrafting menu: Equip a valid material (drag to the paper doll).
 
@@ -11,7 +11,8 @@ Each material type can have multiple ingredients that count towards that materia
 - Fibre - Harvest Plant Fibre with an axe from vegetation (static, not container), same as firewood with trees
 - Animal Hide - Leather/Hides looted from creatures (vanilla), or skin corpses with a knife
 - Resin - Obtainable from vendors (vanilla), or from tapping a tree (see [[Resin Tapping | Upcoming Features#resin-tapping]] )
-- Chitin - Obtainable by harvesting a scrib/shalk/bug corpse with a skinning knife. 
+- Chitin - Obtainable by harvesting a scrib/shalk/bug corpse with a skinning knife.
+  - Bug shells, carapaces etc. Maybe make crabs etc drop their shells, then make chitin from those + resin?
 - Wood - Firewood, or wood added by other crafting mods
 
 ### Craftable Items
