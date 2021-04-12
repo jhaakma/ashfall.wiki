@@ -123,8 +123,8 @@ Allow players to add multiple ingredients to a stew at once.
 # Bug Fixes
 This section is for known bugs that still need fixing.
 
-##### SHOTN region config
-Check whether SHOTN regions are configured correctly. 
-
 ##### Condition Effect Bug
 When two spells are added/removed in the same frame, the previous spell can fail to be removed. Despite the many failsafes already coded into Ashfall, this can still happen on occasion. 
+
+- This is caused by a bug in the engine. When a spell is added, removing that spell in the **same or next tick** will cause this bug. 
+- Solution: Stagger condition updates 2 ticks apart
