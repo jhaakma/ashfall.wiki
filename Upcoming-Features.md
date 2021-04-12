@@ -10,13 +10,28 @@ This section is for larger new features planned for Ashfall.
 Shift-click while the item is placed in the world to open bushcrafting menu.
 - optional feature: if you place the correct combination of items near each other and shift-click, you automatically craft that item.
 
-Crafting ingredients have "craftable" tooltip, so player knows what items can initiate a crafting menu.
+Crafting materials have "craftable" tooltip, so player knows what items can initiate a crafting menu. Each material type can have multiple ingredients that counts towards that material. This allows for more generic recipes, as well as improving compatibility with other crafting mods. For example, a mod that adds a new kind of wood item could add it to the Wood materials list, so you could use firewood or other wood to craft torches etc.
 
-### Crafting Ingredients (and how to obtain them)
-- Straw - Harvest with an axe from vegetation, same as firewood with trees
-- Hide - Loot from creatures (vanilla), or skin corpses with a knife
+### Crafting Materials (and how to obtain them)
+- Plant Fibre - Harvest with an axe from vegetation, same as firewood with trees
+- Animal Hide - Leather/Hides looted from creatures (vanilla), or skin corpses with a knife
 - Resin - Obtainable from vendors (vanilla), or from tapping a tree
 - Chitin - Obtainable by harvesting a scrib/beetle corpse with a skinning knife
+- Wood - Firewood, or wood added by other crafting mods
+
+### Craftable Items
+- Resin Torch - 1x Wood, 1x Resin
+- Waterskin - 1x Animal Hide, 1x Resin
+- Sack - 3x Animal Hide. (This is a container that can be placed down for external storage)
+- Rucksack - 4x Animal Hide, 4x something else (for straps, this is a backpack)
+- Chitin Woodaxe - 2x Chitin, 1x Resin, 1x Wood
+- Chitin Knife - 1x Wood, 1x Chitin
+- Straw Hat - 4x Straw
+- Straw Bedding - 10x Straw, 
+- Makeshift Tent - 3x Wood, 4x Animal Hide
+
+(Alternative to chitin: flint spawns on shoreline, used for knives/axes etc. Chitin is better though, suits MW better)
+
 
 ### Resin Tapping
 By shift+activating a tree while holding an axe, you are given the option to "tap" the tree for resin. 
@@ -24,17 +39,6 @@ By shift+activating a tree while holding an axe, you are given the option to "ta
 This adds a visible "tap", which slowly builds up with resin that can then be harvested.
 
 ![](https://img3.stockfresh.com/files/l/lianem/m/55/4027605_stock-photo-pine-forest-resin-extraction.jpg)
-
-### Craftable Items
-- Waterskin - 1x hide, 1x resin
-- Knapsack - 3x hide
-- Chitin Woodaxe - 2x chitin, 1x resin, 1x firewood
-- Chitin Knife - 1x firewood, 1x chitin
-- Makeshift Bedding - 4x straw, 
-- Makeshift Tent - 3x firewood, 4x hide
-- Single-Use Grill - 4x firewood
-
-(Alternative to chitin: flint spawns on shoreline, used for knives/axes etc. Chitin is better though, suits MW better)
 
 ## Bellows
 - Bellows now sold by camping merchants.
