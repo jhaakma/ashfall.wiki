@@ -13,7 +13,7 @@ Shift-click while the item is placed in the world to open bushcrafting menu.
 Crafting materials have "craftable" tooltip, so player knows what items can initiate a crafting menu. Each material type can have multiple ingredients that counts towards that material. This allows for more generic recipes, as well as improving compatibility with other crafting mods. For example, a mod that adds a new kind of wood item could add it to the Wood materials list, so you could use firewood or other wood to craft torches etc.
 
 ### Crafting Materials (and how to obtain them)
-- Plant Fibre - Harvest with an axe from vegetation, same as firewood with trees
+- Plant Fibre - Harvest with an axe from vegetation (static, not container), same as firewood with trees
 - Animal Hide - Leather/Hides looted from creatures (vanilla), or skin corpses with a knife
 - Resin - Obtainable from vendors (vanilla), or from tapping a tree
 - Chitin - Obtainable by harvesting a scrib/beetle corpse with a skinning knife. 
