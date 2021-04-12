@@ -14,14 +14,11 @@ Each material type can have multiple ingredients that count towards that materia
 - Chitin - Obtainable by harvesting a scrib/shalk/bug corpse with a skinning knife. 
 - Wood - Firewood, or wood added by other crafting mods
 
-### Crafted Materials
-These are materials used in recipes, but are themselves crafted from base materials.
-- Rope - 2x Plant Fibre
-
 ### Craftable Items
 - Resin Torch - 1x Wood, 1x Resin
 - Waterskin - 1x Animal Hide, 1x Resin
 - Sack - 4x Animal Hide. (This is a container that can be placed down for external storage)
+- Rope - 2x Plant Fibre
 - Rucksack - 1x Sack, 4x Rope (This is a backpack with rope straps)
 - Chitin Woodaxe - 2x Chitin, 1x Resin, 1x Wood
 - Chitin Knife - 1x Wood, 1x Chitin
