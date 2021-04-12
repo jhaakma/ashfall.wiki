@@ -21,8 +21,7 @@ Each material type can have multiple ingredients that count towards that materia
 - Sack - 4x Animal Hide
 - Rope - 2x Plant Fibre
 - Rucksack - 1x Sack, 4x Rope
-- Chitin Woodaxe - 2x Chitin, 1x Resin, 1x Wood
-- Chitin Knife - 1x Wood, 1x Chitin
+- Chitin Machete - 2x Chitin, 1x Resin, 1x Wood
 - Straw Hat - 4x Plant Fibre
 - Straw Bedding - 10x Plant Fibre, 
 - Makeshift Tent - 3x Wood, 4x Animal Hide, 2x Rope
