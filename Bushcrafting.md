@@ -9,6 +9,7 @@ Crafting materials have "craftable" tooltip, so player knows what items can init
 Each material type can have multiple ingredients that count towards that material. This allows for more generic recipes, as well as improving compatibility with other crafting mods. For example, a mod that adds a new kind of wood item could add it to the Wood materials list, so you could use firewood or other wood to craft torches etc.
 
 ### Crafting Materials (and how to obtain them)
+- Flint - Flint appears randomly scattered around rocks and boulders
 - Fibre - Harvest Plant Fibre with an axe from vegetation (static, not container), same as firewood with trees
 - Animal Hide - Leather/Hides looted from creatures (vanilla), or skin corpses with a knife
 - Resin - Obtainable from vendors (vanilla), or from tapping a tree (see [[Resin Tapping | Upcoming Features#resin-tapping]] )
@@ -17,6 +18,7 @@ Each material type can have multiple ingredients that count towards that materia
 - Wood - Firewood, or wood added by other crafting mods
 
 ### Craftable Items
+- Flint Axe - 1x Wood, 1x Flint
 - Resin Torch - 1x Wood, 1x Resin
 - Waterskin - 1x Animal Hide, 1x Resin
 - Sack - 4x Animal Hide
@@ -38,3 +40,27 @@ While a tree is being tapped for resin, it can not be used to harvest firewood.
 The resin tap itself can only hold 1xResin, but you can attach a Resin Collector to it which can store a lot more. 
 
 ![](https://img3.stockfresh.com/files/l/lianem/m/55/4027605_stock-photo-pine-forest-resin-extraction.jpg)
+
+### Chitin Harvesting
+
+By attacking a corpse with a skinning knife, you can harvest either hides or chitin, depending on the creature.
+
+Creatures that can be harvested for chitin:
+* Scrib
+* Kwama Worker
+* Mudcrab
+* Shalk
+* Dreugh
+* Nix Hound
+
+### Starting from Scratch
+
+#### Step 1: Craft a Flint Axe and Skinning Knife
+Flint tools have very low durability, but can be crafted from nothing but a piece of wood and flint, both of which can be found lying on the ground. 
+
+#### Step 2: Harvest Wood, Fibre, Resin, Chitin and Hides
+
+Kill creatures and attack their corpses with your skinning knife to harvest hides and chitin. Use your axe on a tree to create a Resin Tap or to harvest firewood, or use your axe on vegetation to harvest plant fibres. 
+
+#### Step 3: Craft advanced items
+The above materials are enough to craft most Bushcrafting items.
