@@ -1,3 +1,4 @@
+### (These mechanics are currently in development. This page will be updated frequently as development continues)
 
 Bushcrafting allows you to craft makeshift versions of camping gear using materials gathered from the wilderness.
 
