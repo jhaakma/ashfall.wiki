@@ -12,6 +12,8 @@ Grilling food increases its nutritional value. It also makes meat safe to eat, a
 
 Attach a grill to a lit campfire, and directly place a piece of meat, vegetable or mushroom onto the grill to start cooking it. Wait until the food turns brown, then pick it up from the grill. Wait too long and the food will burn and turn black, which significantly reduces its nutrition value. 
 
+You can also cook food without a grill by placing food directly onto the fire, however this will always result in the food becoming burnt.
+
 Your survival skill determines the time in between fully cooking and burning food.
 
 ## Stewing
