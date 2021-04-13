@@ -18,13 +18,15 @@ Each material type can have multiple ingredients that count towards that materia
 - Wood - Firewood, or wood added by other crafting mods
 
 ### Craftable Items
-- Flint Axe - 1x Wood, 1x Flint
+- Skinning Knife = 1x Wood, 1X Flint
+- Flint Axe - 1x Wood, 2x Flint
 - Resin Torch - 1x Wood, 1x Resin
 - Waterskin - 1x Animal Hide, 1x Resin
 - Sack - 4x Animal Hide
 - Rope - 2x Plant Fibre
 - Rucksack - 1x Sack, 4x Rope
 - Chitin Machete - 2x Chitin, 1x Resin, 1x Wood
+  - Can be used to harvest both wood/resin and hides/chitin
 - Straw Hat - 4x Plant Fibre
 - Straw Bedding - 10x Plant Fibre, 
 - Makeshift Tent - 3x Wood, 4x Animal Hide, 2x Rope
