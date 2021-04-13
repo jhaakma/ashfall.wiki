@@ -49,10 +49,8 @@ By attacking a corpse with a skinning knife, you can harvest either hides or chi
 
 Creatures that can be harvested for chitin:
 * Scrib
-* Kwama Worker
-* Mudcrab
+* Kwama Worker/Warrior/Queen
 * Shalk
-* Dreugh
 * Nix Hound
 
 ### Starting from Scratch
