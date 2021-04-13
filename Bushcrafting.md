@@ -64,3 +64,5 @@ Kill creatures and attack their corpses with your skinning knife to harvest hide
 
 #### Step 3: Craft advanced items
 The above materials are enough to craft most Bushcrafting items.
+
+With chitin and resin, you can upgrade your tools to a chitin machete, which acts as both an axe and a skinning knife. 
