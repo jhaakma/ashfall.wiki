@@ -10,8 +10,8 @@ Each material type can have multiple ingredients that count towards that materia
 
 ### Crafting Materials (and how to obtain them)
 - Flint - Flint appears randomly scattered around rocks and boulders
-- Fibre - Harvest Plant Fibre with an axe from vegetation (static, not container), same as firewood with trees
-- Animal Hide - Leather/Hides looted from creatures (vanilla), or skin corpses with a knife
+- Plant Fibre - Harvest Plant Fibre with an axe from vegetation (static, not container), same as firewood with trees
+- Leather - Leather/Hides looted from creatures (vanilla), or skin corpses with a knife
 - Resin - Obtainable from vendors (vanilla), or from tapping a tree (see [[Resin Tapping | Upcoming Features#resin-tapping]] )
 - Chitin - Obtainable by harvesting a scrib/shalk/bug corpse with a skinning knife.
   - Bug shells, carapaces etc. Maybe make crabs etc drop their shells, then make chitin from those + resin?
@@ -31,6 +31,18 @@ Each material type can have multiple ingredients that count towards that materia
 - Straw Bedding - 10x Plant Fibre, 
 - Makeshift Tent - 3x Wood, 4x Animal Hide, 2x Rope
 - Resin Collector - 1x Rope?, 1x Chitin?
+
+| Item | Required Materials | Description |
+| ---- | ------------------ | ----------- |
+| Rope | 2xFibre | Rope is used for crafting higher level items. A certain bushcrafting skill level is required. |
+| Skinning Knife | 1x Flint<br>1x Wood | This flint knife can be used to harvest chitin or hides from creature corpses. |
+| Crude Axe | 2x Flint<br>1xWood | This flint woodaxe can be used to harvest firewood or tap resin from trees, or harvest plant fibres from vegetation. |
+| Resin Torch | 1xWood<br>1XResin | A simple torch made by applying resin to a piece of wood. Doesn't last long but is useful in a pinch. |
+| Waterskin | 1XLeather<br>1XResin | A waterskin made of sewn animal hide, made waterproof with a resin coating. |
+| Small Sack| 5x Leather | A small sack that can be placed down and used for storage. |
+| Rucksack | 1xSmall Sack<br>4xRope | A rudimentary backpack made by tying straps to a small sack. |
+| Machete | 1xWood<br>2xChitin<br>2xResin | The machete can be used as both a skinning knife and a woodaxe. |
+
 
 ### Resin Tapping
 By shift+activating a tree while holding an axe, you are given the option to "tap" the tree for resin. 
