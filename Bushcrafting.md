@@ -8,14 +8,16 @@ Crafting materials have "craftable" tooltip, so player knows what items can init
 
 Each material type can have multiple ingredients that count towards that material. This allows for more generic recipes, as well as improving compatibility with other crafting mods. For example, a mod that adds a new kind of wood item could add it to the Wood materials list, so you could use firewood or other wood to craft torches etc.
 
-### Crafting Materials (and how to obtain them)
-- Flint - Flint appears randomly scattered around rocks and boulders
-- Plant Fibre - Harvest Plant Fibre with an axe from vegetation (static, not container), same as firewood with trees
-- Leather - Leather/Hides looted from creatures (vanilla), or skin corpses with a knife
-- Resin - Obtainable from vendors (vanilla), or from tapping a tree (see [[Resin Tapping | Upcoming Features#resin-tapping]] )
-- Chitin - Obtainable by harvesting a scrib/shalk/bug corpse with a skinning knife.
-  - Bug shells, carapaces etc. Maybe make crabs etc drop their shells, then make chitin from those + resin?
-- Wood - Firewood, or wood added by other crafting mods
+### Crafting Materials
+| Material | Description |
+| -------- | ----------- |
+| Flint | Flint spawns naturally around rock formations and can be picked up from the ground. |
+| Wood | Firewood can be picked up off the ground around trees, or harvested from trees using an axe. |
+| Plant Fibre | Plant Fibres can be harvested from vegetation (static plant meshes) using an axe. |
+| Leather | Animal hides/leather can be looted from creatures, or harvested from corpses with a skinning knife. |
+| Chitin | Chitin can be harvested from arthropod corpses with a skinning knife. |
+| Resin | Resin can be looted from Shalks, or harvested from trees by creating a resin tap using an axe. |
+
 
 ### Craftable Items
 | Item | Required Materials | Description |
