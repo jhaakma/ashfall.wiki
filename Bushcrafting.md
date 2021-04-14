@@ -27,8 +27,8 @@ Each material type can have multiple ingredients that count towards that materia
 | Crude Axe | 2x Flint<br>1x Wood | This flint woodaxe can be used to harvest firewood or tap resin from trees, or harvest plant fibres from vegetation. |
 | Resin Torch | 1x Wood<br>1x Resin | A simple torch made by applying resin to a piece of wood. Doesn't last long but is useful in a pinch. |
 | Waterskin | 1x Leather<br>1x Resin | A waterskin made of sewn animal hide, made waterproof with a resin coating. |
-| Small Sack| 5x Leather | A small sack that can be placed down and used for storage. |
-| Rucksack | 1x Small Sack<br>4x Rope | A rudimentary backpack made by tying straps to a small sack. |
+| Small Sack| 4x Leather | A small sack that can be placed down and used for storage. |
+| Rucksack | 5x Leather<br>4x Rope | A rudimentary backpack made by tying straps to a small sack. |
 | Machete | 1x Wood<br>2x Chitin<br>2x Resin | The machete can be used as both a skinning knife and a woodaxe. |
 | Straw Hat | 4x Plant Fibre | This straw hat offers modest protection from the sun and rain. |
 | Straw Bed | 10x Plant Fibre | The Straw Bed is a single-use item: once crafted it must be placed down immediately and can not be picked up again. |
