@@ -18,23 +18,9 @@ Each material type can have multiple ingredients that count towards that materia
 - Wood - Firewood, or wood added by other crafting mods
 
 ### Craftable Items
-- Skinning Knife = 1x Wood, 1X Flint
-- Flint Axe - 1x Wood, 2x Flint
-- Resin Torch - 1x Wood, 1x Resin
-- Waterskin - 1x Animal Hide, 1x Resin
-- Sack - 4x Animal Hide
-- Rope - 2x Plant Fibre
-- Rucksack - 1x Sack, 4x Rope
-- Chitin Machete - 2x Chitin, 1x Resin, 1x Wood
-  - Can be used to harvest both wood/resin and hides/chitin
-- Straw Hat - 4x Plant Fibre
-- Straw Bedding - 10x Plant Fibre, 
-- Makeshift Tent - 3x Wood, 4x Animal Hide, 2x Rope
-- Resin Collector - 1x Rope?, 1x Chitin?
-
 | Item | Required Materials | Description |
 | ---- | ------------------ | ----------- |
-| Rope | 2xFibre | Rope is used for crafting higher level items. A certain bushcrafting skill level is required. |
+| Rope | 2xPlant Fibre | Rope is used for crafting higher level items. A certain bushcrafting skill level is required. |
 | Skinning Knife | 1x Flint<br>1x Wood | This flint knife can be used to harvest chitin or hides from creature corpses. |
 | Crude Axe | 2x Flint<br>1xWood | This flint woodaxe can be used to harvest firewood or tap resin from trees, or harvest plant fibres from vegetation. |
 | Resin Torch | 1xWood<br>1XResin | A simple torch made by applying resin to a piece of wood. Doesn't last long but is useful in a pinch. |
@@ -42,7 +28,10 @@ Each material type can have multiple ingredients that count towards that materia
 | Small Sack| 5x Leather | A small sack that can be placed down and used for storage. |
 | Rucksack | 1xSmall Sack<br>4xRope | A rudimentary backpack made by tying straps to a small sack. |
 | Machete | 1xWood<br>2xChitin<br>2xResin | The machete can be used as both a skinning knife and a woodaxe. |
-
+| Straw Hat | 4xPlant Fibre | This straw hat offers modest protection from the sun and rain. |
+| Straw Bed | 10xPlant Fibre | The Straw Bed is a single-use item: once crafted it must be placed down immediately and can not be picked up again. |
+| Makeshift Tent | 3XWood<br>4xLeather<br>2xRope | A simple tent made of animal hides that offers protection from the elements. |
+| Resin Collector | ? | A container that can be tied to a resin tap to increase how much resin it can store. |
 
 ### Resin Tapping
 By shift+activating a tree while holding an axe, you are given the option to "tap" the tree for resin. 
