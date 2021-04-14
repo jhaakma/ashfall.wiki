@@ -34,6 +34,7 @@ Each material type can have multiple ingredients that count towards that materia
 | Straw Bed | 10xPlant Fibre | The Straw Bed is a single-use item: once crafted it must be placed down immediately and can not be picked up again. |
 | Makeshift Tent | 3XWood<br>4xLeather<br>2xRope | A simple tent made of animal hides that offers protection from the elements. |
 | Resin Collector | ? | A container that can be tied to a resin tap to increase how much resin it can store. |
+| Chitin Cooking Pot | 4xChitin<br>2xResin | A cooking pot made from chitin, good for boiling water and cooking stews. |
 
 ### Resin Tapping
 By shift+activating a tree while holding an axe, you are given the option to "tap" the tree for resin. 
