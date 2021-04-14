@@ -22,7 +22,7 @@ Each material type can have multiple ingredients that count towards that materia
 ### Craftable Items
 | Item | Required Materials | Description |
 | ---- | ------------------ | ----------- |
-| Rope | 2xPlant Fibre | Rope is used for crafting higher level items. A certain bushcrafting skill level is required. |
+| Rope | 2xPlant Fibre | Rope is used for crafting other items. |
 | Skinning Knife | 1x Flint<br>1x Wood | This flint knife can be used to harvest chitin or hides from creature corpses. |
 | Crude Axe | 2x Flint<br>1xWood | This flint woodaxe can be used to harvest firewood or tap resin from trees, or harvest plant fibres from vegetation. |
 | Resin Torch | 1xWood<br>1XResin | A simple torch made by applying resin to a piece of wood. Doesn't last long but is useful in a pinch. |
