@@ -13,14 +13,6 @@ See [[ BushCrafting ]]
 - You can use bellows multiple times, with diminishing returns. 
 - Reduce the degree to which overall fuel level affects heat.
 - Becomes useful if you want a lot of heat (for cooking or drying off) for a short amount of time without using too much fuel.
-
-## Frying Pan
-- Used for cooking eggs
-- Comes with its own metal stand
-- Place egg on pan, egg shell disappears and a raw cracked egg appears in the pan
-  - This egg is a switch node with three states: raw, cooked, burnt
-  - You can only pick it up when cooked, named after the item that was cooked.
-    - Make it a generic item, add the name as itemData and use code to overwrite the tooltip name, cooked state etc
  
 ## Restfulness System
 Blatantly ripped from Valheim. When you sleep to the point of being fully rested, you get a "Well Rested" bonus, which boosts stamina regeneration.
