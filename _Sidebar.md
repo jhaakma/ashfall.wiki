@@ -8,6 +8,7 @@
   - [[Campfires | Camping#campfires ]]
   - [[Passing Time| Camping#passing-time]]
   - [[Camping Gear| Camping#camping-gear ]]
+  - [[Camping Gear| Camping#trinkets ]]
 - [[Survival Mechanics]]
   - [[Temperature | Temperature Mechanics]]
   - [[Cooking]]
