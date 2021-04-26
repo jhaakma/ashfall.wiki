@@ -19,9 +19,17 @@ You can pass the time by sitting at a campfire or laying down on a bedroll. Time
 
 ## Camping Gear
 <img src="https://i.imgur.com/Ff3V6tj.png" width="300" align="right"/>
+<img src="https://i.imgur.com/QfXdOOK.png" width="300" align="right"/>
 
 ### Tents
 Tents provide shelter from the rain and protection from cold and hot weather.
+
+### Tent Covers
+Tent covers can be attached to tents to provide additional warmth (and style).
+
+### Trinkets
+
+Trinkets provide unique effects when attached to a tent. See [[Trinkets]] for more information.
 
 ### Bedrolls
 Bedrolls allow you to fully recover from tiredness in the wilderness. They also provide mild protection from the elements. 
