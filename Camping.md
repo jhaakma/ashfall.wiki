@@ -29,7 +29,7 @@ Tent covers can be attached to tents to provide additional warmth (and style).
 
 ### Trinkets
 
-Trinkets provide unique effects when attached to a tent. See [[Trinkets]] for more information.
+Trinkets provide unique effects when attached to a tent. See [[below | Camping#trinket ]] for a list of trinkets
 
 ### Bedrolls
 Bedrolls allow you to fully recover from tiredness in the wilderness. They also provide mild protection from the elements. 
@@ -50,4 +50,14 @@ Grills can be attached to campfires to allow you to cook meat, vegetables and mu
 
 You can use a metal bucket as a cooking pot to boil water. Adding an iron ladle allows you to cook stew. Both are vanilla items, but have also been added to the stock of merchants who sell camping gear. 
 
+## Trinkets
 
+| Trinket | Description |
+| ------- | ----------- |
+| Lantern | Attach any lantern in place of a trinket to light up your campsite. |
+| Silver Censer | The pungent aroma emanating from the Censer cleanses the air and provides protection from The Blight. |
+| Bouquet | This simple bouquet of stoneflowers fills the air will an invigorating aroma which improves fatigue regeneration. |
+| Wind Chimes | The soothing sound of wind chimes helps with rest and recovery, providing a mild health regeneration effect. |
+| Dream Catcher | The Dream Catcher collects ambient magic from the air and provides a mild magicka regeneration effect. |
+| Bone Ward | The Bone Ward strikes fear into the hearts of nearby creatures, making them more likely to flee from combat. |
+| Skull Ward | The Skull Ward serves as a brutal warning, making nearby hostile NPCs more likely to flee from battle. |
