@@ -12,6 +12,7 @@ To begin, start with [[ Creating an Interop File | Interoperability#creating-an-
 - [[ Heat Sources | Interoperability#register-heat-sources ]]
 - [[ Climates | Interoperability#register-region-climates ]]
 - [[ Skill APIs | Interoperability#skill-apis ]]
+- [[ Wood Axes | Interoperability#register-wood-axes ]]
 
 ## Quick Reference:
 ```lua
@@ -59,6 +60,11 @@ if ashfall then
         ["The Hot Lands"] = 'volcanic',
         ["Frigid Wastes"] = 'polar'
         ["My Custom Region"] = { min = -50, max = 50 },
+    }
+
+
+    ashfall.registerWoodAxes{
+        "ebony war axe"
     }
 
     --Skills
@@ -228,6 +234,19 @@ ashfall.registerClimates{
     ["The Hot Lands"] = 'volcanic',
     ["Frigid Wastes"] = 'polar'
     ["My Custom Region"] = { min = -50, max = 50 },
+}
+```
+
+## Register Wood Axes
+Use this to register an axe as a "wood axe", which will cause it to chop wood faster and lose condition slower.
+
+Pass the function a table of axe ids.
+
+#### Usage
+```lua
+ashfall.registerWoodAxes{
+    "ebony war axe",
+    "steel axe"
 }
 ```
 
