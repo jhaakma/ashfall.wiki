@@ -9,10 +9,11 @@ To begin, start with [[ Creating an Interop File | Interoperability#creating-an-
 - [[ Activators | Interoperability#register-activators ]]
 - [[ Water Containers | Interoperability#register-water-containers ]]
 - [[ Food | Interoperability#register-foods ]]
+- [[ Wood Axes | Interoperability#register-wood-axes ]]
 - [[ Heat Sources | Interoperability#register-heat-sources ]]
 - [[ Climates | Interoperability#register-region-climates ]]
 - [[ Skill APIs | Interoperability#skill-apis ]]
-- [[ Wood Axes | Interoperability#register-wood-axes ]]
+
 
 ## Quick Reference:
 ```lua
@@ -188,6 +189,18 @@ ashfall.registerFoods{
 }
 ```
 
+### Register Wood Axes
+Use this to register an axe as a "wood axe", which will cause it to chop wood faster and lose condition slower.
+
+Pass the function a table of axe ids.
+
+#### Usage
+```lua
+ashfall.registerWoodAxes{
+    "ebony war axe",
+    "steel axe"
+}
+```
 
 ### Register Heat Sources
 Use this event to register new heat sources. You can also register "cold" sources by providing a negative value.
@@ -234,19 +247,6 @@ ashfall.registerClimates{
     ["The Hot Lands"] = 'volcanic',
     ["Frigid Wastes"] = 'polar'
     ["My Custom Region"] = { min = -50, max = 50 },
-}
-```
-
-### Register Wood Axes
-Use this to register an axe as a "wood axe", which will cause it to chop wood faster and lose condition slower.
-
-Pass the function a table of axe ids.
-
-#### Usage
-```lua
-ashfall.registerWoodAxes{
-    "ebony war axe",
-    "steel axe"
 }
 ```
 
