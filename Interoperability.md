@@ -237,7 +237,7 @@ ashfall.registerClimates{
 }
 ```
 
-## Register Wood Axes
+### Register Wood Axes
 Use this to register an axe as a "wood axe", which will cause it to chop wood faster and lose condition slower.
 
 Pass the function a table of axe ids.
