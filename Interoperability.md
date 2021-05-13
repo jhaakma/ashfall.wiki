@@ -4,6 +4,8 @@ It is recommended you set Ashfall's log level to `DEBUG` in the MCM (under Devel
 
 To begin, start with [[ Creating an Interop File | Interoperability#creating-an-interop-file ]].
 
+<details><summary>APIs</summary><p>
+
 ## APIs
 
 - [[ Activators | Interoperability#register-activators ]]
@@ -13,7 +15,9 @@ To begin, start with [[ Creating an Interop File | Interoperability#creating-an-
 - [[ Heat Sources | Interoperability#register-heat-sources ]]
 - [[ Climates | Interoperability#register-region-climates ]]
 - [[ Skill APIs | Interoperability#skill-apis ]]
+</p></details>
 
+<details><summary>Quick Reference</summary><p>
 
 ## Quick Reference:
 ```lua
@@ -76,6 +80,8 @@ if ashfall then
 
 end
 ```
+</p></details>
+<details><summary>Creating an Interop File</summary><p>
 
 ## Creating an Interop File
 
@@ -105,11 +111,15 @@ if ashfall then
 
 end
 ```
+</p></details>
 
 ## Object Registration APIs
 Use the following APIs to add Ashfall compatibility to your modded objects. 
 
-### Register Activators
+<details><summary>Register Activators</summary><p>
+
+## Register Activators
+
 Use this API to register new sources of firewood and water.
 
 Pass the function a table of key/value pairs. Keys must be ids of **activator** or **static** objects. Values must be strings matching the [[ Activator Types | Interoperability#activator-types]] listed below.
@@ -133,9 +143,11 @@ ashfall.registerActivators{
     mymod_ex_log_01 = "wood"
 }
 ```
+</p></details>
+<details><summary>Register Water Containers</summary><p>
 
+## Register Water Containers
 
-### Register Water Containers
 Use this event to register containers to hold water/tea/stew.
 
 Pass the function a table of key/value pairs. Keys must be ids of **misc** objects. Values must be strings matching the [[Water Container Types | Interoperability#water-container-types]] listed below.
@@ -161,8 +173,11 @@ ashfall.registerWaterContainers{
     myMod_misc_jug_01 = "jug",
 }
 ```
+</p></details>
+<details><summary>Register Foods</summary><p>
 
-### Register Foods
+## Register Foods
+
 Use this event to register new foods. 
 
 Pass the function a table of key/value pairs. Keys must be **lowercase** ids of **alchemy** or **ingredient** objects. Values must be strings matching the [[ Food Types | Interoperability#food-types]] listed below.
@@ -188,8 +203,11 @@ ashfall.registerFoods{
     mymod_ingred_meat_cooked_01 = "cookedMeat"
 }
 ```
+</p></details>
+<details><summary>Register Wood Axes</summary><p>
 
-### Register Wood Axes
+## Register Wood Axes
+
 Use this to register an axe as a "wood axe", which will cause it to chop wood faster and lose condition slower.
 
 Pass the function a table of axe ids.
@@ -201,8 +219,11 @@ ashfall.registerWoodAxes{
     "steel axe"
 }
 ```
+</p></details>
+<details><summary>Register Heat Sources</summary><p>
 
-### Register Heat Sources
+## Register Heat Sources
+
 Use this event to register new heat sources. You can also register "cold" sources by providing a negative value.
 
 Pass the function a table of key/value pairs. Keys must be ids of objects. Values must be numbers ranging from 0 to 500, indicating the heat emitted by the object.
@@ -223,8 +244,11 @@ ashfall.registerHeatSources{
 }
 ```
 
+</p></details>
+<details><summary>Register Region Climates</summary><p>
 
-### Register Region Climates
+## Register Region Climates
+
 Use this event to register climates for new regions. Min and max values correspond to the temperature at midnight and midday, respectively.
 
 Pass the function a table of key/value pairs. Keys must be ids of regions. Values must either be a table with min and max temperature values, or a string matching the following climate types:
@@ -249,9 +273,13 @@ ashfall.registerClimates{
     ["My Custom Region"] = { min = -50, max = 50 },
 }
 ```
+</p></details>
 
 ## Skill APIs
+
 Use these to interact with the Ashfall Survival Skill.
+
+<details><summary>Get Survival Skill</summary><p>
 
 ### Get Survival Skill
 
@@ -260,6 +288,8 @@ Returns the player's current Survival skill level
 ashfall.getSurvivalSkill()
 ```
 
+</p></details>
+<details><summary>Get Survival Skill</summary><p>
 ### Progress Survival Skill
 
 Progresses the player's Survival skill, causing a level up if progress reaches 100.
@@ -284,3 +314,4 @@ if ashfall then
     end
 end
 ```
+</p></details>
