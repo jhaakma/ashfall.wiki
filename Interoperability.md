@@ -4,7 +4,6 @@ It is recommended you set Ashfall's log level to `DEBUG` in the MCM (under Devel
 
 To begin, start with [[ Creating an Interop File | Interoperability#creating-an-interop-file ]].
 
-<details><summary>APIs</summary><p>
 
 ## APIs
 
@@ -15,9 +14,7 @@ To begin, start with [[ Creating an Interop File | Interoperability#creating-an-
 - [[ Heat Sources | Interoperability#register-heat-sources ]]
 - [[ Climates | Interoperability#register-region-climates ]]
 - [[ Skill APIs | Interoperability#skill-apis ]]
-</p></details>
 
-<details><summary>Quick Reference</summary><p>
 
 ## Quick Reference:
 ```lua
@@ -80,8 +77,6 @@ if ashfall then
 
 end
 ```
-</p></details>
-<details><summary>Creating an Interop File</summary><p>
 
 ## Creating an Interop File
 
@@ -111,14 +106,12 @@ if ashfall then
 
 end
 ```
-</p></details>
 
 ## Object Registration APIs
 Use the following APIs to add Ashfall compatibility to your modded objects. 
 
-<details><summary>Register Activators</summary><p>
 
-## Register Activators
+### Register Activators
 
 Use this API to register new sources of firewood and water.
 
@@ -143,10 +136,8 @@ ashfall.registerActivators{
     mymod_ex_log_01 = "wood"
 }
 ```
-</p></details>
-<details><summary>Register Water Containers</summary><p>
 
-## Register Water Containers
+### Register Water Containers
 
 Use this event to register containers to hold water/tea/stew.
 
@@ -173,10 +164,8 @@ ashfall.registerWaterContainers{
     myMod_misc_jug_01 = "jug",
 }
 ```
-</p></details>
-<details><summary>Register Foods</summary><p>
 
-## Register Foods
+### Register Foods
 
 Use this event to register new foods. 
 
@@ -203,10 +192,8 @@ ashfall.registerFoods{
     mymod_ingred_meat_cooked_01 = "cookedMeat"
 }
 ```
-</p></details>
-<details><summary>Register Wood Axes</summary><p>
 
-## Register Wood Axes
+### Register Wood Axes
 
 Use this to register an axe as a "wood axe", which will cause it to chop wood faster and lose condition slower.
 
@@ -219,10 +206,8 @@ ashfall.registerWoodAxes{
     "steel axe"
 }
 ```
-</p></details>
-<details><summary>Register Heat Sources</summary><p>
 
-## Register Heat Sources
+### Register Heat Sources
 
 Use this event to register new heat sources. You can also register "cold" sources by providing a negative value.
 
@@ -244,10 +229,8 @@ ashfall.registerHeatSources{
 }
 ```
 
-</p></details>
-<details><summary>Register Region Climates</summary><p>
 
-## Register Region Climates
+### Register Region Climates
 
 Use this event to register climates for new regions. Min and max values correspond to the temperature at midnight and midday, respectively.
 
@@ -273,13 +256,11 @@ ashfall.registerClimates{
     ["My Custom Region"] = { min = -50, max = 50 },
 }
 ```
-</p></details>
 
 ## Skill APIs
 
 Use these to interact with the Ashfall Survival Skill.
 
-<details><summary>Get Survival Skill</summary><p>
 
 ### Get Survival Skill
 
@@ -287,27 +268,6 @@ Returns the player's current Survival skill level
 ```lua
 ashfall.getSurvivalSkill()
 ```
-
-### Example
-
-In this example, we have some action whose chance of success depends on the Survival skill, and when performed successfully, progresses the skill by 10 points:
-
-```lua
-local ashfall = include("mer.ashfall.interop")
-if ashfall then
-    --calculate chance of success
-    local survivalSkill = ashfall.getSurvivalSkill()
-    local minChance, maxChance = 0.25, 1.0
-    local successChance = math.remap(survivalSkill, 0, 100, minChance, maxChance)
-    if math.rand() < successChance then
-        performAction()
-        ashfall.progressSurvivalSkill(10)
-    end
-end
-```
-
-</p></details>
-<details><summary>Progress Survival Skill</summary><p>
 
 ### Progress Survival Skill
 
@@ -333,5 +293,3 @@ if ashfall then
     end
 end
 ```
-
-</p></details>
