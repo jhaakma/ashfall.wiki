@@ -288,8 +288,27 @@ Returns the player's current Survival skill level
 ashfall.getSurvivalSkill()
 ```
 
+### Example
+
+In this example, we have some action whose chance of success depends on the Survival skill, and when performed successfully, progresses the skill by 10 points:
+
+```lua
+local ashfall = include("mer.ashfall.interop")
+if ashfall then
+    --calculate chance of success
+    local survivalSkill = ashfall.getSurvivalSkill()
+    local minChance, maxChance = 0.25, 1.0
+    local successChance = math.remap(survivalSkill, 0, 100, minChance, maxChance)
+    if math.rand() < successChance then
+        performAction()
+        ashfall.progressSurvivalSkill(10)
+    end
+end
+```
+
 </p></details>
-<details><summary>Get Survival Skill</summary><p>
+<details><summary>Progress Survival Skill</summary><p>
+
 ### Progress Survival Skill
 
 Progresses the player's Survival skill, causing a level up if progress reaches 100.
@@ -314,4 +333,5 @@ if ashfall then
     end
 end
 ```
+
 </p></details>
