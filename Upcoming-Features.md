@@ -43,24 +43,7 @@ Like Valheim, comforts are organised into categories, and only one item from eac
 - Pillows: Vanilla pillows, as well as craftable ones
 - Rugs: Can be purchased, or made with animal hides
 
-
-## Modular Tents
-Tents now come as just the base, with no tarp. Purchase add-ons that can be attached for added bonuses:
-
-### Tarpolines
-Made from different materials to provide varying levels of temperature and wetness protection etc. Wetness protection doesn't slow the rate of wetness, rather it caps the maximum level of wetness you get while inside the tent. Rather than a raw temperature value, "warm" tarps reduce cold temperatures while "breathable" tarps reduce hot temperatures.
-- Fur Tarp: Protect from cold, low wetness protection.
-- Leather Tarp: No temperature protection, high wetness protection.
-- Canvas Tarp: Protects from heat, low wetness protection
-
-### Trinkets
-Trinkets hang above the entryway and provide various benefits, usually while the player is sleeping.
-- Chimes: Like the current chimes in the Ashlander tent. Improves health recovery while sleeping.
-- Dreamcatcher: Improves magicka recovery while sleeping.
-- Skull Ward: Prevents you from being attacked while sleeping.
-- Lantern: Not technically a trinket, but attaches in the same place. Provides light, obviously.  
-
-### Banners
+## Banners
 Purely cosmetic (unless I can think of a use for them), attach a banner to the back of your tent. 
 
 ## Station Module Framework
