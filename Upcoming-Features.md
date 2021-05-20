@@ -18,10 +18,10 @@ See [[ BushCrafting ]]
 
 Add a bunch of new spells that can be used in place of regular survival methods. 
 
-- Summon Shelter: Summons an elaborate, magical tent complete with furnished interior and bed.
-- Summon Soul Fire: Summons a magical campfire, fueled by magicka. Menu option for changing the color of the flame.
-- Purify: Cast on a placed bottle of dirty water to turn it into clean water.
-- Cleanse: Makes raw food safe to eat, but without the nutritional benefits of being cooked. Adds "Cleansed" status.
+- **Summon Shelter**: Summons an elaborate, magical tent complete with furnished interior and bed.
+- **Summon Soul Fire**: Summons a magical campfire, fueled by magicka. Menu option for changing the color of the flame.
+- **Purify Water**: Cast on a placed bottle of dirty water to turn it into clean water.
+- **Cleanse Food**: Makes raw food safe to eat, but without the nutritional benefits of being cooked. Adds "Cleansed" status.
 
 ## Restfulness System
 Blatantly ripped from Valheim. When you sleep to the point of being fully rested, you get a "Well Rested" bonus, which boosts stamina regeneration.
