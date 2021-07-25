@@ -6,7 +6,7 @@ Ashfall is compatible with all major land expansion mods. All campfires are repl
 
 ## Necessities of Morrowind
 
-Ingredients and food added by NoM works in Ashfall, however none of the needs mechanics or survival gear are compatible. A stripped down, Ashfall compatible version is in the works. 
+Ingredients and food added by NoM works in Ashfall, however none of the needs mechanics or survival gear are compatible. A stripped down, Ashfall compatible version can be found [here](https://www.nexusmods.com/morrowind/mods/49388).
 
 ## Frostwind
 
