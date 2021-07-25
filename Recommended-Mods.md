@@ -19,6 +19,12 @@ This is essentially a stripped down version of Necessities of Morrowind, made to
 
 RandomPal has done a great job picking out some of the best Well meshes out there, placing them in logical locations around the world, and making them compatible with Ashfall using the Interop APIs. 
 
+### [[More Believable Bandit Camps - an Add-on for Ashfall by RandomPal | https://www.nexusmods.com/morrowind/mods/50066 ]]
+
+****"Since Ashfall provides a lot of cool camping-related assets, I added some tents and bedrolls to the bandit camps."****
+
+Another RandomPal addition, this mod populates the bandit camps found through the game with Ashfall camoping gear.
+
 ### [[Nighttime Door Locks by LDones | https://www.nexusmods.com/morrowind/mods/45526]]
 ***"From 9pm to 8am, houses and shops in every city on the island are closed.  (Inns, Guild Halls, certain Tradehouses, and other appropriate buildings will  remain unlocked through nighttime hours)"***
 
