@@ -24,10 +24,6 @@ Ashfall is not fully compatible with Morrowind Crafting yet, as MC adds a whole 
 
 Ashfall is **not**, I repeat, **not** compatible with OpenMW, nor will it be for the foreseeable future. Ashfall is a heavily scripted mod, using just about every trick in the MWSE/Lua book. OpenMW will have to fully implement lua scripting before Ashfall even has a chance at being ported over. 
 
-## Class-Conscious Character Progression
-
-There is a known issue with CCCP and Ashfall, due to conflicting attribute and stat changes. For a compatible leveling overhaul, I recommend [[MULE | https://www.nexusmods.com/morrowind/mods/47452 ]].
-
 ## Dynamic Timescale
 
 This mod changes timescale to go faster while in the wilderness. This does work with Ashfall, but whether the consequences of these timescale changes on your needs are something you like is up to you. 
