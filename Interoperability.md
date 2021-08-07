@@ -159,7 +159,7 @@ ashfall.registerWaterSource{
     isDirty = true,
     ids = {
         "dirty_well_01",
-        "dirty_well_01"
+        "dirty_well_02"
     }
 }
 ```
