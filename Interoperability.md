@@ -32,6 +32,15 @@ if ashfall then
         ex_log_01 = "wood",
     }
 
+    ashfall.registerWaterSource{
+        name = "Dirty Well",
+        isDirty = true,
+        ids = {
+            "dirty_well_01",
+            "dirty_well_01"
+        }
+    }
+
     ashfall.registerWaterContainers{
         misc_cup_01 = "cup",
         mymod_misc_bottle_01 = "bottle",
@@ -134,6 +143,24 @@ ashfall.registerActivators{
     mymod_water_01 = "water",
     mymod_water_clean_01 = "waterClean",
     mymod_ex_log_01 = "wood"
+}
+```
+
+### Register Water Source
+
+Use this event to register a water source with a unique name.
+
+Pass a name for the water source, an optional isDirty flag, and a list of ids of Static objects which will be registered as water sources.
+
+### Usage
+```lua
+ashfall.registerWaterSource{
+    name = "Dirty Well",
+    isDirty = true,
+    ids = {
+        "dirty_well_01",
+        "dirty_well_01"
+    }
 }
 ```
 
