@@ -148,7 +148,7 @@ ashfall.registerActivators{
 
 ### Register Water Source
 
-Use this event to register a water source with a unique name.
+Use this event to register a water source with a unique name. Only use this if your water source has a unique name that is not covered by the Activator Types listed [here](Interoperability#activator-types), otherwise use the `registerActivators` interop instead. 
 
 Pass a name for the water source, an optional isDirty flag, and a list of ids of Static objects which will be registered as water sources.
 
