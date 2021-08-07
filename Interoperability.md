@@ -8,6 +8,7 @@ To begin, start with [[ Creating an Interop File | Interoperability#creating-an-
 ## APIs
 
 - [[ Activators | Interoperability#register-activators ]]
+- [[ Water Source | Interoperability#register-water-source ]]
 - [[ Water Containers | Interoperability#register-water-containers ]]
 - [[ Food | Interoperability#register-foods ]]
 - [[ Wood Axes | Interoperability#register-wood-axes ]]
