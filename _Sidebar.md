@@ -21,6 +21,7 @@
   - [[ Survival Skill | Other Features#survival-skill ]]
   - [[ Frost Breath | Other Features#frost-breath ]]
   - [[ Dynamic Branches | Other Features#dynamic-branches ]]
+  - [[ Patina Effects | Other-Features#patina-effect ]]
 - [[Troubleshooting]]
 - [[ Interoperability ]]
 - [[ Recommended Mods ]]
