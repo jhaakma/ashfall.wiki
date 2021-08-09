@@ -32,7 +32,7 @@ If you search the ground near trees, you will occasionally find a branch that yo
 
 This feature may have some performance impact, especially in heavily wooded areas, due to the fact that a lot of processing happens the first time you enter a cell (this is only once-per-cell though), and the fact that a lot of items are added to the world. If you are running a lower-end machine and notice an impact on your performance, you can disable this feature in the MCM. 
 
-## Patina
+## Patina Effect
 As you use your cooking equipment, such as kettles, frying pans and cooking pots, they will develop a patina and darken over time. You can reverse the effect by placing them under water to clean them. 
 
 <img src="https://cdn.discordapp.com/attachments/224348231985790992/869855780914987040/unknown.png" height="200"/>
