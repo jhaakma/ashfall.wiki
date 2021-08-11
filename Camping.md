@@ -13,7 +13,7 @@ The options available in the menu when you activate your campfire depend on what
 <img src="https://i.imgur.com/ZAGSV6J.png" height="350"/>
 
 ## Passing Time
-You can pass the time by sitting at a campfire or laying down on a bedroll. Time will speed up until you press any key to cancel. These count as "waiting" and "resting", respectively, and you will recover health/magicka/fatigue at the same rate. 
+You can pass the time by sitting on a cushion or laying down on a bedroll. Time will speed up until you press any key to cancel. These count as "waiting" and "resting", respectively, and you will recover health/magicka/fatigue at the same rate. 
 
 <img src="https://i.imgur.com/azAVeUE.png" height="250"/><img src="https://i.imgur.com/6hLhGNd.png" height="250"/>
 
