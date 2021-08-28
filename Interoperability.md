@@ -338,7 +338,7 @@ ashfall.registerClimates{
 
 ### Register Tree Branches
 
-Use this API to register trees to drop specific branch objects. Provide a list of tree object ids and a list of branch ids. Each tree in the list will only drop branches chosen at random from the list of branches provides. 
+Use this API to register trees to drop specific branch objects. Provide a list of tree object ids and a list of branch ids. Each tree in the list will only drop branches chosen at random from the list of branches provided. 
 
 #### Usage
 ```lua
