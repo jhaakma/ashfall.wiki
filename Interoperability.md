@@ -15,6 +15,7 @@ To begin, start with [[ Creating an Interop File | Interoperability#creating-an-
 - [[ Wood Axes | Interoperability#register-wood-axes ]]
 - [[ Heat Sources | Interoperability#register-heat-sources ]]
 - [[ Climates | Interoperability#register-region-climates ]]
+- [[ Tree Branhces | Interoperability#register-tree-branches ]]
 - [[ Skill APIs | Interoperability#skill-apis ]]
 
 
@@ -85,10 +86,23 @@ if ashfall then
         ["My Custom Region"] = { min = -50, max = 50 },
     }
 
+   ashfall.registerTreeBranches{
+        treeIds = {
+            'flora_custom_tree_01',
+            'flora_custom_tree_02',
+        },
+        branchIds = {
+            "custom_branch_01",
+            "custom_branch_02",
+            "custom_branch_03",
+        }
+    } 
 
     ashfall.registerWoodAxes{
         "ebony war axe"
     }
+
+
 
     --Skills
 
@@ -186,7 +200,7 @@ ashfall.registerActivators{
 
 ### Register Water Source
 
-Use this event to register a water source with a unique name. Only use this if your water source has a unique name that is not covered by the Activator Types listed [here](Interoperability#activator-types), otherwise use the `registerActivators` interop instead. 
+Use this API to register a water source with a unique name. Only use this if your water source has a unique name that is not covered by the Activator Types listed [here](Interoperability#activator-types), otherwise use the `registerActivators` interop instead. 
 
 Pass a name for the water source, an optional isDirty flag, and a list of ids of **activator** or **static** objects which will be registered as water sources.
 
@@ -204,7 +218,7 @@ ashfall.registerWaterSource{
 
 ### Register Water Containers
 
-Use this event to register containers to hold water/tea/stew.
+Use this API to register containers to hold water/tea/stew.
 
 Pass the function a table of key/value pairs. Keys must be ids of **misc** objects. Values must be strings matching the [[Water Container Types | Interoperability#water-container-types]] listed below.
 
@@ -232,7 +246,7 @@ ashfall.registerWaterContainers{
 
 ### Register Foods
 
-Use this event to register new foods. 
+Use this API to register new foods. 
 
 Pass the function a table of key/value pairs. Keys must be **lowercase** ids of **alchemy** or **ingredient** objects. Values must be strings matching the [[ Food Types | Interoperability#food-types]] listed below.
 
@@ -274,7 +288,7 @@ ashfall.registerWoodAxes{
 
 ### Register Heat Sources
 
-Use this event to register new heat sources. You can also register "cold" sources by providing a negative value.
+Use this API to register new heat sources. You can also register "cold" sources by providing a negative value.
 
 Pass the function a table of key/value pairs. Keys must be ids of objects. Values must be numbers ranging from 0 to 500, indicating the heat emitted by the object.
 
@@ -297,7 +311,7 @@ ashfall.registerHeatSources{
 
 ### Register Region Climates
 
-Use this event to register climates for new regions. Min and max values correspond to the temperature at midnight and midday, respectively.
+Use this API to register climates for new regions. Min and max values correspond to the temperature at midnight and midday, respectively.
 
 Pass the function a table of key/value pairs. Keys must be ids of regions. Values must either be a table with min and max temperature values, or a string matching the following climate types:
 
@@ -320,6 +334,25 @@ ashfall.registerClimates{
     ["Frigid Wastes"] = 'polar'
     ["My Custom Region"] = { min = -50, max = 50 },
 }
+```
+
+### Register Tree Branches
+
+Use this API to register trees to drop specific branch objects. Provide a list of tree object ids and a list of branch ids. Each tree in the list will only drop branches chosen at random from the list of branches provides. 
+
+#### Usage
+```lua
+   ashfall.registerTreeBranches{
+        treeIds = {
+            'flora_custom_tree_01',
+            'flora_custom_tree_02',
+        },
+        branchIds = {
+            "custom_branch_01",
+            "custom_branch_02",
+            "custom_branch_03",
+        }
+    } 
 ```
 
 ## Skill APIs
