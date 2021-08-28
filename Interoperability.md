@@ -7,6 +7,7 @@ To begin, start with [[ Creating an Interop File | Interoperability#creating-an-
 
 ## APIs
 
+- [[ Activator Type | Interoperability#register-activator-type ]]
 - [[ Activators | Interoperability#register-activators ]]
 - [[ Water Source | Interoperability#register-water-source ]]
 - [[ Water Containers | Interoperability#register-water-containers ]]
@@ -24,6 +25,16 @@ local ashfall = include("mer.ashfall.interop")
 if ashfall then
 
     --Object Registration
+
+    ashfall.registerActivatorType({
+        id = "myCustomActivator",
+        name = "My Custom Activator",
+        type = "myCustomActivator",
+        ids = {
+            "my_activator_id_01",
+            "my_activator_id_02",
+        }
+    })
 
     ashfall.registerActivators{
         ex_water_01 = "water",
@@ -120,6 +131,32 @@ end
 ## Object Registration APIs
 Use the following APIs to add Ashfall compatibility to your modded objects. 
 
+### Register Activator Type
+
+Use this API to register a custom activator that isn't part of Ashfall itself. 
+
+Pass the function a table with the following values:
+- id: string. Make it unique, a prefix named after your mod is recommended to avoid conflicts.
+- name: string. Determines what is shown in the tooltip when looking at the activator.
+- type: string. Can be an existing type (See the [[Register Activators]] section below, or a unique one. If making a unique one, I suggest making it the same as the activator id.
+- ids: (optional) table of strings. A list of object ids that will be registered as this activator type
+- patterns: (optional) table of strings. A list of patterns matched against object ids. This has a performance impact so it is recommended you use full ids instead of patterns.
+
+#### Usage
+```lua
+    ashfall.registerActivatorType({
+        id = "myCustomActivator",
+        name = "My Custom Activator",
+        type = "myCustomActivator",
+        ids = {
+            "my_activator_id_01",
+            "my_activator_id_02",
+        },
+        patterns = {
+            "mymod_",
+        }
+    })
+```
 
 ### Register Activators
 
