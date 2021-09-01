@@ -49,9 +49,9 @@ The Griller Module allows a station to grill food. A griller can come with a gri
 When food is placed near a griller, the bounding box of the ingredient is 
 
 Required Nodes: 
-- `SWITCH_GRILL` switch node, used to place the grill
-Extra String Data:
-- `includesGrill`/`requiresGrill` - determines whether a grill needs to be separately attached.
+- `INSTALLED_GRILL` if grill comes pre-attached
+or
+- `ATTACH_GRILL` node for attaching a grill item
 
 # Bug Fixes
 This section is for known bugs that still need fixing.
