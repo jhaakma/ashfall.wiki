@@ -50,6 +50,9 @@ Grills can be attached to campfires to allow you to cook meat, vegetables and mu
 
 You can use a metal bucket as a cooking pot to boil water. Adding an iron ladle allows you to cook stew. Both are vanilla items, but have also been added to the stock of merchants who sell camping gear. 
 
+### Bellows
+When attached to a campfire, bellows increase fuel consumption and heat production. Good for cooking food or warming up quickly without having to add a lot of firewood. 
+
 ## Trinkets
 
 | Trinket | Description |
