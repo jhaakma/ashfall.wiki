@@ -5,14 +5,6 @@ This section is for larger new features planned for Ashfall.
 
 ## BushCrafting
 See [[ BushCrafting ]]
-
-## Bellows
-- Bellows now sold by camping merchants.
-- Add them to campfires like any other attachment.
-- When you activate the bellows (no menu necessary), fuel consumption and heat production increases for a short time.
-- You can use bellows multiple times, with diminishing returns. 
-- Reduce the degree to which overall fuel level affects heat.
-- Becomes useful if you want a lot of heat (for cooking or drying off) for a short amount of time without using too much fuel.
  
 ## The Mage Update
 
