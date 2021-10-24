@@ -12,6 +12,26 @@ The options available in the menu when you activate your campfire depend on what
 
 <img src="https://i.imgur.com/ZAGSV6J.png" height="350"/>
 
+## Menu-less Campfire Interactions
+Most actions you can take at a campfire have a menu-less option. This usually involves dragging an item from your inventory onto a part of the campfire, or by pressing Shift+Activate.
+
+### Lighting Fire
+Light a fire by placing a flint and steel or torch/lamp onto an unlit campfire. Using a light will use up some of its duration. 
+
+Alternatively you can light a fire by casting a fire spell, scroll or enchantment.
+
+### Extinguishing Fire
+You can extinguish your campfire by dropping a water container onto the lit fire. This will use up some of the water in the container. 
+
+## Utensils
+
+Attach a utensil by placing it from your inventory. For grills/bellows etc, place it on the campfire itself. For kettles and cooking pots, drop it directly onto the supports. 
+
+Shift+Activate a utensil to remove it from the campfire. 
+
+## Brewing/Stewing
+To add ingredients to a stew, place the ingredients directly into the pot. Likewise with brewing tea. 
+
 ## Passing Time
 You can pass the time by sitting on a cushion or laying down on a bedroll. Time will speed up until you press any key to cancel. These count as "waiting" and "resting", respectively, and you will recover health/magicka/fatigue at the same rate. 
 
