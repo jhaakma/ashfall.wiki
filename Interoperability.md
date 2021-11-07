@@ -17,6 +17,7 @@ To begin, start with [[ Creating an Interop File | Interoperability#creating-an-
 - [[ Climates | Interoperability#register-region-climates ]]
 - [[ Tree Branhces | Interoperability#register-tree-branches ]]
 - [[ Skill APIs | Interoperability#skill-apis ]]
+- [[ Overrides ]]
 
 
 ## Quick Reference:
@@ -110,6 +111,18 @@ if ashfall then
 
     ashfall.progressSurvivalSkill(20)
 
+
+    --Overrides
+    ashfall.registerOverrides{
+        ingred_crab_meat_01 = {
+            weight = 0.5,
+            value = 15,
+        },
+        ingred_hound_meat_01 = {
+            weight = 2,
+            value = 20,
+        }
+    }
 end
 ```
 
@@ -391,3 +404,22 @@ if ashfall then
     end
 end
 ```
+
+### Overrides
+
+Override the weight and/or value of an item. Useful for balancing values of items that have additional functionality in Ashfall, such as food and water containers. 
+
+### Example
+```lua
+    ashfall.registerOverrides{
+        ingred_crab_meat_01 = {
+            weight = 0.5,
+            value = 15,
+        },
+        ingred_hound_meat_01 = {
+            weight = 2,
+            value = 20,
+        }
+    }
+```
+
