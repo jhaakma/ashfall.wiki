@@ -7,6 +7,7 @@ To begin, start with [[ Creating an Interop File | Interoperability#creating-an-
 
 ## APIs
 
+- [[ Conditions | Interoperability#conditions ]]
 - [[ Activator Type | Interoperability#register-activator-type ]]
 - [[ Activators | Interoperability#register-activators ]]
 - [[ Water Source | Interoperability#register-water-source ]]
@@ -154,6 +155,21 @@ if ashfall then
 
 end
 ```
+
+## Condition APIs
+
+| Function | Description |
+| -------- | ----------- |
+| getHunger | Returns the player's current hunger value, ranging from 0 (satiated) to 100 (starving) |
+| setHunger | Set the player's hunger to the passed value, e.g. setHunger(50) |
+| getThirst | Returns the player's current thirst value, ranging from 0 (hydrated) to 100 (dehydrated) |
+| setThirst | Set the player's thirst to the passed value, e.g. setThirst(50) |
+| getTiredness | Returns the player's current tiredness value, ranging from 0 (well rested) to 100 (exhausted) |
+| setTiredness | Set the player's tiredness to the passed value, e.g. setTiredness(50) |
+| getTemp | Returns the player's current temperature value, ranging from -100 (freezing) to 100 (scorching) |
+| setTemp | Set the player's temperature to the passed value, e.g. setTemp(50) |
+| getWetness | Returns the player's current hunger value, ranging from 0 (dry) to 100 (soaked) |
+| setWetness | Set the player's wetness to the passed value, e.g. setWetness(50) |
 
 ## Object Registration APIs
 Use the following APIs to add Ashfall compatibility to your modded objects. 
