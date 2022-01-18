@@ -7,7 +7,7 @@ To begin, start with [[ Creating an Interop File | Interoperability#creating-an-
 
 ## APIs
 
-- [[ Conditions | Interoperability#conditions ]]
+- [[ Conditions | Interoperability#condition-apis ]]
 - [[ Activator Type | Interoperability#register-activator-type ]]
 - [[ Activators | Interoperability#register-activators ]]
 - [[ Water Source | Interoperability#register-water-source ]]
