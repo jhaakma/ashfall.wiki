@@ -217,7 +217,7 @@ Pass the function a table of key/value pairs. Keys must be ids of **activator** 
 | `water` | Alias of `waterDirty` | Water (Dirty)
 | `well` | Provides clean water when activated. | Well |
 | `basin` | Provides clean water when activated. | Basin |
-| `tree`| Harvest wood by chopping with an axe. | Tree |
+| `tree`| Harvest wood and resin by chopping with an axe. | Tree |
 | `wood` | Harvest wood by chopping with an axe. | Wood |
 
 #### Usage
