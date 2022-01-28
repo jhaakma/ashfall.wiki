@@ -158,6 +158,8 @@ end
 
 ## Condition APIs
 
+These APIs expose the various condition values of the player, such as hunger and tiredness. 
+
 | Function | Description |
 | -------- | ----------- |
 | getHunger | Returns the player's current hunger value, ranging from 0 (satiated) to 100 (starving) |
