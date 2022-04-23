@@ -1,7 +1,7 @@
 The Bushcrafting mechanic allows you to have the full Ashfall survival experience without ever having to set foot in town. Start by collecting wood and flint from the ground, then make tools to allow you to harvest them from trees and rock more efficiently. In the beginning you'll be living it rough sleeping in straw beds and protecting yourself from the elements with flimsy lean-tos, but as your Bushcrafting skill improves, you'll be able to make tents, beds, backpacks and more.
 
 ## Activating the Menu
-To open bushcrafting menu: Equip a valid material (drag to the paper doll). Crafting materials have "Bushcrafting Material" in their tooltip.
+To open bushcrafting menu: Equip a valid material (drag to the paper doll). Crafting materials have `Bushcrafting Material` in their tooltip.
 
 ## Wood
 Firewood is used for many crafting recipes. Branches spawn near trees and can be collected as firewood. Once you've crafted an axe, you can then chop trees directly to gather wood more effectively.
