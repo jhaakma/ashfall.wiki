@@ -14,6 +14,7 @@
   - [[Cooking]]
   - [[Needs]]
   - [[Disease | Disease Mechanics]]
+- [[ Bushcrafting ]]
 - [[Other Features]]
   - [[ Ground Orientation | Other Features#ground-orientation-and-verticalisation ]]
   - [[ Vanilla Campfire Replacement | Other Features#vanilla-campfire-replacement ]]
