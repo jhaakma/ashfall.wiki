@@ -20,6 +20,9 @@ Flint is an important material for creating tools such as knifes, axes and picka
 ### Plant Fibre
 Plant Fibre is harvested from Vegetation, which includes both static plants such as grass and help, and plants that provide ingredients such as Kresh weed and Saltrice. To harvest plant fibre, equip a knife or other short blade and swing at a piece of vegetation with a chopping or slashing attack. Keep slashing until you get a successful harvest message. Use full swings to harvest the most efficiently. 
 
+### Leather
+Leather is used for items such as waterskins, packpacks and tents. It is obtained by crafting a Tanning Rack and using it to convert annimal hides into leather. 
+
 ## Flint Tools/Weapons
 Flint tools are unique in that once they break, you can equip them again to get the option to destroy them and recover some of the materials used in crafting them. 
 
