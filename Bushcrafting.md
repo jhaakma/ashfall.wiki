@@ -25,6 +25,17 @@ Plant fibre is not often used as-is, but can be crafted into more useful materia
 ### Leather
 Leather is used for items such as waterskins, packpacks and tents. It is obtained by crafting a Tanning Rack and using it to convert annimal hides into leather. 
 
+### Rope
+Rope is used for tying together other materials. It is crafted from plant fibre.
+
+### Fabric
+Fabric is used for various recipes and can be crafted from plant fibre. 
+
+### Straw
+Straw is used for making beds, pillows and lean-tos. It can be crafted from plant fibre. 
+
+
+
 ## Flint Tools/Weapons
 Flint tools are unique in that once they break, you can equip them again to get the option to destroy them and recover some of the materials used in crafting them. 
 
@@ -42,15 +53,6 @@ A spear is a makeshift weapon which is useful for hunting game. Requires `2 x wo
 
 ### Flint Arrow
 A flint arrow can be crafted with  `1 x wood`, `2 x racer plume` and `1 x flint`.
-
-### Rope
-Rope is used for tying together other materials. It is crafted from plant fibre.
-
-### Fabric
-Fabric is used for various recipes and can be crafted from plant fibre. 
-
-### Straw
-Straw is used for making beds, pillows and lean-tos. It can be crafted from plant fibre. 
 
 ### Full List of Bushcrafting Recipes (as of v3.0.0)
 - `Archery Target` - A target for practicing your marksman skills
