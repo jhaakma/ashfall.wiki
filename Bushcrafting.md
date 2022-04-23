@@ -1,73 +1,67 @@
-### (These mechanics are currently in development. This page will be updated frequently as development continues)
+The Bushcrafting mechanic allows you to have the full Ashfall survival experience without ever having to set foot in town. Start by collecting wood and flint from the ground, then make tools to allow you to harvest them from trees and rock more efficiently. In the beginning you'll be living it rough sleeping in straw beds and protecting yourself from the elements with flimsy lean-tos, but as your Bushcrafting skill improves, you'll be able to make tents, beds, backpacks and more.
 
-Bushcrafting allows you to craft makeshift versions of camping gear using materials gathered from the wilderness.
+## Activating the Menu
+To open bushcrafting menu: Equip a valid material (drag to the paper doll). Crafting materials have "Bushcrafting Material" in their tooltip.
 
-To open bushcrafting menu: Equip a valid material (drag to the paper doll).
+## Wood
+Firewood is used for many crafting recipes. Branches spawn near trees and can be collected as firewood. Once you've crafted an axe, you can then chop trees directly to gather wood more effectively.
 
-Crafting materials have "craftable" tooltip, so player knows what items can initiate a crafting menu. 
+## Flint
+Flint is an important material for creating tools such as knifes, axes and pickaxes out in the wild. Flint can be mined from stone with a pickaxe, or picked up from the ground. Flint spawns rarely near rocks on the ground, or much more commonly in lakes and rivers, especially where seaweed like kelp can be found. 
 
-Each material type can have multiple ingredients that count towards that material. This allows for more generic recipes, as well as improving compatibility with other crafting mods. For example, a mod that adds a new kind of wood item could add it to the Wood materials list, so you could use firewood or other wood to craft torches etc.
+### Flint Tools
+Flint tools are unique in that once they break, you can equip them again to get the option to destroy them and recover some of the materials used in crafting them. 
 
-### Crafting Materials
-| Material | Ingredients | Description |
-| -------- | ----------- | ----------- |
-| Flint | ashfall_flint | Flint spawns naturally around rock formations and can be picked up from the ground. |
-| Wood | ashfall_firewood | Firewood can be picked up off the ground around trees, or harvested from trees using an axe. |
-| Fibre | ashfall_plant_fibre | Plant Fibres can be harvested from vegetation (static plant meshes) using an axe. |
-| Leather | ingred_guar_hide_01<br>ingred_alit_hide_01<br>ingred_kagouti_hide_01 | Animal hides/leather can be looted from creatures, or harvested from corpses with a skinning knife. |
-| Chitin | ashfall_chitin | Chitin can be harvested from arthropod corpses with a skinning knife. |
-| Resin | ingred_resin_01<br>ingred_shalk_resin_01 | Resin can be looted from Shalks, or harvested from trees by creating a resin tap using an axe. |
+## Charcoal
+When destroying a campfire, you now recover charcoal based on how long the fire has been burning. This is currently used to craft the Water Filter, but other uses are planned.
+
+### Bushcrafting Recipes (as of v3.0.0)
+- `Archery Target` - A target for practicing your marksman skills
+- `Backpack (Nordic)` - A small backpack made with fur which provides a moderate amount of warmth
+- `Backpack (Survivalist)` - A backpack made from crude materials provides additional carrying capacity
+- `Backpack (Traveller)` - A large backpack with a shade which provides protection from the heat of the sun
+- `Bed (Covered)` - A covered bedroll which provides protection from the elements while sleeping
+- `Bed (Fur)` - A sturdy bed covered in warm furs
+- `Bed (Hammock)` - A hammock for sleeping out in the rough
+- `Cloak (Fabric)` - A cloak made up of a patchwork of thin fabric. Doesn't offer much warmth but it's easy to make
+- `Cloak (Fur)` - A cloak made made with fur provides a moderate amount of warmth
+- `Fabric` - A piece of fabric that can be used in more advanced crafting recipes
+- `Fabric Mat` - A simple mat made of handwoven fabric, useful for lining the floor of your tent
+- `Flint Arrow` - A simple arrow with a flint head
+- `Flint Knife` - A simple dagger made of flint. Useful for skinning animals and harvesting plant fibres
+- `Flint Pickaxe` - A pickaxe made with flint. Can be used to harvest stone
+- `Flint Spear` - A wooden spear with a flint tip. Useful for hunting game
+- `Flint Woodaxe` - A woodaxe made with flint. Can be used to harvest firewood
+- `Large Torch` - A large torch for lighting up your campsite
+- `Lean-To` - A simple lean-to provides a bit of shelter from the elements
+- `Leather` - A piece of leather made from tanning animal hide
+- `Leather Tent` - A heavy tent stitched together from various animal hides
+- `Pillow` - A fabric cushion stuffed with straw that allows you sit and pass the time
+- `Practice Dummy` - A practice dummy for training your melee skills
+- `Rope` - A rope spun from plant fibres that can be used in more advanced crafting recipes
+- `Sack` - A partable sack that can be placed on the ground and used to store items
+- `Small Torch` - A rudimentary torch made by applying resin to a piece of wood
+- `Straw` - A bundle of straw that can be used in more advanced crafting recipes
+- `Straw Bed` - A simple straw bed. Not very comfortable but it beats sleeping on the ground
+- `Straw Hat` - A straw hat which protects the wearer from the sun
+- `Table (Long)` - A long, crudely made wooden table
+- `Table (Tall)` - A tall, crudely made wooden table
+- `Tanning Rack` - A rack for tanning hides to create leather
+- `Tent Cover (Ashlander)` - A tent cover made of leather that provides additional protection from the elements when attached to a tent
+- `Tent Cover (Thatch)` - A tent cover made of leather and thatch that provides additional protection from the elements when attached to a tent
+- `Water Filter` - A water filter that uses plant fibre and coal to purify dirty water
+- `Waterskin` - A waterskin made of sewn animal hide, made waterproof with a resin coating
+- `Wooden Bow` - A simple bow made of wood
+- `Wooden Bowl` - A handcarved wooden bowl. Can be used to store water or stew
+- `Wooden Chest` - A large wooden chest that can be placed on the ground and used as storage
+- `Wooden Cup` - A handcarved wooden cup. Can be used to store water or tea
+- `Wooden fork` - A handcarved wooden fork
+- `Wooden knife` - A handcarved wooden knife
+- `Wooden ladle` - A handcarved wooden ladle. Can be added to cooking pots to make stews
+- `Wooden plate` - A handcarved wooden plate
+- `Wooden spoon` - A handcarved wooden spoon
 
 
-### Craftable Items
-| Item | Required Materials | Description |
-| ---- | ------------------ | ----------- |
-| Rope | 2x Fibre | Rope is used for crafting other items. |
-| Firestarter | 2x Flint | A firestarter is needed to light campfires. |
-| Skinning Knife | 1x Flint<br>1x Wood | This flint knife can be used to harvest chitin or hides from creature corpses. |
-| Crude Axe | 2x Flint<br>1x Wood | This flint woodaxe can be used to harvest firewood or tap resin from trees, or harvest plant fibres from vegetation. |
-| Resin Torch | 1x Wood<br>1x Resin | A simple torch made by applying resin to a piece of wood. Doesn't last long but is useful in a pinch. |
-| Waterskin | 1x Leather<br>1x Resin | A waterskin made of sewn animal hide, made waterproof with a resin coating. |
-| Small Sack| 4x Leather | A small sack that can be placed down and used for storage. |
-| Rucksack | 5x Leather<br>4x Rope | A rudimentary backpack made of rope and leather. |
-| Machete | 1x Wood<br>2x Chitin<br>2x Resin | The machete can be used as both a skinning knife and a woodaxe. |
-| Straw Hat | 4x Fibre | This straw hat offers modest protection from the sun and rain. |
-| Straw Bed | 10x Fibre | The Straw Bed is a single-use item: once crafted it must be placed down immediately and can not be picked up again. |
-| Makeshift Tent | 3x Wood<br>4x Leather<br>2x Rope | A simple tent made of animal hides that offers protection from the elements. |
-| Resin Collector | ? | A container that can be tied to a resin tap to increase how much resin it can store. |
-| Chitin Cooking Pot | 4x Chitin<br>2x Resin | A cooking pot made from chitin, good for boiling water and cooking stews. |
 
-### Resin Tapping
-By shift+activating a tree while holding an axe, you are given the option to "tap" the tree for resin. 
 
-This adds a visible "tap", which slowly builds up with resin that can then be harvested.
 
-While a tree is being tapped for resin, it can not be used to harvest firewood.
-
-The resin tap itself can only hold 1xResin, but you can attach a Resin Collector to it which can store a lot more. 
-
-![](https://img3.stockfresh.com/files/l/lianem/m/55/4027605_stock-photo-pine-forest-resin-extraction.jpg)
-
-### Chitin Harvesting
-
-By attacking a corpse with a skinning knife, you can harvest either hides or chitin, depending on the creature.
-
-Creatures that can be harvested for chitin:
-* Scrib
-* Kwama Worker/Warrior/Queen
-* Shalk
-* Nix Hound
-
-### Starting from Scratch
-
-#### Step 1: Craft a Flint Axe and Skinning Knife
-Flint tools have very low durability, but can be crafted from nothing but a piece of wood and flint, both of which can be found lying on the ground. 
-
-#### Step 2: Harvest Wood, Fibre, Resin, Chitin and Hides
-
-Kill creatures and attack their corpses with your skinning knife to harvest hides and chitin. Use your axe on a tree to create a Resin Tap or to harvest firewood, or use your axe on vegetation to harvest plant fibres. 
-
-#### Step 3: Craft advanced items
-The above materials are enough to craft most Bushcrafting items.
-
-With chitin and resin, you can upgrade your tools to a chitin machete, which acts as both an axe and a skinning knife. 
