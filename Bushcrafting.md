@@ -20,6 +20,8 @@ Flint is an important material for creating tools such as knifes, axes and picka
 ### Plant Fibre
 Plant Fibre is harvested from Vegetation, which includes both static plants such as grass and help, and plants that provide ingredients such as Kresh weed and Saltrice. To harvest plant fibre, equip a knife or other short blade and swing at a piece of vegetation with a chopping or slashing attack. Keep slashing until you get a successful harvest message. Use full swings to harvest the most efficiently. 
 
+Plant fibre is not often used as-is, but can be crafted into more useful materials such as fabric, straw and rope. 
+
 ### Leather
 Leather is used for items such as waterskins, packpacks and tents. It is obtained by crafting a Tanning Rack and using it to convert annimal hides into leather. 
 
@@ -40,6 +42,15 @@ A spear is a makeshift weapon which is useful for hunting game. Requires `2 x wo
 
 ### Flint Arrow
 A flint arrow can be crafted with  `1 x wood`, `2 x racer plume` and `1 x flint`.
+
+### Rope
+Rope is used for tying together other materials. It is crafted from plant fibre.
+
+### Fabric
+Fabric is used for various recipes and can be crafted from plant fibre. 
+
+### Straw
+Straw is used for making beds, pillows and lean-tos. It can be crafted from plant fibre. 
 
 ### Full List of Bushcrafting Recipes (as of v3.0.0)
 - `Archery Target` - A target for practicing your marksman skills
