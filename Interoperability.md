@@ -405,7 +405,7 @@ Progresses the player's Survival skill, causing a level up if progress reaches 1
 ashfall.progressSurvivalSkill(50)
 ```
 
-### Example
+#### Example
 
 In this example, we have some action whose chance of success depends on the Survival skill, and when performed successfully, progresses the skill by 10 points:
 
@@ -427,7 +427,7 @@ end
 
 Override the weight and/or value of an item. Useful for balancing values of items that have additional functionality in Ashfall, such as food and water containers. 
 
-### Example
+#### Example
 ```lua
     ashfall.registerOverrides{
         ingred_crab_meat_01 = {
