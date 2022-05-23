@@ -18,7 +18,7 @@ To begin, start with [[ Creating an Interop File | Interoperability#creating-an-
 - [[ Climates | Interoperability#register-region-climates ]]
 - [[ Tree Branhces | Interoperability#register-tree-branches ]]
 - [[ Skill APIs | Interoperability#skill-apis ]]
-- [[ Overrides ]]
+- [[ Overrides | Interoperability#overrides ]]
 
 
 ## Quick Reference:
