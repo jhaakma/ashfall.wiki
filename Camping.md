@@ -22,7 +22,7 @@ The [Ashfall Nexus downloads page](https://www.nexusmods.com/morrowind/mods/4905
 These meshes are based on those from the Morrowind Optimization Patch, and cover the vanilla game and expansions. Tree replacer mods that override these will have the generic animation applied, at least until compatibility patches are made. 
 
 # Campfires
-Campfires are the heart and soul of Ashfall. To build a campfire, chop at a tree with an axe to harvest firewood, then place the wood on the ground in the wilderness (anywhere that it is not illegal to rest) and activate. Use an additional 3 firewood to build suppports, which are used to attach cooking utensils. 
+Campfires are the heart and soul of Ashfall. To build a campfire, chop at a tree with an axe to harvest firewood, then place the wood on the ground in the wilderness (anywhere that it is not illegal to rest) and activate. Use an additional 3 firewood to build suppports, which are used to attach cooking utensils, or a wooden grill, used to cook meat and vegetables. Wooden grills are not very effective and food will burn easily however, so make sure to purchase an iron or steel grill from a merchant when you have the chance. 
 
 A Campfire provides light and heat based on how much fuel is added to it. Fuel burns over time, faster in rain (unless the campfire is under shelter), and eventually goes out.
 
