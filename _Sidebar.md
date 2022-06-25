@@ -5,6 +5,7 @@
 - [[Installation]]
 - [[How to Play]]
 - [[Camping]]
+  - [[Wood Harvesting | Camping#wood-harvesting]]
   - [[Campfires | Camping#campfires ]]
   - [[Passing Time | Camping#passing-time]]
   - [[Camping Gear | Camping#camping-gear ]]
