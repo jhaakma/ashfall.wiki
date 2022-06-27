@@ -12,11 +12,11 @@ A more reliable way to harvest firewood is by chopping trees, logs and tree stum
 
 - Wood axes are more effective than war axes
 - Two handed axes are more effective than one handed axes
-- Harvest too much firewood, and the tree will topple over. 
+- Harvest too much firewood, and the tree will topple over (can be disabled in MCM). 
 - Toppled trees respawn as soon as you get far enough away for Distant Land to kick in (as distant land statics can not be modified in game)
 - Remember to use **full swings** when chopping firewood! Full swings harvest firewood much faster than quick ones. 
 
-### Ashfall Trees Pluginless replacer
+### Animated Tree Felling
 The [Ashfall Nexus downloads page](https://www.nexusmods.com/morrowind/mods/49057?tab=files) includes an optional pluginless tree replacer which allows for the full tree felling animation. These meshes are not required for the mechanic, but without them the felling animation will be more generic.
 
 These meshes are based on those from the Morrowind Optimization Patch, and cover the vanilla game and expansions. 
