@@ -5,6 +5,7 @@
 - [MGE XE](https://www.nexusmods.com/morrowind/mods/41102) version 0.11.6 or greater
 - The latest MWSE (comes with MGE XE, run the MWSE-update.exe to update it)
 - [Skills Module](https://www.nexusmods.com/morrowind/mods/46034)
+- [The Crafting Framework](https://www.nexusmods.com/morrowind/mods/51009)
 
 ## Instructions:
 1. Download Ashfall [here](https://www.nexusmods.com/morrowind/mods/49057?tab=files).
