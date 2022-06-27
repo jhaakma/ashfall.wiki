@@ -1,5 +1,11 @@
 This section goes over specific mods which are specifically compatible or incompatible with Ashfall.
 
+## Tree Felling Compatible Tree Replacer Mods
+
+The following mods which replace tree meshes are compatible with the tree-felling animations:
+
+- [Parasol Particles by Melchior Darhk](https://www.nexusmods.com/morrowind/mods/47755)
+
 ## Land Expansion and Overhaul Mods ( Morrowind Rebirth / Tamriel Rebuilt / SHotN etc)
 
 Ashfall is compatible with all major land expansion mods. All campfires are replaced dynamically, all regions are assigned correct climates, all new food items can be cooked/eaten etc. You may find fewer places to purchase survival gear outside of Vvardenfell, but more merchants from these expansions will start selling survival gear over time. 
