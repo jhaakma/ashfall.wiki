@@ -5,23 +5,26 @@ If you search the ground near trees, you will occasionally find a branch that yo
 
 <img src="https://i.imgur.com/yLn6nWt.png" height="200"/><img src="https://i.imgur.com/Jk4HXyj.png" height="200" />
 
-## Tree Felling
-<img src="https://i.imgur.com/uJ09kPG.png" height="400"/>
+## Harvesting from Trees
 
-A more reliable way to harvest firewood is by chopping trees, logs and tree stumps with an axe. 
+A more reliable way to harvest firewood is by chopping trees, logs and tree stumps with an axe. Simply equip an axe, walk up to a tree, and swing at it (chop or slash attack) until you harvest firewood.
 
 - Wood axes are more effective than war axes
 - Two handed axes are more effective than one handed axes
-- Harvest too much firewood, and the tree will topple over (can be disabled in MCM). 
-- Toppled trees respawn as soon as you get far enough away for Distant Land to kick in (as distant land statics can not be modified in game)
-- Remember to use **full swings** when chopping firewood! Full swings harvest firewood much faster than quick ones. 
+- Full swings harvest firewood much faster than quick ones
 
 ### Animated Tree Felling
+
+Harvest too much firewood, and the tree will topple over. Toppled trees respawn as soon as you get far enough away for distant land statics to kick in (this is a limitation of the mechanic as distant land statics can not be modified in game). Tree felling can be disabled in the MCM. 
+
 The [Ashfall Nexus downloads page](https://www.nexusmods.com/morrowind/mods/49057?tab=files) includes an optional pluginless tree replacer which allows for the full tree felling animation. These meshes are not required for the mechanic, but without them the felling animation will be more generic.
 
 These meshes are based on those from the Morrowind Optimization Patch, and cover the vanilla game and expansions. 
 
 Tree replacer mods that override these will have the generic animation applied, at least until compatibility patches are made. See the [[ Compatibility ]] page to find a list of compatible tree replacer mods. 
+
+
+<img src="https://i.imgur.com/uJ09kPG.png" height="400"/>
 
 # Campfires
 Campfires are the heart and soul of Ashfall. To build a campfire, chop at a tree with an axe to harvest firewood, then place the wood on the ground in the wilderness (anywhere that it is not illegal to rest) and activate. Use an additional 3 firewood to build suppports, which are used to attach cooking utensils, or a wooden grill, used to cook meat and vegetables. Wooden grills are not very effective and food will burn easily however, so make sure to purchase an iron or steel grill from a merchant when you have the chance. 
