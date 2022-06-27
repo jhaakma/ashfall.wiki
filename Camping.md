@@ -19,36 +19,9 @@ A more reliable way to harvest firewood is by chopping trees, logs and tree stum
 ### Ashfall Trees Pluginless replacer
 The [Ashfall Nexus downloads page](https://www.nexusmods.com/morrowind/mods/49057?tab=files) includes an optional pluginless tree replacer which allows for the full tree felling animation. These meshes are not required for the mechanic, but without them the felling animation will be more generic.
 
-These meshes are based on those from the Morrowind Optimization Patch, and cover the vanilla game and expansions. Tree replacer mods that override these will have the generic animation applied, at least until compatibility patches are made. 
+These meshes are based on those from the Morrowind Optimization Patch, and cover the vanilla game and expansions. 
 
-### Tree Felling Compatible Tree Replacer Mods
-
-The following mods which replace tree meshes are compatible with the tree-felling animations:
-
-- [Parasol Particles by Melchior Darhk](https://www.nexusmods.com/morrowind/mods/47755)
-
-### Implementing Tree-Felling Meshes
-
-If you want to convert your tree replacer meshes to have the tree-felling animations, perform the following steps:
-- Cut trunk in half, at a point that is likely to be above ground but not above the player's head
-    - Use Shift+K in blender to enable knife tool to cut through the entire mesh
-- Drop the lower trunk down by roughly the height of the trunk 
-    - Drop it by a specific number along the Z axis, e.g. G->Z->-1 so it's easier to move it back up to the exact original position
-- Fill in each hole with a new face (Alt-click edges, F to fill), then separate
-- Assign an appropriate wood ring texture to the new faces, and UV map 
-    - In UV editor select both faces, press 7 to get birds eye view, then select UV->Project from View (bounds)).
-- Place the lower trunk and lower ring face into a new node and name it ASHFALL_STUMP
-- Create a new node with its origin in the middle of where the lower trunk ring face is currently situated
-    - Select the cursor and click on the middle of the face, then do Shift+A->Empty->Plain Axes
-- Name this node ASHFALL_TREEFALL
-- Move everything that isn't in ASHFALL_STUMP into the new ASHFALL_TREEFALL node
-- Move ASHFALL_STUMP back to its original position
-
-**Notes:**
-- If you are using LOD nodes, only perform these steps for the closest node, but make sure the other nodes don't kick in until at least 9000 units. 
-- Test how the ASHFALL_TREEFALL node looks by rotating it along the X or Y axis and adjust the origin height as needed. It should glide off the bottom trunk without too much clipping. 
-
-
+Tree replacer mods that override these will have the generic animation applied, at least until compatibility patches are made. See the [[ Compatibility ]] page to find a list of compatible tree replacer mods. 
 
 # Campfires
 Campfires are the heart and soul of Ashfall. To build a campfire, chop at a tree with an axe to harvest firewood, then place the wood on the ground in the wilderness (anywhere that it is not illegal to rest) and activate. Use an additional 3 firewood to build suppports, which are used to attach cooking utensils, or a wooden grill, used to cook meat and vegetables. Wooden grills are not very effective and food will burn easily however, so make sure to purchase an iron or steel grill from a merchant when you have the chance. 
