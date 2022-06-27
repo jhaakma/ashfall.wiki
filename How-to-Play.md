@@ -6,6 +6,7 @@ Many traders around Vvardenfell sell camping gear. If you are using an alternate
 
 At the very least, you will want an axe for harvesting wood, a bedroll to sleep in, something to boil water in (i.e a kettle or cooking pot), and something to cook with (a cooking pot or grill). If you are planning on heading into very cold or wet areas, you may need a tent. And if you find yourself over-encumbered with all this camping equipment, you can purchase a backpack. 
 
+Alternatively, you can start crafting camping gear using the [[Bushcrafting]] skill.
 ## 2. Harvest Firewood
 
 You can harvest firewood using any axe, although the wood axe is more effective than war axes, and will not get damaged from chopping wood as quickly.
