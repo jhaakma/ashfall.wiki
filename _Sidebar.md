@@ -26,6 +26,7 @@
   - [[ Patina Effect | Other-Features#patina-effect ]]
 - [[Troubleshooting]]
 - [[ Interoperability ]]
+- [[ Ashfall Compatible Meshes ]]
 - [[ Recommended Mods ]]
 - [[ Compatibility ]]
 - [[Gallery]]
