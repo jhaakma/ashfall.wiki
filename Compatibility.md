@@ -4,7 +4,10 @@ This section goes over specific mods which are specifically compatible or incomp
 
 The following mods which replace tree meshes are compatible with the tree-felling animations:
 
-- [Parasol Particles by Melchior Darhk](https://www.nexusmods.com/morrowind/mods/47755)
+- [Parasol Particles](https://www.nexusmods.com/morrowind/mods/47755)
+- [Graht Morrowind Swamp Trees](https://www.nexusmods.com/morrowind/mods/49771)
+- [Vanilla-friendly West Gash Tree Replacer](https://www.nexusmods.com/morrowind/mods/44173)
+- [Melchior's Excellent Grazelands Acacia](https://www.nexusmods.com/morrowind/mods/51058)
 
 ## Land Expansion and Overhaul Mods ( Morrowind Rebirth / Tamriel Rebuilt / SHotN etc)
 
