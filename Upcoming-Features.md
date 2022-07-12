@@ -4,8 +4,12 @@ Welcome to my secret page where I keep track of new features I'm planning to add
 This section is for larger new features planned for Ashfall.
 
 ## BushCrafting
-See [[ BushCrafting ]]
- 
+**Implemented**. See [[ BushCrafting ]]
+
+## Pottery
+
+Harvest clay from the ground, mould it into pottery shapes, then glaze on a campfire or kiln.
+
 ## The Mage Update
 
 Add a bunch of new spells that can be used in place of regular survival methods. 
@@ -42,16 +46,7 @@ Purely cosmetic (unless I can think of a use for them), attach a banner to the b
 
 Split campfire mechanics into compositional modules that are automatically applied to meshes based on the existence of switch nodes and extraStringData
 
-### Current Modules:
-#### Griller
-The Griller Module allows a station to grill food. A griller can come with a grill already attached, or require an `ashfall_grill` be attached to it through the menu.
-
-When food is placed near a griller, the bounding box of the ingredient is 
-
-Required Nodes: 
-- `INSTALLED_GRILL` if grill comes pre-attached
-or
-- `ATTACH_GRILL` node for attaching a grill item
+**Implemented**
 
 # Bug Fixes
 This section is for known bugs that still need fixing.
