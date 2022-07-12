@@ -20,7 +20,7 @@ Place clay on the ground, drop water on top to moisten, then activate to open ha
 
 Craft a pottery wheel, drop clay and water on it, then activate to open spin-wheel crafting menu. Used for more advanced pottery recipes.
 
-## Glaze
+### Glaze
 
 As an optional decorative option, you can drop certain items on top of a mould, such as ash salts, to create a glaze. This will add a decal texture over top of the clay texture to give your pottery a unique appearance. 
 
