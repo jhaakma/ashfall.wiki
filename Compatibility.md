@@ -1,11 +1,11 @@
 This section goes over specific mods which are specifically compatible or incompatible with Ashfall.
 
-## Tree Felling Compatible Tree Replacer Mods
+## Tree Replacers
 
-The following mods which replace tree meshes are compatible with the tree-felling animations:
+Ashfall is compatible with all tree replacers. However, only those listed in this section support the custom tree felling animations. Other tree replacers will still work with tree felling mechanics, but the animation will be less dynamic. 
 
 - [Parasol Particles](https://www.nexusmods.com/morrowind/mods/47755)
-- [Graht Morrowind Swamp Trees](https://www.nexusmods.com/morrowind/mods/49771)
+- [Graht Morrowind Swamp Trees](https://www.nexusmods.com/morrowind/mods/49771) (note: the huge trees added by this mod are too big to chop down)
 - [Vanilla-friendly West Gash Tree Replacer](https://www.nexusmods.com/morrowind/mods/44173)
 - [Melchior's Excellent Grazelands Acacia](https://www.nexusmods.com/morrowind/mods/51058)
 
