@@ -90,7 +90,7 @@ A flint arrow can be crafted with  `1 x wood`, `2 x racer plume` and `1 x flint`
 - `Tent Cover (Thatch)` - A tent cover made of leather and thatch that provides additional protection from the elements when attached to a tent
 - `Water Filter` - A water filter that uses plant fibre and coal to purify dirty water
 - `Waterskin` - A waterskin made of sewn animal hide, made waterproof with a resin coating
-- `Wood Stack` - Allows for the storage of large amounts of wood. Dynamic visuals show how much wood is stored.
+- `Wood Stack` - Allows for the storage of large amounts of wood. Dynamic visuals show how much wood is stored
 - `Wooden Bow` - A simple bow made of wood
 - `Wooden Bowl` - A handcarved wooden bowl. Can be used to store water or stew
 - `Wooden Chest` - A large wooden chest that can be placed on the ground and used as storage
