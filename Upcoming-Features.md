@@ -20,6 +20,10 @@ Place clay on the ground, drop water on top to moisten, then activate to open ha
 
 Craft a pottery wheel, drop clay and water on it, then activate to open spin-wheel crafting menu. Used for more advanced pottery recipes.
 
+## Glaze
+
+As an optional decorative option, you can drop certain items on top of a mould, such as ash salts, to create a glaze. This will add a decal texture over top of the clay texture to give your pottery a unique appearance. 
+
 ### Fire
 
 Place a mould on a fire. Fire must be kept very hot for ~10 hours to fully fire the pottery. Bellows can help here. If the fire goes out or gets too weak, or if the pottery gets wet from the rain, the pottery will break. Once fully fired, the mould will become a usable vessel. 
