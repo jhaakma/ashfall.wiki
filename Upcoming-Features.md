@@ -10,6 +10,21 @@ This section is for larger new features planned for Ashfall.
 
 Harvest clay from the ground, mould it into pottery shapes, then glaze on a campfire or kiln.
 
+### Harvest
+
+Craft or purchase a shovel, look at the ground and swing. Use terrain texture detection to see if the ground is a valid dirt texture. Place a dirt mound mesh where you swang and add "clay" item to inventory. 
+
+### Mould
+
+Place clay on the ground, drop water on top to moisten, then activate to open hand-mould crafting menu. Used for rough pottery recipes.
+
+Craft a pottery wheel, drop clay and water on it, then activate to open spin-wheel crafting menu. Used for more advanced pottery recipes.
+
+### Fire
+
+Place a mould on a fire. Fire must be kept very hot for ~10 hours to fully fire the pottery. Bellows can help here. If the fire goes out or gets too weak, or if the pottery gets wet from the rain, the pottery will break. Once fully fired, the mould will become a usable vessel. 
+
+
 ## The Mage Update
 
 Add a bunch of new spells that can be used in place of regular survival methods. 
