@@ -24,7 +24,7 @@ Chopping down tree stumps is a great way to find hidden loot! When felling a stu
 The [Ashfall Nexus downloads page](https://www.nexusmods.com/morrowind/mods/49057?tab=files) includes an optional pluginless tree replacer which allows for the full tree felling animation. These meshes are not required for the mechanic, but without them the felling animation will be more generic. The meshes are based on those from the Morrowind Optimization Patch, and cover the vanilla game and expansions. 
 
 
-Tree replacer mods that override these will have the generic animation applied, at least until compatibility patches are made. See the [[ Compatibility ]] page to find a list of tree replacer mods which support tree felling animations.
+Tree replacer mods that override these will have the generic animation applied, unless they have been specifically configured to be compatible. See the [[ Compatibility ]] page to find a list of tree replacer mods which support tree felling animations.
 
 
 <img src="https://i.imgur.com/uJ09kPG.png" height="400"/>
