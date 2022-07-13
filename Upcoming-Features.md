@@ -28,13 +28,23 @@ As an optional decorative option, you can drop certain items on top of a mould, 
 
 Place a mould on a fire. Fire must be kept very hot for ~10 hours to fully fire the pottery. Bellows can help here. If the fire goes out or gets too weak, or if the pottery gets wet from the rain, the pottery will break. Once fully fired, the mould will become a usable vessel. 
 
+### Items
+- Cup
+- Plate
+- Bowl
+- Flask
+- Jug
+- Teapot
+- Plant pot
+- Cooking pot
 
 ### Assets Required
 
 - Pottery meshes
   - standardise UVs so glaze can be applied to all
   - Rough and wheel-spin versions
-  - Broken clay
+- Ball of clay
+- Broken clay
 - Textures
   - Clay texture (different kinds for different clay source?)
   - Glaze textures (different for each glaze source)
