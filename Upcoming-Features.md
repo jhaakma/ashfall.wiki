@@ -22,7 +22,7 @@ Craft a pottery wheel, drop clay and water on it, then activate to open spin-whe
 
 ### Glaze
 
-As an optional decorative option, you can drop certain items on top of a mould, such as ash salts, to create a glaze. This will add a decal texture over top of the clay texture to give your pottery a unique appearance. 
+You can drop certain items on top of a mould, such as ash salts, to create a glaze. This will add a decal texture over top of the clay texture to give your pottery a unique appearance. For the default appearance, resin can be used as a basic glaze.
 
 ### Fire
 
