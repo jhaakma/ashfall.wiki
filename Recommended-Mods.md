@@ -1,5 +1,9 @@
 These are mods which compliment Ashfall mechanics in some way. All of these mods are ones which I personally use and can vouch for. Many of them also happen to be made by me.
 
+### [[Tea Merchants by JosephMcKean | https://www.nexusmods.com/morrowind/mods/51656 ]]
+
+***"This mod adds ten Tea Merchants in the wilderness across Vvardenfell. Gather ingredients for some of the Tea Merchants and enjoy an exclusive discount."***
+
 ### [[Watch the Skies by Tewlwolow | https://www.nexusmods.com/morrowind/mods/48636]]
 
 ***"A weather overhaul with randomised cloud textures, more dynamic weathers, weather changes in interiors, seasonal weather chances, daytime hours changing with latitude and season, varied rain/snow density, dynamic cloud speeds etc."***
