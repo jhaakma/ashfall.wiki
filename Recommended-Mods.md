@@ -6,12 +6,6 @@ These are mods which compliment Ashfall mechanics in some way. All of these mods
 
 An excellent add-on that adds tea merchants around the world. This mod is very well executed, with a lot of great little details. For example, if you sell an brewable ingredient to a tea merchant, that tea will become available to purchase. 
 
-### [[Watch the Skies by Tewlwolow | https://www.nexusmods.com/morrowind/mods/48636]]
-
-***"A weather overhaul with randomised cloud textures, more dynamic weathers, weather changes in interiors, seasonal weather chances, daytime hours changing with latitude and season, varied rain/snow density, dynamic cloud speeds etc."***
-
-I recommend disabling the weather chance changes and use Seasonal Weather of Vvardenfell instead (listed below). Watch the Skies makes Blight Storms a bit too frequent for my liking. Everything else in this mod is amazing. 
-
 ### [[Taddeus' Foods of Tamriel by Danae | https://www.nexusmods.com/morrowind/mods/49388/ ]]
 
 ***"This mod adds Ashfall compatible Foods from all over Tamriel as well as a few shops and Food Outposts.
@@ -37,6 +31,12 @@ Another RandomPal addition, this mod populates the bandit camps found through th
 With Nighttime Door Locks, arriving in town on a dark and rainy night will have you searching desperately for an inn or tavern to take refuge in. While this is an older mod written in mwscript, I have never had any issues with it. It does not apply to land expansion mods like Tamriel Rebuilt, however. 
 
 For a more modern, Lua-based approach, check out [[NPC's Go Home | https://github.com/celediel/Morrowind-NPCs-Go-Home]] (still in development).
+
+### [[Watch the Skies by Tewlwolow | https://www.nexusmods.com/morrowind/mods/48636]]
+
+***"A weather overhaul with randomised cloud textures, more dynamic weathers, weather changes in interiors, seasonal weather chances, daytime hours changing with latitude and season, varied rain/snow density, dynamic cloud speeds etc."***
+
+I recommend disabling the weather chance changes and use Seasonal Weather of Vvardenfell instead (listed below). Watch the Skies makes Blight Storms a bit too frequent for my liking. Everything else in this mod is amazing. 
 
 ### [[ Realistic Repair by Merlord | https://www.nexusmods.com/morrowind/mods/46673]]
 
