@@ -10,8 +10,8 @@ If you encounter any issues with Ashfall, you can usually find me on the [Morrow
 3. Create a bug report:
     * Find the `MWSE.log` file (located in the Morrowind installation folder).
     * If you are experiencing a crash, also find the `MWSE_MiniDump.dmp` file.
-    * Raise a new [Issue](https://github.com/jhaakma/ashfall/issues) on Github.
-    * Upload the log files by dragging and dropping the files onto the comment window.
-    * Describe the issue you are getting and how to replicate it. 
-    * You can also send the files to me in the #ashfall channel in the [Modding Discord](https://discord.gg/76jCRGN). If you can't upload files to the Discord, ask someone in the server for a "blessing".
+    * Do one of the following:
+      * Raise a new [Issue](https://github.com/jhaakma/ashfall/issues) on Github.
+      * Find me in the #ashfall channel in the [Modding Discord](https://discord.gg/76jCRGN).
+    * Upload the log files and describe the issue you are getting and how to replicate it.
     
