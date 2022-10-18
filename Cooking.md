@@ -19,7 +19,7 @@ Your survival skill determines the time in between fully cooking and burning foo
 ## Stewing
 
 <img src="https://media4.giphy.com/media/8wRyolqJFIV4yqT4Nl/giphy.gif" width="300" align="right"/><br>
-Attach a cooking pot (i.e. a metal bucket) and an iron ladle in order to make stew. Fill the cooking pot with water and add ingredients, then wait for the stew to cook. Stew can be eaten directly from the cooking pot, or transferred to a container to eat later. All misc pot items (clay pots, redware pots etc) can be used to store stew. 
+Attach a cooking pot and a ladle in order to make stew. Fill the cooking pot with water and add ingredients, then wait for the stew to cook. Stew can be eaten directly from the cooking pot, or transferred to a container to eat later. All misc pot items (clay pots, redware pots etc) can be used to store stew. 
 
 Each food type provides a different buff when added to a stew. These buffs can last for many hours, depending on how much stew you have eaten. 
 
