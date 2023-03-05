@@ -34,8 +34,6 @@ Fabric is used for various recipes and can be crafted from plant fibre.
 ### Straw
 Straw is used for making beds, pillows and lean-tos. It can be crafted from plant fibre. 
 
-
-
 ## Flint Tools/Weapons
 Flint tools are unique in that once they break, you can equip them again to get the option to destroy them and recover some of the materials used in crafting them. 
 
@@ -53,55 +51,3 @@ A spear is a makeshift weapon which is useful for hunting game. Requires `2 x wo
 
 ### Flint Arrow
 A flint arrow can be crafted with  `1 x wood`, `2 x racer plume` and `1 x flint`.
-
-### Full List of Bushcrafting Recipes (as of v3.0.0)
-- `Archery Target` - A target for practicing your marksman skills
-- `Backpack (Nordic)` - A small backpack made with fur which provides a moderate amount of warmth
-- `Backpack (Survivalist)` - A backpack made from crude materials provides additional carrying capacity
-- `Backpack (Traveller)` - A large backpack with a shade which provides protection from the heat of the sun
-- `Bed (Covered)` - A covered bedroll which provides protection from the elements while sleeping
-- `Bed (Fur)` - A sturdy bed covered in warm furs
-- `Bed (Hammock)` - A hammock for sleeping out in the rough
-- `Cloak (Fabric)` - A cloak made up of a patchwork of thin fabric. Doesn't offer much warmth but it's easy to make
-- `Cloak (Fur)` - A cloak made made with fur provides a moderate amount of warmth
-- `Fabric` - A piece of fabric that can be used in more advanced crafting recipes
-- `Fabric Mat` - A simple mat made of handwoven fabric, useful for lining the floor of your tent
-- `Flint Arrow` - A simple arrow with a flint head
-- `Flint Knife` - A simple dagger made of flint. Useful for skinning animals and harvesting plant fibres
-- `Flint Pickaxe` - A pickaxe made with flint. Can be used to harvest stone
-- `Flint Spear` - A wooden spear with a flint tip. Useful for hunting game
-- `Flint Woodaxe` - A woodaxe made with flint. Can be used to harvest firewood
-- `Large Torch` - A large torch for lighting up your campsite
-- `Lean-To` - A simple lean-to provides a bit of shelter from the elements
-- `Leather` - A piece of leather made from tanning animal hide
-- `Leather Tent` - A heavy tent stitched together from various animal hides
-- `Pillow` - A fabric cushion stuffed with straw that allows you sit and pass the time
-- `Practice Dummy` - A practice dummy for training your melee skills
-- `Rope` - A rope spun from plant fibres that can be used in more advanced crafting recipes
-- `Sack` - A partable sack that can be placed on the ground and used to store items
-- `Small Torch` - A rudimentary torch made by applying resin to a piece of wood
-- `Straw` - A bundle of straw that can be used in more advanced crafting recipes
-- `Straw Bed` - A simple straw bed. Not very comfortable but it beats sleeping on the ground
-- `Straw Hat` - A straw hat which protects the wearer from the sun
-- `Table (Long)` - A long, crudely made wooden table
-- `Table (Tall)` - A tall, crudely made wooden table
-- `Tanning Rack` - A rack for tanning hides to create leather
-- `Tent Cover (Ashlander)` - A tent cover made of leather that provides additional protection from the elements when attached to a tent
-- `Tent Cover (Thatch)` - A tent cover made of leather and thatch that provides additional protection from the elements when attached to a tent
-- `Water Filter` - A water filter that uses plant fibre and coal to purify dirty water
-- `Waterskin` - A waterskin made of sewn animal hide, made waterproof with a resin coating
-- `Wood Stack` - Allows for the storage of large amounts of wood. Dynamic visuals show how much wood is stored
-- `Wooden Bow` - A simple bow made of wood
-- `Wooden Bowl` - A handcarved wooden bowl. Can be used to store water or stew
-- `Wooden Chest` - A large wooden chest that can be placed on the ground and used as storage
-- `Wooden Cup` - A handcarved wooden cup. Can be used to store water or tea
-- `Wooden fork` - A handcarved wooden fork
-- `Wooden knife` - A handcarved wooden knife
-- `Wooden ladle` - A handcarved wooden ladle. Can be added to cooking pots to make stews
-- `Wooden plate` - A handcarved wooden plate
-- `Wooden spoon` - A handcarved wooden spoon
-
-
-
-
-
