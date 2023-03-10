@@ -29,6 +29,28 @@ Tree replacer mods that override these will have the generic animation applied, 
 
 <img src="https://i.imgur.com/uJ09kPG.png" height="400"/>
 
+# Other Harvesting Mechanics
+
+## Vegetation
+
+Plant fibre is harvested from vegetation, including both static plants and organic containers. This can be done with any bladed weapon using "chop" or "slash" attack directions, but short blades are the most effective. 
+
+## Animal Skinning
+
+To collect fur, hides and meat for your crafting and cooking, you can skin felled creatures by hacking at the corpse with a short blade. This works in a similar manner to harvesting vegetation or firewood. 
+
+- Works on any creature that drops meat, hides or fur
+- Amount harvested is determined by the creature's size and player's survival skill
+- When fully harvested, the corpse will disappear and any remaining contents in its inventory transfered to you
+
+If you don't have a mod such as Morrowind Crafting, Tamrial Rebuilt, or OAAB Integrations, that adds meat to creature inventories, Ashfall will add its own version of meat to the following creatures:
+
+- Alit
+- Guar
+- Kagouti
+- Slaughterfish
+- Cliff Racer
+
 # Campfires
 Campfires are the heart and soul of Ashfall. To build a campfire, chop at a tree with an axe to harvest firewood, then place the wood on the ground in the wilderness (anywhere that it is not illegal to rest) and activate. Use an additional 3 firewood to build suppports, which are used to attach cooking utensils, or a wooden grill, used to cook meat and vegetables. Wooden grills are not very effective and food will burn easily however, so make sure to purchase an iron or steel grill from a merchant when you have the chance. 
 
