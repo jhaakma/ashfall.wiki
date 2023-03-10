@@ -29,13 +29,13 @@ Tree replacer mods that override these will have the generic animation applied, 
 
 <img src="https://i.imgur.com/uJ09kPG.png" height="400"/>
 
-# Other Harvesting Mechanics
+## Other Harvesting Mechanics
 
-## Vegetation
+### Vegetation
 
 Plant fibre is harvested from vegetation, including both static plants and organic containers. This can be done with any bladed weapon using "chop" or "slash" attack directions, but short blades are the most effective. 
 
-## Animal Skinning
+### Animal Skinning
 
 To collect fur, hides and meat for your crafting and cooking, you can skin felled creatures by hacking at the corpse with a short blade. This works in a similar manner to harvesting vegetation or firewood. 
 
