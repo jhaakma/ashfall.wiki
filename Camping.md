@@ -35,6 +35,10 @@ Tree replacer mods that override these will have the generic animation applied, 
 
 Plant fibre is harvested from vegetation, including both static plants and organic containers. This can be done with any bladed weapon using "chop" or "slash" attack directions, but short blades are the most effective. 
 
+## Rocks
+
+You can gather large amounts of flint by harvesting rocks with a pick axe. 
+
 ### Animal Skinning
 
 To collect fur, hides and meat for your crafting and cooking, you can skin felled creatures by hacking at the corpse with a short blade. This works in a similar manner to harvesting vegetation or firewood. 
