@@ -1,50 +1,50 @@
 These are mods which compliment Ashfall mechanics in some way. All of these mods are ones which I personally use and can vouch for. Many of them also happen to be made by me.
 
-### [[Ultimate Fishing by Merlord | https://www.nexusmods.com/morrowind/mods/52872 ]]
+### [[ Ultimate Fishing by Merlord | https://www.nexusmods.com/morrowind/mods/52872 ]]
 
 ***"Adds a fishing mechanic with over 25 species of fish and dynamic fishing animations."***
 
 Fully integrated into Ashfall, with bushcrafting recipes for lures/fishing poles, and fish you catch can be cooked and eaten.
 
-### [[Joy of Painting by Merlord | https://www.nexusmods.com/morrowind/mods/53036 ]]
+### [[ Joy of Painting by Merlord | https://www.nexusmods.com/morrowind/mods/53036 ]]
 
 ***"Adds a feature-rich painting mechanic to Morrowind, letting you create sketches, oil and watercolor paintings, and charcoal drawings"***
 
 Fully integrated with Ashfall with bushcrafting recipes for easels, canvases, paintbrushes and more. What better way to pass the time while travelling the wilderness than to capture it in a painting?
 
-### [[Tea Merchants by JosephMcKean | https://www.nexusmods.com/morrowind/mods/51656 ]]
+### [[ Tea Merchants by JosephMcKean | https://www.nexusmods.com/morrowind/mods/51656 ]]
 
 ***"This mod adds ten Tea Merchants in the wilderness across Vvardenfell. Gather ingredients for some of the Tea Merchants and enjoy an exclusive discount."***
 
 An excellent add-on that adds tea merchants around the world. This mod is very well executed, with a lot of great little details. For example, if you sell an brewable ingredient to a tea merchant, that tea will become available to purchase. 
 
-### [[Taddeus' Foods of Tamriel by Danae | https://www.nexusmods.com/morrowind/mods/49388/ ]]
+### [[ Taddeus' Foods of Tamriel by Danae | https://www.nexusmods.com/morrowind/mods/49388/ ]]
 
 ***"This mod adds Ashfall compatible Foods from all over Tamriel as well as a few shops and Food Outposts.
 It also adds ovens that can be used to bake bread and pies. More baking recipes are available if you have a rolling pin."***
 
 This is essentially a stripped down version of Necessities of Morrowind, made to be fully compatible with Ashfall. 
 
-### [[More Wells - an Add-on for Ashfall by RandomPal | https://www.nexusmods.com/morrowind/mods/49088 ]]
+### [[ More Wells - an Add-on for Ashfall by RandomPal | https://www.nexusmods.com/morrowind/mods/49088 ]]
 
 ****"Simply adds more wells around Vvardenfell for a better Ashfall experience"****
 
 RandomPal has done a great job picking out some of the best Well meshes out there, placing them in logical locations around the world, and making them compatible with Ashfall using the Interop APIs. 
 
-### [[More Believable Bandit Camps - an Add-on for Ashfall by RandomPal | https://www.nexusmods.com/morrowind/mods/50066 ]]
+### [[ More Believable Bandit Camps - an Add-on for Ashfall by RandomPal | https://www.nexusmods.com/morrowind/mods/50066 ]]
 
 ****"Since Ashfall provides a lot of cool camping-related assets, I added some tents and bedrolls to the bandit camps."****
 
 Another RandomPal addition, this mod populates the bandit camps found through the game with Ashfall camping gear.
 
-### [[Nighttime Door Locks by LDones | https://www.nexusmods.com/morrowind/mods/45526]]
+### [[ Nighttime Door Locks by LDones | https://www.nexusmods.com/morrowind/mods/45526]]
 ***"From 9pm to 8am, houses and shops in every city on the island are closed.  (Inns, Guild Halls, certain Tradehouses, and other appropriate buildings will  remain unlocked through nighttime hours)"***
 
 With Nighttime Door Locks, arriving in town on a dark and rainy night will have you searching desperately for an inn or tavern to take refuge in. While this is an older mod written in mwscript, I have never had any issues with it. It does not apply to land expansion mods like Tamriel Rebuilt, however. 
 
 For a more modern, Lua-based approach, check out [[NPC's Go Home | https://github.com/celediel/Morrowind-NPCs-Go-Home]] (still in development).
 
-### [[Watch the Skies by Tewlwolow | https://www.nexusmods.com/morrowind/mods/48636]]
+### [[ Watch the Skies by Tewlwolow | https://www.nexusmods.com/morrowind/mods/48636]]
 
 ***"A weather overhaul with randomised cloud textures, more dynamic weathers, weather changes in interiors, seasonal weather chances, daytime hours changing with latitude and season, varied rain/snow density, dynamic cloud speeds etc."***
 
@@ -99,3 +99,9 @@ Using Racer Plumes to craft arrows provides a great reason to go hunting, and ad
 Surviving the wilderness is just so much more fun with a guar companion. Especially one you can play fetch with. 
 
 The Guar Whisperer is designed to integrate with Ashfall. Survival gear carried by your guar appears on its pack, just like it would on your own backpack. 
+
+### [[ Ashfall Survival Start | https://www.nexusmods.com/morrowind/mods/52880 ]]
+
+***"Ashfall Survival Start is a Morrowind alternate start mod where you are the only survivor of a shipwreck and now stranded on a small, abandoned island."***
+
+Only recommended for veteran Ashfall users, this is a brutally difficult alternate start mod made for Ashfall and designed to push the limits of your survival abilities. 
