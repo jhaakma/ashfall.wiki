@@ -14,7 +14,7 @@ Alternatively, you can start crafting camping gear using the [[Bushcrafting]] sk
 
 You can harvest firewood using any axe, although the wood axe is more effective than war axes, and will not get damaged from chopping wood as quickly. You can also find branches on the ground near trees which you can collect for firewood without the need for an axe. 
 
-To harvest firewood, simply equip an axe, run up to a tree and swing at it. You must be in the wilderness (i.e, outside where it is legal to rest), and you must use the **chop** swing type (by standing still while attacking). The stronger the weapon damage, and the **further you draw back your swing, the less swings it will take to harvest wood**. The higher your survival skill, the more firewood you will harvest each time.
+To harvest firewood, simply equip an axe, run up to a tree and swing at it. You must be in the wilderness (i.e, outside where it is legal to rest), and you must use the **chop** swing type (by standing still while attacking). The stronger the weapon damage, and the **further you draw back your swing, the less swings it will take to harvest wood. Full swings will harvest wood faster than small ones**. The higher your survival skill, the more firewood you will harvest each time.
 
 See [[Wood Harvesting | Camping#wood-harvesting]] for more details. 
 
