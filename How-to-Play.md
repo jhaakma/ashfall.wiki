@@ -1,5 +1,7 @@
 See the [gameplay trailer](https://youtu.be/jC9DNAety1Y) for a quick introduction to the main camping mechanics. 
 
+See [[Bushcrafting]] for how to craft items in the wilderness. 
+
 ## 1. Acquire Camping Gear
 
 Many traders around Vvardenfell sell camping gear. If you are using an alternate start mod such as CREL, and you want to start the game with a basic set of camping gear, select the **Start New Games with Survival Gear** option in the MCM.
