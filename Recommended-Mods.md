@@ -1,5 +1,17 @@
 These are mods which compliment Ashfall mechanics in some way. All of these mods are ones which I personally use and can vouch for. Many of them also happen to be made by me.
 
+### [[Ultimate Fishing by Merlord | https://www.nexusmods.com/morrowind/mods/52872 ]]
+
+***"Adds a fishing mechanic with over 25 species of fish and dynamic fishing animations."***
+
+Fully integrated into Ashfall, with bushcrafting recipes for lures/fishing poles, and fish you catch can be cooked and eaten.
+
+### [[Joy of Painting by Merlord | https://www.nexusmods.com/morrowind/mods/53036 ]]
+
+***"Adds a feature-rich painting mechanic to Morrowind, letting you create sketches, oil and watercolor paintings, and charcoal drawings"***
+
+Fully integrated with Ashfall with bushcrafting recipes for easels, canvases, paintbrushes and more. What better way to pass the time while travelling the wilderness than to capture it in a painting?
+
 ### [[Tea Merchants by JosephMcKean | https://www.nexusmods.com/morrowind/mods/51656 ]]
 
 ***"This mod adds ten Tea Merchants in the wilderness across Vvardenfell. Gather ingredients for some of the Tea Merchants and enjoy an exclusive discount."***
