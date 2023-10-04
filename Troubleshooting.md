@@ -5,7 +5,7 @@ If you encounter any issues with Ashfall, you can usually find me on the [Morrow
 2. Replicate the issue in Morrowind:
     * Go to the Ashfall MCM, click the `Development Options` tab, and set the debugging level to `DEBUG`.
     * Enter the game and replicate the issue.
-    * Go back to `Development Options` tab in the MCM and click "Print data to log".
+    * (If the issue is a crash, skip this step) Go back to `Development Options` tab in the MCM and click "Print data to log".
     * Exit the game
 3. Create a bug report:
     * Find the `MWSE.log` file (located in the Morrowind installation folder).
