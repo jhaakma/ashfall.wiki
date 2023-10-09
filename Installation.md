@@ -9,10 +9,12 @@
 
 ## Instructions:
 1. Download Ashfall [here](https://www.nexusmods.com/morrowind/mods/49057?tab=files).
-1. Unzip into the Morrowind folder or use a mod installer ([Wrye Mash](https://danaeplays.thenet.sk/wrye-mash/) or MO2 recommended).
-2. Run `Morrowind/MWSE-update.exe` to ensure the latest version of MWSE is installed.
-2. Enable Ashfall.ESP
-3. Check that Ashfall has been installed by finding it in the Mod Config Menu.
+  - (Optional) Download the **Ashfall Trees** addon in the Misc section for animated tree felling. 
+2. Install using a mod installer ([Wrye Mash](https://danaeplays.thenet.sk/wrye-mash/) or MO2 recommended).
+  - Place **Ashfall Trees** at the end of your mod list. Mod order for the main package doesn't matter.
+3. Run `Morrowind/MWSE-update.exe` to ensure the latest version of MWSE is installed.
+4. Enable Ashfall.ESP
+6. Check that Ashfall has been installed by finding it in the Mod Config Menu.
 
 If there is no Ashfall entry in the MCM list or no "Mod Config Menu" button on the main menu, something has gone wrong. Double check your requirements have been installed correctly and the Ashfall.ESP is enabled. If you still have issues, find me in the [modding Discord](https://discord.gg/76jCRGN) or on Nexus Mods. 
 
