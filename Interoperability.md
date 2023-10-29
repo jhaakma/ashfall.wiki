@@ -219,6 +219,8 @@ Pass the function a table of key/value pairs. Keys must be ids of **activator** 
 | `basin` | Provides clean water when activated. | Basin |
 | `tree`| Harvest wood and resin by chopping with an axe. | Tree |
 | `wood` | Harvest wood by chopping with an axe. | Wood |
+| `stoneSource` | Harvest stone by using a pickaxe. | Rock |
+
 
 #### Usage
 ```lua
