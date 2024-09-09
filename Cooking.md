@@ -23,6 +23,16 @@ Attach a cooking pot and a ladle in order to make stew. Fill the cooking pot wit
 
 Each food type provides a different buff when added to a stew. These buffs can last for many hours, depending on how much stew you have eaten. 
 
+### Stew Buffs
+
+| Food Type  | Stew Type  | Buff                |
+| ---------- | ---------- | ------------------- |
+| Meat       | Hearty     | Fortify Health      |
+| Vegetables | Nutritious | Fortify Fatigue     |
+| Mushroom   | Chunky     | Fortify Magicka     |
+| Herb       | Aromatic   | Fortify Personality | 
+| Seasoning  | Tasty      | Fortify Agility     |
+
 ## Food Types
 
 | Food Type | Description |
