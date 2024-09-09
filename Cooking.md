@@ -17,14 +17,12 @@ You can also cook food without a grill by placing food directly onto the fire, h
 Your survival skill determines the time in between fully cooking and burning food.
 
 ## Stewing
-
 <img src="https://media4.giphy.com/media/8wRyolqJFIV4yqT4Nl/giphy.gif" width="300" align="right"/><br>
 Attach a cooking pot and a ladle in order to make stew. Fill the cooking pot with water and add ingredients, then wait for the stew to cook. Stew can be eaten directly from the cooking pot, or transferred to a container to eat later. All misc pot items (clay pots, redware pots etc) can be used to store stew. 
 
 Each food type provides a different buff when added to a stew. These buffs can last for many hours, depending on how much stew you have eaten. 
 
 ### Stew Buffs
-
 | Food Type  | Stew Type  | Buff                |
 | ---------- | ---------- | ------------------- |
 | Meat       | Hearty     | Fortify Health      |
@@ -34,7 +32,6 @@ Each food type provides a different buff when added to a stew. These buffs can l
 | Seasoning  | Tasty      | Fortify Agility     |
 
 ## Food Types
-
 | Food Type | Description |
 | --------- | ----------- |
 | Food | - Pre-made food such as bread and scuttle. <br>- Provides a large amount of nutrition without needing to cook. |
@@ -48,7 +45,6 @@ Each food type provides a different buff when added to a stew. These buffs can l
 
 
 ## Tea Types
-
 |Tea Name|Description|Effect|
 |---|---|---|
 |Belladonna Tea|Belladonna berries make for a slighty bitter tea that provides a mild resistance against magicka. Unripened berries have a slightly weaker effect.|Resist Magicka 10 Points|
