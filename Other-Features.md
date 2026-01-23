@@ -30,5 +30,5 @@ This feature may have some performance impact, especially in heavily wooded area
 ## Patina Effect
 As you use your cooking equipment, such as kettles, frying pans and cooking pots, they will develop a patina and darken over time. You can reverse the effect by placing them under water to clean them. 
 
-<img src="https://cdn.discordapp.com/attachments/224348231985790992/869855780914987040/unknown.png" height="400"/>
+<img src="https://imgur.com/a/ibR4uxH" height="400"/>
 
