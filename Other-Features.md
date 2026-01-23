@@ -11,7 +11,7 @@ Campfires that already exist in the game are dynamically replaced with Ashfall c
 ## See-Through Tents
 When standing inside a tent, the outside will become transparent, so you can see inside of it.
 
-<img src="https://media2.giphy.com/media/onzMw7PGEuM4Nob3Mo/giphy.gif" height="400"/>
+<img src="https://i.imgur.com/vO7BswN.jpeg" height="400"/>
 
 ## Survival Skill
 The Survival skill in Ashfall is made with the Skills Module MWSE Library, which integrates custom skills seamlessly into the game. The survival skill determines your ability to harvest firewood, cook food, and how well you can survive extreme weather conditions. 
