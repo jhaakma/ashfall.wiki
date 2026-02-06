@@ -16,6 +16,7 @@
   - [[Needs]]
   - [[Disease | Disease Mechanics]]
 - [[ Bushcrafting ]]
+- [[ Pottery ]]
 - [[Other Features]]
   - [[ Ground Orientation | Other Features#ground-orientation-and-verticalisation ]]
   - [[ Vanilla Campfire Replacement | Other Features#vanilla-campfire-replacement ]]
