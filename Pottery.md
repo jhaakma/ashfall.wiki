@@ -1,4 +1,4 @@
-**NOTE**: Pottey mechanics are a work in progress and have not been released yet.
+**NOTE**: Pottery mechanics are a work in progress and have not been released yet.
 
 # Pottery
 
