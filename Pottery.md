@@ -1,7 +1,5 @@
 **NOTE**: Pottery mechanics are a work in progress and have not been released yet.
 
-# Pottery
-
 Ashfall has a comprehensive pottery mechanic where you can harvest, temper, shape, decorate and fire clay into a range of functional pottery items. Each stage is outlined here with instructions on how to navigate this mechanic. 
 
 ## Harvesting Raw Clay
