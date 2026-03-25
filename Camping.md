@@ -80,6 +80,8 @@ Alternatively you can light a fire by casting a fire spell, scroll or enchantmen
 ### Extinguishing Fire
 You can extinguish your campfire by dropping a water container onto the lit fire. This will use up some of the water in the container. 
 
+You can also extinguish a fire by casting a fire spell, scroll or enchantment.
+
 ### Utensils
 
 Attach a utensil by placing it from your inventory. For grills/bellows etc, place it on the campfire itself. For kettles and cooking pots, drop it directly onto the supports. 
