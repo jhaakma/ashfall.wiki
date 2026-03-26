@@ -19,7 +19,7 @@ To begin, start with [[ Creating an Interop File | Interoperability#creating-an-
 - [[ Tree Branhces | Interoperability#register-tree-branches ]]
 - [[ Skill APIs | Interoperability#skill-apis ]]
 - [[ Overrides | Interoperability#overrides ]]
-
+- [[ Sunshades | Interoperability#sunshades ]]
 
 ## Quick Reference:
 ```lua
@@ -443,3 +443,14 @@ Override the weight and/or value of an item. Useful for balancing values of item
     }
 ```
 
+## Sunshades
+
+Register helmet to count as a "sunshade", which protects you from the sun even when not in shadow.
+
+#### Example
+```lua
+    local ashfall = include("mer.ashfall.interop")
+    if ashfall then
+        ashfall.registerSunshade{ id = "my_helmet_id" }
+    end
+```
